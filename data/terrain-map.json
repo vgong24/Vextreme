@@ -4177,7 +4177,8 @@
             "espionage-extraction-pattern",
             "the-relational-i",
             "vexarchitecture-first-stable-body",
-            "vexarchitecture-live-demonstration"
+            "vexarchitecture-live-demonstration",
+            "vexarchitecture-experience-graph-standard"
           ]
         }
       ],
@@ -4195,7 +4196,8 @@
         "espionage-extraction-pattern",
         "the-relational-i",
         "vexarchitecture-first-stable-body",
-        "vexarchitecture-live-demonstration"
+        "vexarchitecture-live-demonstration",
+        "vexarchitecture-experience-graph-standard"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -4207,7 +4209,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 14,
+          "memberCount": 15,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -4416,12 +4418,12 @@
         "en": "The Development Standard"
       },
       "sub": "priority 1",
-      "count": 2,
+      "count": 3,
       "rect": {
         "x": 1710,
         "y": 40,
         "width": 300,
-        "height": 210
+        "height": 270
       },
       "parent": {
         "title": "The Development Standard",
@@ -4442,11 +4444,18 @@
           "slugs": [
             "vexarchitecture-live-demonstration"
           ]
+        },
+        {
+          "label": "Feature Behavior Standards",
+          "slugs": [
+            "vexarchitecture-experience-graph-standard"
+          ]
         }
       ],
       "memberSlugs": [
         "vexarchitecture-first-stable-body",
-        "vexarchitecture-live-demonstration"
+        "vexarchitecture-live-demonstration",
+        "vexarchitecture-experience-graph-standard"
       ],
       "contentGroupRelation": {
         "kind": "MEMBER_REFERENCE",
@@ -4458,7 +4467,7 @@
           "parentLive": true,
           "parentIsMember": true,
           "referenceCount": 1,
-          "memberCount": 2,
+          "memberCount": 3,
           "linkedMemberCount": 1,
           "linkedMemberSlugs": [
             "vexarchitecture-live-demonstration"
@@ -6294,7 +6303,8 @@
             "preserve-wisdom-without-preserving-error",
             "restoration-must-reach-the-consequences",
             "discovery-does-not-always-begin-with-danger",
-            "life-comes-toward-you"
+            "life-comes-toward-you",
+            "vexarchitecture-experience-graph-standard"
           ]
         }
       ],
@@ -6447,7 +6457,8 @@
         "preserve-wisdom-without-preserving-error",
         "restoration-must-reach-the-consequences",
         "discovery-does-not-always-begin-with-danger",
-        "life-comes-toward-you"
+        "life-comes-toward-you",
+        "vexarchitecture-experience-graph-standard"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -6459,7 +6470,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 149,
+          "memberCount": 150,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -15170,6 +15181,51 @@
       },
       "curated": true,
       "date": null
+    },
+    {
+      "id": "vexarchitecture-experience-graph-standard",
+      "slug": "vexarchitecture-experience-graph-standard",
+      "title": "VexArchitecture — Experience Graph Standard",
+      "arcKeys": [
+        "development_standard",
+        "architecture",
+        "full_timeline"
+      ],
+      "titleKey": "pages.vexarchitecture-experience-graph-standard.document-title",
+      "titleByLang": {
+        "en": "VexArchitecture — Experience Graph Standard — Vextreme"
+      },
+      "arc": "development_standard",
+      "arcName": "The Development Standard",
+      "x": 1760,
+      "y": 210,
+      "live": true,
+      "liveUrl": "https://vgong24.github.io/Vextreme/pages/vexarchitecture-experience-graph-standard.html",
+      "screenshots": {},
+      "hasScreenshot": false,
+      "status": "warning",
+      "capability": {
+        "health": {
+          "state": "attention",
+          "gaps": [
+            "screenshot"
+          ],
+          "blockers": []
+        },
+        "placement": "sorted",
+        "fab": "god-script",
+        "theme": {
+          "control": "none",
+          "visibleStyles": false
+        },
+        "identityKeys": 106,
+        "analysisIndexed": true,
+        "analysisControl": true,
+        "evidenceLanguages": [],
+        "metaDescription": "A VexArchitecture Development Standard for modeling whole human experiences as source-addressable cause/effect graphs whose criteria, routes, implementation references, and proof coverage descend from one feature tissue."
+      },
+      "curated": true,
+      "date": "December 3, 2026"
     },
     {
       "id": "about-me",

@@ -16,7 +16,7 @@
   window.VEX_STRING_SCOPES    = ["pages.entire-matter-return-seal"];
   window.VEX_STRING_CATEGORY  = "production";
   window.VEX_SUPPORTED_LANGS  = ["en"];
-  window.VEX_INDEX_FINGERPRINT = "b331229174aa";
+  window.VEX_INDEX_FINGERPRINT = "e0a0fdd53179";
 
 
 
