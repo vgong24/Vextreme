@@ -178,7 +178,8 @@
           "espionage-extraction-pattern",
           "the-relational-i",
           "vexarchitecture-first-stable-body",
-          "vexarchitecture-live-demonstration"
+          "vexarchitecture-live-demonstration",
+          "vexarchitecture-experience-graph-standard"
         ]
       }
     ]
@@ -876,6 +877,13 @@
         "order": "explicit",
         "slugs": [
           "vexarchitecture-live-demonstration"
+        ]
+      },
+      {
+        "label": "Feature Behavior Standards",
+        "order": "explicit",
+        "slugs": [
+          "vexarchitecture-experience-graph-standard"
         ]
       }
     ]
