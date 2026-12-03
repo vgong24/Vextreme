@@ -891,5 +891,185 @@
     "surfaces": [
       "vexarchitecture-experience-graph-standard.page"
     ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.contract.kicker": {
+    "strings": {
+      "en": {
+        "text": "Feature tissue"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.relationship.kicker": {
+    "strings": {
+      "en": {
+        "text": "Relationship to VexArchitecture"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.table.question": {
+    "strings": {
+      "en": {
+        "text": "Question"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.table.why": {
+    "strings": {
+      "en": {
+        "text": "Why it matters"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.human": {
+    "strings": {
+      "en": {
+        "text": "Human meaning cannot be recovered from owner state alone."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.vex": {
+    "strings": {
+      "en": {
+        "text": "The same visible screen can supply Vex a different context."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.truth": {
+    "strings": {
+      "en": {
+        "text": "Async systems can hold several truthful currentness planes at once."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.actions": {
+    "strings": {
+      "en": {
+        "text": "A visible Control is a claim about what is lawful now."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.events": {
+    "strings": {
+      "en": {
+        "text": "The next cause may come from outside the UI or race another branch."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.preserve": {
+    "strings": {
+      "en": {
+        "text": "Branch-local progress must not mutate unrelated truth."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.scope": {
+    "strings": {
+      "en": {
+        "text": "Conversation/session/entity identity must survive switching and recovery."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.nodecheck.why.rejoin": {
+    "strings": {
+      "en": {
+        "text": "Branches may converge without erasing how they arrived."
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.missing.title": {
+    "strings": {
+      "en": {
+        "text": "Missing edge"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.illegal.title": {
+    "strings": {
+      "en": {
+        "text": "Illegal transition"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.terminal.title": {
+    "strings": {
+      "en": {
+        "text": "Wrong endpoint"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.repeat.title": {
+    "strings": {
+      "en": {
+        "text": "Repeated effect"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.scope.title": {
+    "strings": {
+      "en": {
+        "text": "Scope leak"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
+  },
+  "pages.vexarchitecture-experience-graph-standard.defect.meaning.title": {
+    "strings": {
+      "en": {
+        "text": "Meaning mismatch"
+      }
+    },
+    "surfaces": [
+      "vexarchitecture-experience-graph-standard.page"
+    ]
   }
 }
