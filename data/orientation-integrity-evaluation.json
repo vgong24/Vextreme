@@ -55,22 +55,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "3 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -80,17 +80,19 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -120,46 +122,48 @@
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, culture"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, culture"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/culture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": ""
+          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
         },
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/culture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
-          "work-coordination",
-          "culture"
+          "culture",
+          "work-coordination"
         ],
         "reads": [
           "AGENTS.md",
-          "config/work-coordination.json",
-          "docs/culture.md"
+          "docs/culture.md",
+          "config/work-coordination.json"
         ],
         "healthChecks": [
           "node lib/check-map-bindings.js",
           "npm run current-work"
         ],
-        "gaps": []
+        "gaps": [
+          "No task-specific trigger matched; packet remains at the safety baseline."
+        ]
       }
     },
     {
@@ -175,22 +179,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, architecture"
+          "detail": "cold-start, culture, work-coordination, architecture"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, architecture"
+          "detail": "cold-start, culture, work-coordination, architecture"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
         },
         {
           "name": "required-gaps",
@@ -200,18 +204,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "architecture"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/architecture",
           "docs/architecture.md"
@@ -237,22 +243,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, development-standard"
+          "detail": "cold-start, culture, work-coordination, development-standard"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, development-standard"
+          "detail": "cold-start, culture, work-coordination, development-standard"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
         },
         {
           "name": "required-gaps",
@@ -262,18 +268,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "development-standard"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "pages/vexarchitecture-first-stable-body.html",
           "pages/vexarchitecture-live-demonstration.html",
@@ -300,22 +308,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lattice"
+          "detail": "cold-start, culture, work-coordination, lattice"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lattice"
+          "detail": "cold-start, culture, work-coordination, lattice"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/lattice-map.json"
         },
         {
           "name": "required-gaps",
@@ -325,18 +333,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/lattice-map.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "lattice"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/lattice-map.json"
         ],
@@ -361,22 +371,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "3 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -386,17 +396,19 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -421,22 +433,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, page-health"
+          "detail": "cold-start, culture, work-coordination, page-health"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, page-health"
+          "detail": "cold-start, culture, work-coordination, page-health"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages, data/page-health.json"
         },
         {
           "name": "required-gaps",
@@ -446,18 +458,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages, data/page-health.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "page-health"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "pages",
           "data/page-health.json"
@@ -483,22 +497,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, v1-history"
+          "detail": "cold-start, culture, work-coordination, v1-history"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, v1-history"
+          "detail": "cold-start, culture, work-coordination, v1-history"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/Readme.md"
         },
         {
           "name": "required-gaps",
@@ -508,18 +522,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/Readme.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "v1-history"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/Readme.md"
         ],
@@ -543,22 +559,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "3 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -568,17 +584,19 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "partial",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -603,22 +621,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, public-private-boundary"
+          "detail": "cold-start, culture, work-coordination, public-private-boundary"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, public-private-boundary"
+          "detail": "cold-start, culture, work-coordination, public-private-boundary"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         },
         {
           "name": "required-gaps",
@@ -628,18 +646,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "public-private-boundary"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/process/public-private-boundary.md"
         ],
@@ -663,22 +683,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, environment-capability"
+          "detail": "cold-start, culture, work-coordination, environment-capability"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, environment-capability"
+          "detail": "cold-start, culture, work-coordination, environment-capability"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/environment-health-design.md"
         },
         {
           "name": "required-gaps",
@@ -688,18 +708,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/environment-health-design.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "environment-capability"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/process/environment-health-design.md"
         ],
@@ -723,22 +745,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lessons"
+          "detail": "cold-start, culture, work-coordination, lessons"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lessons"
+          "detail": "cold-start, culture, work-coordination, lessons"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, config/lessons, data/lessons.json"
         },
         {
           "name": "required-gaps",
@@ -748,18 +770,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, config/lessons, data/lessons.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "lessons"
         ],
         "reads": [
           "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "config/lessons",
           "data/lessons.json"
