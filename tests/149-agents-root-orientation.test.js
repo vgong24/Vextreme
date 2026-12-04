@@ -154,6 +154,8 @@ test('ORIENTATION ROOT: mandatory foundation is visible and re-enters on foundat
   assert.ok(culture.includes('do **not** skip the'));
   assert.ok(cultureMap.questions.some(question => question.id === 'foundation-reentry'));
   assert.ok(suite.scenarios.some(scenario => scenario.id === 'foundation-reentry'));
+  assert.ok(agents.includes('Before claiming completion, re-check the foundation triggers'));
+  assert.ok(agents.includes('unresolved foundation trigger'));
 });
 
 // Historical continuity/session records may truthfully retain CLAUDE.md references.
