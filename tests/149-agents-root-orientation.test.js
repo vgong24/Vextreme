@@ -58,6 +58,7 @@ test('ORIENTATION ROOT: known live entry/check surfaces do not retain CLAUDE dep
     'docs/process/multi-agent-work-coordination.md',
     'docs/architecture/09-constraints.md',
     'docs/architecture.md',
+    'docs/lattice-map.json',
     'lib/check-map-bindings.js',
     'lib/audit-pages.js',
     'lib/rename-slug.js',
