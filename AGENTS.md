@@ -15,8 +15,9 @@ For substantial work:
 1. read `docs/culture.md`;
 2. observe current work with `npm run current-work` when repository mutation may
    overlap another PR;
-3. use `docs/continuity/INDEX.md` for the current narrative coordinate and newest
-   relevant session, not as a substitute for live provider truth;
+3. use `docs/continuity/INDEX.md` for the latest **recorded** narrative coordinate
+   and relevant session history; re-ground live provider/current-work evidence before
+   treating recorded continuity as current repository state;
 4. read `docs/architecture/00-reading-guide.md`;
 5. follow the one architecture source that owns the question;
 6. inspect the owning write-side source, transformation/runtime consumer, and focused
@@ -25,6 +26,13 @@ For substantial work:
 
 Do not broad-read every historical document before working. **Map first; depth
 second.**
+
+Routing is not a relevance verdict. If the rightful owner or required depth is not
+yet obvious, keep that question unresolved and follow the nearest mapped relationship
+(document route owner, architecture reading guide, lattice/changeMap, continuity
+trigger, or live claim) until ownership is explicit. A task-aware orientation packet
+that returns `partial` means the question needs narrowing or another mapped edge; it
+does not mean unmatched depth is irrelevant.
 
 For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
 
@@ -49,6 +57,7 @@ For deeper constraints and procedures, follow the question-shaped routes below t
 | Adding, moving, or routing documents | `docs/process/document-routing.md` |
 | Preserved cross-session reasoning / context notes | `docs/continuity/CONTEXT-NOTES.md` through the continuity layer; read individual notes only when their trigger matches |
 | Public/private implementation boundary | `docs/process/public-private-boundary.md` |
+| Cross-model collaboration, handoff, or role mechanics | `docs/culture.md` for standing posture, then `docs/process/cross-model-orchestration.md` for process mechanics |
 | Current ownership / overlapping source work | `docs/process/multi-agent-work-coordination.md` |
 
 ## Source before projection
