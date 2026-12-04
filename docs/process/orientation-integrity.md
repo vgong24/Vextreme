@@ -2,11 +2,13 @@
 
 **Anchor:** `[VXG RealForever]`
 
-**Status:** proposed governing process contract and evidence-backed topology audit;
-Orientation Integrity `0/4`, pending review
+**Status:** accepted orientation process contract. The original Orientation Integrity
+`0/4` audit is preserved below as dated formation evidence, not as current route truth.
 
-**Observed from:** public `main` at `78e2aeb`, live pull-request state, and the
-repository checks named below on 2026-07-12 (America/Los_Angeles)
+**Currentness:** resolve present routing from `AGENTS.md`,
+`config/orientation-maps.json`, `docs/architecture/00-reading-guide.md`, live
+coordination evidence, and the health checks named by those sources. The 2026-07-12
+audit baseline remains useful provenance for why the later map/check layers exist.
 
 **Scope:** public Vextreme onboarding and orientation only
 
@@ -136,7 +138,7 @@ Before generating a bounded task packet, use `docs/process/task-aware-orientatio
 | Culture | `docs/culture.md` | `accepted` | Yes, to selected process/architecture examples | Prose cross-links only | Review | Doctrine is not current state. |
 | Continuity | `INDEX.md`, batch files | `accepted`, `historical`, `partial` | Yes, index to active batch/session | Partial, through previous-session links and PR references | Map bindings + continuity-lag report | Narrative freshness cannot be inferred from green structural checks alone. |
 | Work coordination | participant registry + open PR claim blocks; `current-work` projection | `accepted`, `observed`, `partial` | Yes, participant/window/claim to PR/path | PR disappears from live set when closed; durable historical reverse route depends on PR history | Claim, window-cap, ordered-overlap, and lease validation | No visible claim means availability `unknown`; legacy/unclaimed PRs remain warnings. |
-| Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for chapters 01–10 | Source-to-projection transform exists; guide and full reverse lookup are incomplete | No corpus-parity check | Seven later chapters lack guide routes; three are absent from the projection. |
+| Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for numbered sources 00–19 through the question/trigger table | Source-to-projection transform and guide/source/projection parity are checked; symbol/value reverse lookup remains incomplete | `node lib/check-architecture-integrity.js` | Corpus routing/currentness is mechanically checked; full symbol/runtime-value lineage remains outside this map. |
 | Context notes | `CONTEXT-NOTES.md` + note files | `proposed`, `historical`, `partial` | Registry carries `Use When` and conversion path | Bidirectional registry/file binding | `check-map-bindings` | Preserved reasoning is not adopted work. |
 | File lattice | `docs/lattice-map.json` + generated in-file headers | `accepted`, `partial` | Reads/writes/loadedBy/changeMap | Reciprocal edges and generated headers | Header drift and lattice-edge checks | 61 mapped nodes; status reports 52 of 67 eligible files (78% coverage). File-level, not full symbol/value lineage. |
 | Terrain | lattice/status/screenshots → `data/terrain-map.json` → Terrain page | `generated`, `partial` | Source/build/projection/consumer chain | UI cross-references and lattice edges | Builder tests plus lattice checks | A navigable projection, not source truth or complete repository coverage. |
@@ -184,17 +186,23 @@ an edge.
 
 These are dated observations, not standing counters.
 
-### 1. Architecture has a three-surface integrity gap
+### 1. Architecture had a three-surface integrity gap — historical baseline, repaired
 
-- 18 Markdown sources exist under `docs/architecture/` (`00` through `17`).
-- The reading guide routes chapters `01` through `10` and does not route `11`–`17`.
-- The generated blueprint contains sources `00`–`14` and omits `15`–`17`.
-- `lib/build-architecture.js` deterministically reads every Markdown source in filename order.
-- `npm run pr-ready` does not compare the guide, source directory, and generated blueprint.
+At the row `0/4` baseline, later architecture chapters could exist without matching
+reading-guide reachability or generated-projection parity. That observation motivated
+Orientation Integrity `1/4`.
 
-Therefore a new accepted chapter can be unreachable from cold start and absent from
-the monolith without failing readiness. Orientation Integrity `1/4` is the smallest
-next structural repair.
+Current accepted state is different:
+
+- `docs/architecture/00-reading-guide.md` routes numbered sources `00` through `19`
+  exactly once and names the question/trigger that makes each source required;
+- `lib/build-architecture.js` remains the deterministic source-to-projection transform;
+- `lib/check-architecture-integrity.js` checks guide/source/projection parity and is
+  the architecture map's current health check;
+- symbol/value reverse traversal remains a separately named limitation rather than a
+  reason to broad-read the architecture corpus.
+
+The old gap below is provenance for the repair, not a current routing limitation.
 
 ### 2. A stale checkout can allocate an already-owned continuity coordinate
 
@@ -301,40 +309,43 @@ signal, or historical uniqueness of a `windowRef`. Those remain PR and merged-hi
 review questions. Unclaimed PRs render warning health and unknown ownership rather
 than a healthy implication that their paths are free.
 
-## Dependency-ordered repair path
+## Historical repair lineage
 
-This audit defines the order; it does not pre-implement later rows.
+The original audit decomposed the repair into rows `0/4`–`4/4`. Those rows are now
+realized as repository sources rather than future instructions:
 
-1. **`0/4` — Audit and contract (this document).** Preserve classifications,
-   evidence, exclusions, and the smallest next repair.
-2. **`1/4` — Architecture corpus integrity.** Bind guide entries, source chapters,
-   and generated blueprint deterministically. Rebuild from source and make drift
-   fail readiness without creating a competing architecture registry.
-3. **`2/4` — Map-of-maps and reverse reachability.** Add one small authored source
-   for question-to-map semantics, consume the existing participant registry, and
-   generate reverse edges and worker/lane projection without inferring availability.
-4. **`3/4` — Task-aware orientation packets.** Select the smallest sufficient
-   source corridor with explicit exclusions and bounded next-packet requests; no
-   network fetch, AI/RAG call, private leakage, or automatic widening.
-5. **`4/4` — Evaluation and closeout.** Exercise cold start, question routing,
-   reverse traversal, freshness, public/private safety, worker claims, partial-map
-   honesty, and environment limitations against real public questions.
+1. **`0/4` — Audit and contract:** this document established authority/freshness,
+   exclusions, and bounded traversal semantics.
+2. **`1/4` — Architecture corpus integrity:** the numbered reading guide plus
+   `lib/check-architecture-integrity.js` bind guide/source/generated parity.
+3. **`2/4` — Map-of-maps and reverse reachability:**
+   `config/orientation-maps.json` generates `data/orientation-map.json` with
+   question/path indices and forward/reverse relationships.
+4. **`3/4` — Task-aware orientation packets:**
+   `lib/select-orientation-context.js` selects a bounded corridor with explicit
+   exclusions and gaps. Its text matching is deliberately literal, not semantic AI
+   inference.
+5. **`4/4` — Evaluation and closeout:**
+   `config/orientation-integrity-evaluation.json` and its generated evaluation
+   exercise cold start, routing, partial results, public/private safety, and named
+   environment limits.
 
-Rows `1/4`–`4/4` form one authorized work window after this refinement. They may be
-implemented as a relational stack while predecessors remain open, provided every
-interval check stays healthy and each PR preserves its own review boundary.
+This lineage explains why the layers exist. It is not a command to replay their
+formation on a fresh entry.
 
 ## Known gaps preserved for later judgment
 
-- The architecture reading guide/source/projection gap is observed, not repaired here.
-- The cold-start “read first” conflict and `Readme.md` case mismatch have no dedicated
-  binding check.
+- Recorded continuity can lag live repository/provider state; structural continuity
+  checks do not turn an old narrative snapshot into current truth.
 - `current-work` is intentionally read-only and does not fetch; remote freshness may
   require a separately authorized fetch.
 - Open PRs without valid claim blocks remain visible warnings with unknown ownership.
 - Lattice coverage is partial, and `pe-014` function/value reverse traversal is unbuilt.
+- The task-aware selector matches authored task triggers literally. A semantically
+  related phrase that does not match is a `partial` routing result, not evidence that
+  the unmatched depth is irrelevant; use an exact question/path or follow a named
+  adjacent route.
 - Environment Health remains design-only.
-- No map-of-maps source or generated reverse index exists yet.
 - No measured token/context savings claim exists for task-aware selection.
 - Private capability status is intentionally not knowable from the public map.
 - Human acceptance remains unknown until Victor explicitly records it; expected
@@ -356,9 +367,10 @@ Stop and return to Victor/Vex when:
 - cleanup, reset, stash, deletion, force-push, or another user’s dirty work is implicated;
 - scope expands beyond Orientation Integrity `0/4`–`4/4`.
 
-## Row `0/4` completion boundary
+## Historical row `0/4` completion boundary
 
-This row is complete when a reviewer can use this document to:
+This was the original audit boundary and is retained as formation provenance, not as
+the current acceptance gate. At that baseline, a reviewer needed to use this document to:
 
 - identify the current cold-start front doors;
 - select a map from a real question without loading the full repository;
@@ -366,7 +378,7 @@ This row is complete when a reviewer can use this document to:
 - distinguish current, historical, proposed, generated, partial, private-reference,
   and unknown states;
 - find the strongest existing forward/reverse routes and the missing ones;
-- understand why architecture corpus parity is the next bounded repair;
+- understand why architecture corpus parity was the next bounded repair at that baseline;
 - preserve PR #128 and parallel private work without overlap or hidden state.
 
 It does not claim universal repository understanding, autonomous Vex completion,
