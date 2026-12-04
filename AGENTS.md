@@ -4,9 +4,9 @@
 
 This file is the canonical fresh-entry router for substantial human/AI work. It intentionally stays smaller than the architecture corpus, continuity history, and process manuals. Provider- or tool-specific filenames do not create a second startup sequence.
 
-A fresh human or AI should be able to identify the **right owner for the next
-question** without loading the whole repository or reconstructing architecture from
-a nearby page.
+A fresh human or AI should be able to identify **what actually needs to be read or
+checked next, and why** without loading the whole repository or reconstructing
+architecture from a nearby page.
 
 ## Foundation that stays in force
 
@@ -73,7 +73,7 @@ For deeper constraints and procedures, follow the question-shaped routes below t
 | If the task is about... | Start with |
 |---|---|
 | Continuing an unfinished PR, successor handoff, or another participant's work | The live PR/decision record and latest substantive checkpoint/return for that work, then `docs/continuity/INDEX.md` only for relevant causal history |
-| Foundational ambiguity, ownership/currentness contradiction, or a foundational route/map/contract change | `docs/culture.md#foundation-for-every-substantial-task`, then the exact source or relationship that is unclear |
+| A foundational source or route is unclear, or recorded and live state disagree | `docs/culture.md#foundation-for-every-substantial-task`, then the exact source or relationship that is unclear |
 | A new content page or slug | `README.md`, then `docs/architecture/02-slug.md` and `03-data.md` |
 | A preserved conversation / source-backed record reader | `docs/architecture/19-record-readers.md#fresh-instance-starter-map` — classify first, then use the worked readers as examples rather than skeletons |
 | A generated projection such as Terrain, index, status, or architecture output | `docs/architecture/03-data.md` and `04-build-time.md` |
@@ -132,7 +132,7 @@ Ask:
 
 ```text
 What human or repository question exists?
-Which owner already answers it?
+Which source or live record already answers it?
 Which part of the worked example is semantic?
 Which part is only one implementation?
 What would be lost if I did not copy this structure?
