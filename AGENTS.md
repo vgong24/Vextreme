@@ -8,11 +8,31 @@ A fresh human or AI should be able to identify the **right owner for the next
 question** without loading the whole repository or reconstructing architecture from
 a nearby page.
 
+## Foundation that stays in force
+
+Before substantial work, read
+`docs/culture.md#foundation-for-every-substantial-task`. That short section is the
+non-optional foundation; the rest of culture is depth reached by its triggers and the
+routes below. Reading the foundation once does not exempt later work from re-entry when
+a foundational owner, map, contract, currentness claim, or source relationship changes.
+
+The practical contract is:
+
+```text
+carry foundation
+  -> name the actual intention/question
+  -> ground current ownership/currentness
+  -> follow the smallest rightful route
+  -> if a foundation trigger fires, re-enter foundation + exact owner
+  -> act when grounded
+```
+
 ## Enter
 
 For substantial work:
 
-1. read `docs/culture.md`;
+1. carry the mandatory foundation above and state the human/repository question in
+   ordinary meaning;
 2. observe current work with `npm run current-work` when repository mutation may
    overlap another PR;
 3. use `docs/continuity/INDEX.md` for the latest **recorded** narrative coordinate
@@ -24,8 +44,8 @@ For substantial work:
    proof that can change the next decision;
 7. act once the next truthful effect is grounded.
 
-Do not broad-read every historical document before working. **Map first; depth
-second.**
+Do not broad-read every historical document before working. **Foundation first; map
+second; depth when triggered.**
 
 Routing is not a relevance verdict. If the rightful owner or required depth is not
 yet obvious, keep that question unresolved and follow the nearest mapped relationship
@@ -40,6 +60,7 @@ For deeper constraints and procedures, follow the question-shaped routes below t
 
 | If the task is about... | Start with |
 |---|---|
+| Foundational ambiguity, ownership/currentness contradiction, or a foundational route/map/contract change | `docs/culture.md#foundation-for-every-substantial-task`, then the exact owner implicated by the trigger |
 | A new content page or slug | `README.md`, then `docs/architecture/02-slug.md` and `03-data.md` |
 | A preserved conversation / source-backed record reader | `docs/architecture/19-record-readers.md#fresh-instance-starter-map` — classify first, then use the worked readers as examples rather than skeletons |
 | A generated projection such as Terrain, index, status, or architecture output | `docs/architecture/03-data.md` and `04-build-time.md` |
