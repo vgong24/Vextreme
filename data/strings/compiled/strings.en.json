@@ -101488,7 +101488,7 @@
     "text": "This extends VexArchitecture without becoming another owner"
   },
   "pages.vexarchitecture-experience-graph-standard.relationship.body": {
-    "text": "VexArchitecture still asks who owns semantic meaning, execution custody, outside truth, durability, reconciliation, convergence, and presentation. The Experience Graph Standard answers a different cross-owner question: what whole feature journey must remain recognizable to the human while those rightful owners participate?"
+    "text": "VexArchitecture still asks who owns semantic meaning, execution custody, outside truth, durability, reconciliation, convergence, and presentation. The Experience Graph Standard answers a different cross-owner question: what whole feature journey must remain recognizable to the human while those rightful owners participate? Do not infer this method from the name: it is not a runtime State machine, UI navigation graph, or replacement semantic model. Read the Builder Field Guide for rightful ownership, the Live Demonstration for source traversal, then use this graph to preserve whole-feature coherence across those owners."
   },
   "pages.vexarchitecture-experience-graph-standard.relationship.guide": {
     "text": "Read the Builder Field Guide"
@@ -101515,7 +101515,7 @@
     "text": "Edge"
   },
   "pages.vexarchitecture-experience-graph-standard.anatomy.edge.body": {
-    "text": "A cause, human action, owner observation, or outside event that moves the experience from one coordinate to another."
+    "text": "A rightful cause, human action, owner observation, or outside event that moves the experience from one coordinate to another. The edge names that causal relationship, not the polling, sleep, retry, or sampling mechanism an implementation might use to guess that it occurred."
   },
   "pages.vexarchitecture-experience-graph-standard.anatomy.branch.title": {
     "text": "Branch"
@@ -101590,7 +101590,7 @@
     "text": "Which human Controls are actually lawful here, and which must not appear lawful?"
   },
   "pages.vexarchitecture-experience-graph-standard.nodecheck.events": {
-    "text": "What outside events, races, delays, retries, cancellations, restarts, or selection changes can happen next?"
+    "text": "What outside events, races, meaningful timeouts, cancellations, restarts, or selection changes can happen next?"
   },
   "pages.vexarchitecture-experience-graph-standard.nodecheck.preserve": {
     "text": "What must remain unchanged on each branch?"
@@ -101740,7 +101740,7 @@
     "text": "A visible Control is a claim about what is lawful now."
   },
   "pages.vexarchitecture-experience-graph-standard.nodecheck.why.events": {
-    "text": "The next cause may come from outside the UI or race another branch."
+    "text": "The next cause may come from outside the UI or race another branch. A polling or retry loop is not automatically a feature cause merely because an implementation uses it."
   },
   "pages.vexarchitecture-experience-graph-standard.nodecheck.why.preserve": {
     "text": "Branch-local progress must not mutate unrelated truth."
