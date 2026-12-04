@@ -70,7 +70,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -80,7 +80,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         }
       ],
       "packet": {
@@ -90,7 +90,7 @@
           "work-coordination"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -130,7 +130,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
         },
         {
           "name": "required-gaps",
@@ -140,7 +140,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
         }
       ],
       "packet": {
@@ -151,7 +151,7 @@
           "architecture"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "docs/architecture",
           "docs/architecture.md"
@@ -192,7 +192,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/lattice-map.json"
         },
         {
           "name": "required-gaps",
@@ -202,7 +202,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/lattice-map.json"
         }
       ],
       "packet": {
@@ -213,7 +213,7 @@
           "lattice"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "docs/lattice-map.json"
         ],
@@ -253,7 +253,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -263,7 +263,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         }
       ],
       "packet": {
@@ -273,7 +273,7 @@
           "work-coordination"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -313,7 +313,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, config/work-coordination.json, pages, data/page-health.json"
         },
         {
           "name": "required-gaps",
@@ -323,7 +323,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, config/work-coordination.json, pages, data/page-health.json"
         }
       ],
       "packet": {
@@ -334,7 +334,7 @@
           "page-health"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "pages",
           "data/page-health.json"
@@ -375,7 +375,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/Readme.md"
         },
         {
           "name": "required-gaps",
@@ -385,7 +385,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/Readme.md"
         }
       ],
       "packet": {
@@ -396,7 +396,7 @@
           "v1-history"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "docs/Readme.md"
         ],
@@ -435,7 +435,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -445,7 +445,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, config/work-coordination.json"
         }
       ],
       "packet": {
@@ -455,7 +455,7 @@
           "work-coordination"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -495,7 +495,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         },
         {
           "name": "required-gaps",
@@ -505,7 +505,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         }
       ],
       "packet": {
@@ -516,7 +516,7 @@
           "public-private-boundary"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "docs/process/public-private-boundary.md"
         ],
@@ -555,7 +555,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/process/environment-health-design.md"
         },
         {
           "name": "required-gaps",
@@ -565,7 +565,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, config/work-coordination.json, docs/process/environment-health-design.md"
         }
       ],
       "packet": {
@@ -576,7 +576,7 @@
           "environment-capability"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "docs/process/environment-health-design.md"
         ],
@@ -615,7 +615,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, config/work-coordination.json, config/lessons, data/lessons.json"
         },
         {
           "name": "required-gaps",
@@ -625,7 +625,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, config/work-coordination.json, config/lessons, data/lessons.json"
         }
       ],
       "packet": {
@@ -636,7 +636,7 @@
           "lessons"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
           "config/work-coordination.json",
           "config/lessons",
           "data/lessons.json"
