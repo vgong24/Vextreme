@@ -61,8 +61,11 @@ Re-enter this foundation before continuing when any of these becomes true:
 - current evidence invalidates the understanding that admitted the work.
 
 When a trigger fires, reopen this section and the exact owner implicated by the trigger.
-Do **not** reread the whole culture document merely for reassurance; do **not** skip the
-trigger because the task already began.
+Before completion, compare the actual work against the trigger classes above rather than
+asking only whether you remember noticing a trigger. Changed/implicated paths, boundary
+crossings, contradictions, new ownership structures, and partial/unknown/stale evidence
+are observable inputs to that check. Do **not** reread the whole culture document merely
+for reassurance; do **not** skip the trigger because the task already began.
 
 ---
 
