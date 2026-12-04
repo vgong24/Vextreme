@@ -36,7 +36,7 @@
         "status": "routed",
         "includeMaps": ["cold-start", "work-coordination"],
         "excludeMaps": [],
-        "includeReads": ["CLAUDE.md", "config/work-coordination.json"],
+        "includeReads": ["AGENTS.md", "config/work-coordination.json"],
         "gapPatterns": []
       }
     },
