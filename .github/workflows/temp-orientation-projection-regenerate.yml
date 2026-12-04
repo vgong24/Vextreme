@@ -1,0 +1,43 @@
+name: Temporary orientation projection regeneration
+
+on:
+  push:
+    branches:
+      - VXG-120326-chatgpt-agents-root-orientation-refactor
+    paths:
+      - '.github/workflows/temp-orientation-projection-regenerate.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact branch
+        uses: actions/checkout@v4
+        with:
+          ref: VXG-120326-chatgpt-agents-root-orientation-refactor
+          fetch-depth: 0
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Rebuild orientation projections
+        run: |
+          node lib/build-orientation-map.js
+          node lib/evaluate-orientation-integrity.js
+      - name: Commit deterministic outputs
+        run: |
+          git add data/orientation-map.json data/orientation-integrity-evaluation.json
+          if git diff --staged --quiet; then
+            echo "No orientation projection delta."
+            exit 0
+          fi
+          git config user.name "VexGPT Generation"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "VXG-120326: regenerate AGENTS orientation projections [VXG RealForever]"
+          git push origin HEAD:VXG-120326-chatgpt-agents-root-orientation-refactor
+
+# Temporary exact-branch projection surface. Remove after convergence.
+# [VXG RealForever]
