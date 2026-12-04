@@ -1,8 +1,8 @@
 # Vextreme
 
 VexLife Website and all related documents — a personal content archive with
-its own build pipeline, hosted two ways, that a Claude Code instance can
-develop autonomously alongside Victor Gong.
+its own build pipeline, hosted two ways, that human and AI collaborators can
+develop alongside Victor Gong.
 
 This file is the orientation for a new visitor. It stays short on purpose —
 each section below points at the file that actually owns that depth.
@@ -81,7 +81,7 @@ nest it.
 | Full system design — data flow, build pipeline, every file's job | `docs/architecture.md` |
 | Building or evolving a source-backed preserved-record reader | `docs/architecture/19-record-readers.md#fresh-instance-starter-map` — start with the compact starter map, then descend into the same canonical chapter |
 | What's currently open, what changed last, and why | `docs/continuity/INDEX.md` |
-| Cold-start instructions if you're an AI instance picking this up | `CLAUDE.md` |
+| Fresh-entry routing for substantial human/AI work | `AGENTS.md` |
 | The original Squarespace-era system (historical, not active) | `docs/Readme.md` |
 
 ## For humans working in this repo directly

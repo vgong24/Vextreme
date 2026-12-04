@@ -15,7 +15,7 @@ losing scope, state, or safety along the way.
 system *state*, `docs/culture.md` holds *why*, and this directory holds *how the
 four roles actually coordinate*. If a future revision needs a second process doc,
 it belongs here too — not folded into this file, and not summarized into
-`CLAUDE.md` or `culture.md` beyond a one-line pointer.
+`AGENTS.md` or `culture.md` beyond a one-line pointer.
 
 ---
 
@@ -483,8 +483,9 @@ that order:
   cleanup or a cross-model handoff?"
 - **`npm run pr-ready`** — verify. "Once I'm on the selected checkout, is it ready?"
 
-All three are read-only by construction and never mutate the repo. See `CLAUDE.md`
-for the one-line description of each.
+All three are read-only by construction and never mutate the repo. This section owns
+their process relationship; use each command's source/tests for exact behavior rather
+than relying on a startup-file summary.
 
 ---
 

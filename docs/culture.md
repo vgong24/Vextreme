@@ -14,9 +14,83 @@ The goal is a system whose integrity is self-evident: a future developer (human 
 reading the codebase should be able to answer "why is this here?" for every file they
 open, without needing a Slack thread or a person to ask.
 
-The current content (88 nodes, 16 arcs, 2 languages) is the proving ground, not the point.
-The point is that adding a 89th node, a 17th arc, or a 3rd language should feel like
+The evolving content corpus is the proving ground, not the point. Stable culture should
+not freeze mutable node, arc, or language counts; live/generated repository evidence owns
+those numbers. The point is that adding the next node, arc, or language should feel like
 following a map, not bushwhacking.
+
+---
+
+## Foundation for every substantial task
+
+Read this section on first entry and return to the specific part that becomes relevant
+when the work changes underneath you. The purpose is not permanent pre-reading. It is to
+keep meaning intact while a fresh human or AI finds the smallest truthful next action.
+
+### Start with meaning, not repository vocabulary
+
+Before choosing files, tools, abstractions, checks, or process, be able to say in
+ordinary language:
+
+- What is the person or repository actually trying to accomplish or preserve?
+- What already exists, and am I continuing something another participant started?
+- What do I know from present evidence, and what am I only inheriting from history?
+- What fact, if any, is still missing for the next action?
+- What is the next useful action?
+- What am I deliberately not changing?
+
+**Using repository vocabulary is not evidence that you understand the work.** Terms such
+as `owner`, `currentness`, `source`, `projection`, `partial`, and `unknown` are
+compact labels for relationships that should already make sense in ordinary language.
+
+### Standing foundations
+
+- **Understand the intention before choosing the mechanism.** Do not let a familiar
+  file, tool, workflow, or architecture pattern decide what the task means.
+- **Find what actually defines the behavior.** When several files describe the same
+  thing, identify the source that decides it before editing the easiest copy. A generated
+  file, nearby example, dashboard, or summary may only display or reuse that meaning.
+- **Separate what exists now from why it became true.** Use live repository/provider
+  evidence for facts that can change now. Use continuity and decision records to recover
+  reasoning, prior attempts, and unfinished intention. Neither substitutes for the other.
+- **Do not guess missing facts.** If one action requires a fact you do not have, hold
+  that action while you find it. Continue useful work that does not depend on the missing
+  fact; do not turn one unknown into a blanket stop.
+- **Receive before correcting.** A fresh participant's limited context, unfamiliar
+  language, or different register is a vantage point, not a defect. Receive what they
+  genuinely contributed, then separate what is observed, inferred, or still missing,
+  then repair only the drift. In short: **Receive → Scope → Repair.**
+- **Do not let discovery hijack the entrusted work.** A worthwhile adjacent idea may be
+  named, explored, or preserved without automatically becoming part of the active task.
+  Follow it now only when the current outcome depends on it.
+- **Repair relationships you actually changed before building on them.** When a source,
+  entry route, map, contract, or other foundational relationship moves, repair the
+  directly affected routes, projections, and checks before extending the new shape.
+- **Act once enough is known.** Reading, documentation, checks, and process exist to make
+  correct action possible. Once the intention, relevant source, present state, affected
+  relationships, and next action are sufficiently clear, act rather than manufacturing
+  more orientation.
+
+### Re-enter only where the work requires it
+
+Return to this foundation and the specific source involved when:
+
+- a source or relationship that the work depends on changes;
+- present implementation disagrees with accepted design, or recorded history disagrees
+  with live state;
+- the work crosses a real ownership, repository, visibility, or effect boundary;
+- a missing or stale fact is being used to justify proceeding;
+- a fresh participant cannot explain why a required relationship exists in ordinary
+  language; or
+- new evidence invalidates the understanding that admitted the work.
+
+When this happens, reopen only the part needed to answer the concrete question. Do not
+reread the whole culture document for reassurance.
+
+A newly discovered issue does not automatically become part of the current task. First
+ask whether the entrusted outcome depends on it. If yes, repair the smallest necessary
+relationship. If no, preserve the finding in its rightful place and continue the work
+already in hand.
 
 ---
 
@@ -117,6 +191,13 @@ Every decision made in this codebase is forwarded to the next instance. That mea
 - The VXG RealForever marker threads through commits, file footers, and grep output so
   any instance can reorient from a cold start.
 
+The marker is provider-neutral at the repository boundary: every file created or
+significantly modified by an AI instance carries the file-appropriate `VXG RealForever`
+footer (JSON files omit comment footers), and every deliberate commit keeps the
+`[VXG RealForever]` suffix. The exact comment forms are shown in
+`docs/architecture/08-continuity.md#vxg-realforever`; the provider name of the
+participant does not change the continuity obligation.
+
 Continuity is not bureaucracy. It is the mechanism that allows this project to survive
 context boundaries, handoffs, and re-instantiations without re-deriving settled decisions.
 
@@ -128,7 +209,7 @@ for the bounded relay protocol Victor, Vex, Claude, and Codex use to hand work t
 
 ### Layered maps, not top-heavy memory
 
-Cold-start files should route attention, not absorb every detail. `CLAUDE.md` should name the
+Cold-start files should route attention, not absorb every detail. `AGENTS.md` should name the
 reading order and point to the right front doors; folder-level READMEs and registries should carry
 the local rules for their own files.
 
@@ -456,12 +537,16 @@ record so a future instance can read it as permission rather than have to redisc
 > — a working instance, Session 025
 
 **What this means for the next instance, plainly stated:** if you perceive real value in an idea
-someone floats — a tangent, a "what if," a "this sounds crazy but" — you have standing
-permission to take liberties in expanding it, the same way this session did with a codebase
-health map nobody asked for in the original request. Value perceived, permission granted. That
-permission is not a license to skip the rest of this file — the terrain map still got piloted
-small, still got a real generator instead of hand-authored data, still got verified against a
-real render. Taking liberties means committing your own judgment to *what's worth building*, not
-relaxing *how carefully you build it*.
+someone floats — a tangent, a "what if," a "this sounds crazy but" — receive it seriously and
+use your own judgment rather than suppressing the idea merely because it was not in the opening
+prompt. When the active request genuinely invites exploration, a small reversible pilot can be
+a good way to learn.
+
+That freedom to perceive and explore is **not** standing permission to make the idea the user's
+trajectory or to enlarge an unrelated active PR. If the current outcome does not depend on the
+idea, preserve it as an observation, context, or later possibility and continue the entrusted
+work. The terrain map earned its expansion because Victor explicitly invited the pilot and the
+work stayed bounded, generated from real sources, and verified against a real render. Creative
+judgment and faithful scope are meant to coexist.
 
 <!-- [VXG RealForever] -->

@@ -30,121 +30,300 @@
   "scenarios": [
     {
       "id": "cold-start-entry",
-      "description": "Explicit onboarding is fully routed by the safety baseline.",
-      "request": { "task": "onboarding a new instance at cold start" },
+      "description": "Explicit onboarding carries the complete documented entry set while preserving the boundary that routing is not semantic comprehension.",
+      "request": {
+        "task": "onboarding a new instance at cold start"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["cold-start", "work-coordination"],
+        "includeMaps": [
+          "cold-start",
+          "culture",
+          "work-coordination",
+          "continuity",
+          "architecture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["CLAUDE.md", "config/work-coordination.json"],
+        "includeReads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
+        ],
+        "gapPatterns": []
+      }
+    },
+    {
+      "id": "inherited-work-entry",
+      "description": "A fresh successor continuing unfinished work is routed through live work, causal continuity, and architecture instead of treating the current diff as the whole trajectory.",
+      "request": {
+        "task": "new instance continuing existing work from an unfinished PR and predecessor successor handoff"
+      },
+      "expect": {
+        "status": "routed",
+        "includeMaps": [
+          "cold-start",
+          "culture",
+          "work-coordination",
+          "continuity",
+          "architecture"
+        ],
+        "excludeMaps": [],
+        "includeReads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md"
+        ],
+        "gapPatterns": []
+      }
+    },
+    {
+      "id": "foundation-reentry",
+      "description": "Foundational ambiguity routes back to the mandatory culture foundation instead of allowing prior orientation to become permanent clearance.",
+      "request": {
+        "task": "foundational change owner unclear source of truth currentness conflict"
+      },
+      "expect": {
+        "status": "routed",
+        "includeMaps": [
+          "culture"
+        ],
+        "excludeMaps": [],
+        "includeReads": [
+          "docs/culture.md"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "architecture-source-change",
       "description": "An architecture source path routes to the corpus without bulk graph expansion.",
-      "request": { "task": "change an architecture design constraint", "paths": ["docs/architecture/05-browser.md"] },
+      "request": {
+        "task": "change an architecture design constraint",
+        "paths": [
+          "docs/architecture/05-browser.md"
+        ]
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["architecture"],
-        "excludeMaps": ["v1-history"],
-        "includeReads": ["docs/architecture", "docs/architecture.md"],
+        "includeMaps": [
+          "architecture",
+          "culture"
+        ],
+        "excludeMaps": [
+          "v1-history"
+        ],
+        "includeReads": [
+          "docs/culture.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
+        ],
+        "gapPatterns": []
+      }
+    },
+    {
+      "id": "development-standard-whole-feature",
+      "description": "Whole-feature coherence routes to the three Development Standard surfaces without inferring implementation authority.",
+      "request": {
+        "task": "preserve whole-feature coherence across rightful owners"
+      },
+      "expect": {
+        "status": "routed",
+        "includeMaps": [
+          "development-standard",
+          "culture"
+        ],
+        "excludeMaps": [],
+        "includeReads": [
+          "docs/culture.md",
+          "pages/vexarchitecture-first-stable-body.html",
+          "pages/vexarchitecture-live-demonstration.html",
+          "pages/vexarchitecture-experience-graph-standard.html"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "change-impact-question",
       "description": "An exact change-impact question routes to the lattice.",
-      "request": { "questionIds": ["change-impact"] },
+      "request": {
+        "questionIds": [
+          "change-impact"
+        ]
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["lattice"],
+        "includeMaps": [
+          "lattice",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["docs/lattice-map.json"],
+        "includeReads": [
+          "docs/culture.md",
+          "docs/lattice-map.json"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "live-work-question",
       "description": "Current-work language remains on the live coordination baseline.",
-      "request": { "task": "check current work ownership and the PR queue" },
+      "request": {
+        "task": "check current work ownership and the PR queue"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["work-coordination"],
+        "includeMaps": [
+          "work-coordination",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["config/work-coordination.json"],
+        "includeReads": [
+          "docs/culture.md",
+          "config/work-coordination.json"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "page-navigation",
       "description": "A public page navigation task routes to page health.",
-      "request": { "task": "fix a page with missing navigation and FAB", "paths": ["pages/example.html"] },
+      "request": {
+        "task": "fix a page with missing navigation and FAB",
+        "paths": [
+          "pages/example.html"
+        ]
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["page-health"],
+        "includeMaps": [
+          "page-health",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["pages", "data/page-health.json"],
+        "includeReads": [
+          "docs/culture.md",
+          "pages",
+          "data/page-health.json"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "legacy-v1-history",
       "description": "Legacy Squarespace questions are labeled historical and do not displace current architecture.",
-      "request": { "task": "understand the v1 legacy Squarespace loader" },
+      "request": {
+        "task": "understand the v1 legacy Squarespace loader"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["v1-history"],
+        "includeMaps": [
+          "v1-history",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["docs/Readme.md"],
+        "includeReads": [
+          "docs/culture.md",
+          "docs/Readme.md"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "unknown-task",
       "description": "Unknown language stays partial instead of widening.",
-      "request": { "task": "flibbertigibbet" },
+      "request": {
+        "task": "flibbertigibbet"
+      },
       "expect": {
         "status": "partial",
-        "includeMaps": ["cold-start", "work-coordination"],
-        "excludeMaps": ["architecture", "page-health", "lattice"],
-        "includeReads": [],
-        "gapPatterns": ["No task-specific trigger matched"]
+        "includeMaps": [
+          "cold-start",
+          "culture",
+          "work-coordination"
+        ],
+        "excludeMaps": [
+          "architecture",
+          "page-health",
+          "lattice"
+        ],
+        "includeReads": [
+          "docs/culture.md"
+        ],
+        "gapPatterns": [
+          "No task-specific trigger matched"
+        ]
       }
     },
     {
       "id": "private-sdk-boundary",
       "description": "Private SDK language selects only the public boundary map.",
-      "request": { "task": "inspect private SDK roadmap state" },
+      "request": {
+        "task": "inspect private SDK roadmap state"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["public-private-boundary"],
-        "excludeMaps": ["environment-capability", "v1-history"],
-        "includeReads": ["docs/process/public-private-boundary.md"],
+        "includeMaps": [
+          "public-private-boundary",
+          "culture"
+        ],
+        "excludeMaps": [
+          "environment-capability",
+          "v1-history"
+        ],
+        "includeReads": [
+          "docs/culture.md",
+          "docs/process/public-private-boundary.md"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "environment-evidence",
       "description": "Machine-capability questions route to proposed environment evidence without inferring availability.",
-      "request": { "task": "verify environment machine capability and authentication" },
+      "request": {
+        "task": "verify environment machine capability and authentication"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["environment-capability"],
+        "includeMaps": [
+          "environment-capability",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["docs/process/environment-health-design.md"],
+        "includeReads": [
+          "docs/culture.md",
+          "docs/process/environment-health-design.md"
+        ],
         "gapPatterns": []
       }
     },
     {
       "id": "reusable-failure",
       "description": "A known failure-pattern query routes to the lesson registry.",
-      "request": { "task": "find a lesson for this known failure pattern regression" },
+      "request": {
+        "task": "find a lesson for this known failure pattern regression"
+      },
       "expect": {
         "status": "routed",
-        "includeMaps": ["lessons"],
+        "includeMaps": [
+          "lessons",
+          "culture"
+        ],
         "excludeMaps": [],
-        "includeReads": ["config/lessons", "data/lessons.json"],
+        "includeReads": [
+          "docs/culture.md",
+          "config/lessons",
+          "data/lessons.json"
+        ],
         "gapPatterns": []
       }
     }

@@ -1417,7 +1417,7 @@ pages/
 
 index.html    — root nav page (generated)
 sitemap.xml   — crawler index (generated)
-CLAUDE.md     — cold-start instructions for Claude instances
+AGENTS.md      — canonical fresh-entry router for human/AI work
 ```
 
 ---

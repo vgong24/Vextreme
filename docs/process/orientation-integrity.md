@@ -2,11 +2,13 @@
 
 **Anchor:** `[VXG RealForever]`
 
-**Status:** proposed governing process contract and evidence-backed topology audit;
-Orientation Integrity `0/4`, pending review
+**Status:** accepted orientation process contract. The original Orientation Integrity
+`0/4` audit is preserved below as dated formation evidence, not as current route truth.
 
-**Observed from:** public `main` at `78e2aeb`, live pull-request state, and the
-repository checks named below on 2026-07-12 (America/Los_Angeles)
+**Currentness:** resolve present routing from `AGENTS.md`,
+`config/orientation-maps.json`, `docs/architecture/00-reading-guide.md`, live
+coordination evidence, and the health checks named by those sources. The 2026-07-12
+audit baseline remains useful provenance for why the later map/check layers exist.
 
 **Scope:** public Vextreme onboarding and orientation only
 
@@ -19,7 +21,7 @@ Orientation Integrity answers a question that no single existing map answers:
 > the answer be traced back to its sources, decisions, evidence, and known gaps?
 
 This is a routing contract, not a new source of product truth. It does not replace
-`CLAUDE.md`, culture, continuity, architecture, the lattice, status registries,
+`AGENTS.md`, culture, continuity, architecture, the lattice, status registries,
 pull requests, or live work claims. It describes how to choose among them without
 silently promoting history, proposals, generated projections, private references,
 or missing live state into current authority.
@@ -29,6 +31,23 @@ The working principle is:
 > **Curiosity chooses the next question. Integrity constrains the sources,
 > authority, freshness, visibility, and scope of the answer. Traversal preserves
 > how the understanding was formed.**
+
+### Meaning before routing vocabulary
+
+A mechanically valid route can still be misunderstood. Before treating map vocabulary as
+an answer, reconstruct the task in ordinary language: what is being attempted, what already
+exists, what prior work is being continued, what is uncertain, and what action actually
+depends on that uncertainty.
+
+Repository terms such as `authority`, `freshness`, `owner`, `projection`,
+`partial`, and `unknown` are precision labels after that relationship is understood.
+Repeating the labels is not evidence of understanding.
+
+The task-aware selector's `routed` status means a relevant route was found. It does not
+mean the returned sources were read, the human intention was recovered, live facts were
+verified, or the participant is ready to act. A fresh companion continuing inherited work
+must recover that work's decision record and latest substantive checkpoint before treating
+the live diff as a complete explanation of the trajectory.
 
 ## Authority and freshness order
 
@@ -90,7 +109,7 @@ The current front doors form a layered route rather than one monolith.
 
 | Front door | Questions answered | Status | Does not answer | Health / freshness |
 |---|---|---|---|---|
-| `CLAUDE.md` | What must be read first? Which hard constraints and commands govern entry? | `accepted`, `partial` | Live PR ownership, full current architecture, or task-specific implementation depth | Some pointers are checked by `lib/check-map-bindings.js`; the entire route is not mechanically bound. |
+| `AGENTS.md` | What must be read first? Which hard constraints and commands govern entry? | `accepted`, `partial` | Live PR ownership, full current architecture, or task-specific implementation depth | Some pointers are checked by `lib/check-map-bindings.js`; the entire route is not mechanically bound. |
 | `docs/culture.md` | How should ambiguity, maps, generated artifacts, verification, continuity, and handoff be interpreted? | `accepted` | Current state or path ownership | Human/PR review; no corpus-level route check. |
 | `docs/continuity/INDEX.md` | What is the current narrative snapshot, open work, active batch, and latest session coordinate? | `accepted`, `partial` | Live PR claims or accepted technical design by itself | Batch/context bindings via `lib/check-map-bindings.js`; narrative lag is reported by `lib/check-continuity-lag.js`. |
 | Newest active session file | What changed most recently, why, and with which assumptions? | `accepted`, `historical` | The complete current state after later merges or open PRs | Filename/range/latest-session binding is checked; content accuracy remains review-dependent. |
@@ -103,19 +122,22 @@ The current front doors form a layered route rather than one monolith.
 Two wording conflicts are observable today and must be treated as routing defects,
 not interpreted away:
 
-1. `CLAUDE.md` routes culture before continuity, while `INDEX.md` says “Read this
-   file first. Always.” The cold-start entry point should eventually state which
-   instruction owns the total order.
+1. `AGENTS.md` owns the repository entry order. `INDEX.md` is the continuity entry
+   reached from that route and no longer claims the total repository startup order.
 2. `INDEX.md` links `docs/README.md`, but the tracked filename is
    `docs/Readme.md`. That path works only on case-insensitive filesystems.
+
+Before generating a bounded task packet, use `docs/process/task-aware-orientation-packets.md`. Interpret its deterministic result through `docs/process/orientation-integrity-evaluation.md`; neither document replaces this source's authority/freshness distinctions.
 
 ## Question-to-map routing
 
 | Question class | Begin with | Expand deliberately to | Known exclusion or gap |
 |---|---|---|---|
+| Has a foundational boundary changed or become unclear? | `docs/culture.md#foundation-for-every-substantial-task` | Re-enter the exact owner/map/architecture/process source implicated by the trigger | Prior orientation is not permanent clearance. `partial`, unknown, contradiction, or stale currentness holds the dependent effect until re-grounded. |
 | What is happening now? | `npm run current-work` and validated open-PR claims | `docs/continuity/INDEX.md`, then the newest session | The command does not fetch. Unavailable GitHub state means ownership is `unknown`. |
 | Why did the system move? | The relevant merged PR decision record | Session narrative, culture, lesson registry | A diff shows what, not why. An open PR body is not accepted history. |
-| Which architecture governs this task? | `docs/architecture/00-reading-guide.md` | One task-relevant source chapter | Chapters 11–17 are not routed by the guide at this audit point. |
+| Which architecture governs this task? | `docs/architecture/00-reading-guide.md` | One task-relevant source chapter | The guide routes numbered sources 00–19; it does not replace live implementation/currentness evidence. |
+| Which Development Standard surface answers this feature? | Development Standard route from `AGENTS.md` or orientation question `development-standard` | Builder Field Guide → Live Demonstration → Experience Graph, stopping at the smallest surface that answers the question | The Experience Graph remains a stacked candidate until #616 is accepted; worked examples are witnesses, not templates. |
 | Is the architecture projection current? | Architecture source listing + `lib/build-architecture.js` | `docs/architecture.md` | No current health check proves parity. |
 | What else moves if this file changes? | `docs/lattice-map.json` | Follow `changeMap`, `reads`, `writes`, `loadedBy`, and tests until the circuit closes | Coverage is partial and file-level. |
 | Where does this function/global/value originate? | Lattice when covered, then targeted `rg` and tests | Relevant build/runtime sources | Function/value reverse traversal is the unbuilt `pe-014`; broad grep is still sometimes required. |
@@ -131,11 +153,12 @@ not interpreted away:
 
 | Map family | Sources and projections | Status | Forward route present? | Reverse route present? | Drift protection | Explicit limitation |
 |---|---|---|---|---|---|---|
-| Cold-start routing | `CLAUDE.md` | `accepted`, `partial` | Yes, to culture, continuity, coordination, architecture, and v1 history | No generated “why this route” index | Partial pointer checks only | Stale embedded snapshots and inconsistent subordinate instructions can remain. |
-| Culture | `docs/culture.md` | `accepted` | Yes, to selected process/architecture examples | Prose cross-links only | Review | Doctrine is not current state. |
+| Cold-start routing | `AGENTS.md` | `accepted`, `partial` | Yes, to culture, continuity, coordination, architecture, Development Standard, and task-specific owners | No generated “why this route” index | Partial pointer checks plus cold-review pressure | The router can still drift if a subordinate owner changes without its route/currentness checks following. |
+| Culture | `docs/culture.md` | `accepted` | Yes, from mandatory foundation/re-entry triggers to selected process/architecture owners | Prose cross-links plus generated orientation question/trigger routes | Orientation evaluation + review | Doctrine is not current state; reading it once is not permanent clearance after a foundational trigger fires. |
 | Continuity | `INDEX.md`, batch files | `accepted`, `historical`, `partial` | Yes, index to active batch/session | Partial, through previous-session links and PR references | Map bindings + continuity-lag report | Narrative freshness cannot be inferred from green structural checks alone. |
 | Work coordination | participant registry + open PR claim blocks; `current-work` projection | `accepted`, `observed`, `partial` | Yes, participant/window/claim to PR/path | PR disappears from live set when closed; durable historical reverse route depends on PR history | Claim, window-cap, ordered-overlap, and lease validation | No visible claim means availability `unknown`; legacy/unclaimed PRs remain warnings. |
-| Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for chapters 01–10 | Source-to-projection transform exists; guide and full reverse lookup are incomplete | No corpus-parity check | Seven later chapters lack guide routes; three are absent from the projection. |
+| Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for numbered sources 00–19 through the question/trigger table | Source-to-projection transform and guide/source/projection parity are checked; symbol/value reverse lookup remains incomplete | `node lib/check-architecture-integrity.js` | Corpus routing/currentness is mechanically checked; full symbol/runtime-value lineage remains outside this map. |
+| Development Standard | Builder Field Guide + Live Demonstration + Experience Graph | `accepted`, `proposed`, `partial` | Yes, from AGENTS and the generated orientation map to the three ordered surfaces | Reverse route returns to cold-start and architecture through generated map edges | Three focused VexArchitecture tests + orientation evaluation | Builder/Live are accepted; Experience Graph is the stacked #616 candidate. No surface is runtime/product truth or a mandatory implementation template. |
 | Context notes | `CONTEXT-NOTES.md` + note files | `proposed`, `historical`, `partial` | Registry carries `Use When` and conversion path | Bidirectional registry/file binding | `check-map-bindings` | Preserved reasoning is not adopted work. |
 | File lattice | `docs/lattice-map.json` + generated in-file headers | `accepted`, `partial` | Reads/writes/loadedBy/changeMap | Reciprocal edges and generated headers | Header drift and lattice-edge checks | 61 mapped nodes; status reports 52 of 67 eligible files (78% coverage). File-level, not full symbol/value lineage. |
 | Terrain | lattice/status/screenshots → `data/terrain-map.json` → Terrain page | `generated`, `partial` | Source/build/projection/consumer chain | UI cross-references and lattice edges | Builder tests plus lattice checks | A navigable projection, not source truth or complete repository coverage. |
@@ -183,17 +206,23 @@ an edge.
 
 These are dated observations, not standing counters.
 
-### 1. Architecture has a three-surface integrity gap
+### 1. Architecture had a three-surface integrity gap — historical baseline, repaired
 
-- 18 Markdown sources exist under `docs/architecture/` (`00` through `17`).
-- The reading guide routes chapters `01` through `10` and does not route `11`–`17`.
-- The generated blueprint contains sources `00`–`14` and omits `15`–`17`.
-- `lib/build-architecture.js` deterministically reads every Markdown source in filename order.
-- `npm run pr-ready` does not compare the guide, source directory, and generated blueprint.
+At the row `0/4` baseline, later architecture chapters could exist without matching
+reading-guide reachability or generated-projection parity. That observation motivated
+Orientation Integrity `1/4`.
 
-Therefore a new accepted chapter can be unreachable from cold start and absent from
-the monolith without failing readiness. Orientation Integrity `1/4` is the smallest
-next structural repair.
+Current accepted state is different:
+
+- `docs/architecture/00-reading-guide.md` routes numbered sources `00` through `19`
+  exactly once and names the question/trigger that makes each source required;
+- `lib/build-architecture.js` remains the deterministic source-to-projection transform;
+- `lib/check-architecture-integrity.js` checks guide/source/projection parity and is
+  the architecture map's current health check;
+- symbol/value reverse traversal remains a separately named limitation rather than a
+  reason to broad-read the architecture corpus.
+
+The old gap below is provenance for the repair, not a current routing limitation.
 
 ### 2. A stale checkout can allocate an already-owned continuity coordinate
 
@@ -300,40 +329,45 @@ signal, or historical uniqueness of a `windowRef`. Those remain PR and merged-hi
 review questions. Unclaimed PRs render warning health and unknown ownership rather
 than a healthy implication that their paths are free.
 
-## Dependency-ordered repair path
+## Historical repair lineage
 
-This audit defines the order; it does not pre-implement later rows.
+The original audit decomposed the repair into rows `0/4`–`4/4`. Those rows are now
+realized as repository sources rather than future instructions:
 
-1. **`0/4` — Audit and contract (this document).** Preserve classifications,
-   evidence, exclusions, and the smallest next repair.
-2. **`1/4` — Architecture corpus integrity.** Bind guide entries, source chapters,
-   and generated blueprint deterministically. Rebuild from source and make drift
-   fail readiness without creating a competing architecture registry.
-3. **`2/4` — Map-of-maps and reverse reachability.** Add one small authored source
-   for question-to-map semantics, consume the existing participant registry, and
-   generate reverse edges and worker/lane projection without inferring availability.
-4. **`3/4` — Task-aware orientation packets.** Select the smallest sufficient
-   source corridor with explicit exclusions and bounded next-packet requests; no
-   network fetch, AI/RAG call, private leakage, or automatic widening.
-5. **`4/4` — Evaluation and closeout.** Exercise cold start, question routing,
-   reverse traversal, freshness, public/private safety, worker claims, partial-map
-   honesty, and environment limitations against real public questions.
+1. **`0/4` — Audit and contract:** this document established authority/freshness,
+   exclusions, and bounded traversal semantics.
+2. **`1/4` — Architecture corpus integrity:** the numbered reading guide plus
+   `lib/check-architecture-integrity.js` bind guide/source/generated parity.
+3. **`2/4` — Map-of-maps and reverse reachability:**
+   `config/orientation-maps.json` generates `data/orientation-map.json` with
+   question/path indices and forward/reverse relationships.
+4. **`3/4` — Task-aware orientation packets:**
+   `lib/select-orientation-context.js` selects a bounded corridor with explicit
+   exclusions and gaps. Its text matching is deliberately literal, not semantic AI
+   inference.
+5. **`4/4` — Evaluation and closeout:**
+   `config/orientation-integrity-evaluation.json` and its generated evaluation
+   exercise cold start, mandatory foundation re-entry, routing, Development Standard
+   whole-feature reachability, partial results, public/private safety, and named
+   environment limits.
 
-Rows `1/4`–`4/4` form one authorized work window after this refinement. They may be
-implemented as a relational stack while predecessors remain open, provided every
-interval check stays healthy and each PR preserves its own review boundary.
+This lineage explains why the layers exist. It is not a command to replay their
+formation on a fresh entry.
 
 ## Known gaps preserved for later judgment
 
-- The architecture reading guide/source/projection gap is observed, not repaired here.
-- The cold-start “read first” conflict and `Readme.md` case mismatch have no dedicated
-  binding check.
+- Recorded continuity can lag live repository/provider state; structural continuity
+  checks do not turn an old narrative snapshot into current truth.
 - `current-work` is intentionally read-only and does not fetch; remote freshness may
   require a separately authorized fetch.
 - Open PRs without valid claim blocks remain visible warnings with unknown ownership.
 - Lattice coverage is partial, and `pe-014` function/value reverse traversal is unbuilt.
+- The task-aware selector matches authored task triggers literally. A semantically
+  related phrase that does not match is a `partial` routing result, not evidence that
+  the unmatched depth is irrelevant; use an exact question/path or follow a named
+  adjacent route. Conversely, `routed` proves only that a route matched; it does not
+  prove semantic comprehension.
 - Environment Health remains design-only.
-- No map-of-maps source or generated reverse index exists yet.
 - No measured token/context savings claim exists for task-aware selection.
 - Private capability status is intentionally not knowable from the public map.
 - Human acceptance remains unknown until Victor explicitly records it; expected
@@ -355,9 +389,10 @@ Stop and return to Victor/Vex when:
 - cleanup, reset, stash, deletion, force-push, or another user’s dirty work is implicated;
 - scope expands beyond Orientation Integrity `0/4`–`4/4`.
 
-## Row `0/4` completion boundary
+## Historical row `0/4` completion boundary
 
-This row is complete when a reviewer can use this document to:
+This was the original audit boundary and is retained as formation provenance, not as
+the current acceptance gate. At that baseline, a reviewer needed to use this document to:
 
 - identify the current cold-start front doors;
 - select a map from a real question without loading the full repository;
@@ -365,7 +400,7 @@ This row is complete when a reviewer can use this document to:
 - distinguish current, historical, proposed, generated, partial, private-reference,
   and unknown states;
 - find the strongest existing forward/reverse routes and the missing ones;
-- understand why architecture corpus parity is the next bounded repair;
+- understand why architecture corpus parity was the next bounded repair at that baseline;
 - preserve PR #128 and parallel private work without overlap or hidden state.
 
 It does not claim universal repository understanding, autonomous Vex completion,

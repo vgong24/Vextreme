@@ -8,7 +8,7 @@ This registry points to large external or cross-session discussions stored in
 `docs/continuity/context-notes/`. These notes may affect future architecture decisions, but are
 not themselves accepted architecture, active work queues, or append-only session logs.
 
-Use this file as the doorway. Do not add every context note directly to `CLAUDE.md`.
+Use this file as the doorway. Do not add every context note directly to `AGENTS.md`.
 
 ---
 
@@ -17,7 +17,7 @@ Use this file as the doorway. Do not add every context note directly to `CLAUDE.
 Add a context note here when:
 
 - the discussion happened outside the normal batch-session record
-- the reasoning is too large for `CLAUDE.md`
+- the reasoning is too large for `AGENTS.md`
 - future decisions could be worse if the reasoning is forgotten
 - the ideas are not yet specific enough to become `od-`, `pe-`, `td-`, architecture, or lesson
   entries

@@ -1,28 +1,31 @@
 # VEXTREME — Continuity Index
 
-**Read this file first. Always.**
+**When `AGENTS.md` routes you here for continuity, use this as the latest recorded
+narrative coordinate before descending into session history.**
 
-This is the entry point for any AI instance (or human) continuing work on
-this codebase. It tells you where you are, what's open, and where to go next.
-It is maintained by convention — each session updates the Current State section
-and the Open Work list before closing.
+This is the continuity entry point for any human or AI continuing work on this
+codebase. It is not the repository root router and does not replace live
+provider/current-work evidence. It records what the repository last narrated as
+current, what remained open at that recording point, and where the supporting
+session history lives.
 
 ---
 
-## If you are arriving cold
+## When AGENTS routes you here
 
-1. Read **Current State** below — one paragraph on where the system stands
-2. Read **Open Work** — what was unfinished when the last session ended
-3. Open the active batch directory (listed under **Batch Registry**) and read
-   the newest-dated session file — filenames are `YYYY-MM-DD-session-0NN.md`,
-   so the last file in `ls` order is the most recent session
-4. Cross-reference `docs/README.md` for architecture decisions and load order
-5. Use `docs/test-playground.html` (slug: `test-playground`) to verify the
-   live system before touching anything
+1. Read **Current State** below as a **dated recorded snapshot**, not as live provider truth.
+2. Read **Open Work** for unresolved items recorded at that same continuity boundary.
+3. Re-ground current repository/PR ownership with `npm run current-work` or the
+   available live provider evidence before treating either section as current now.
+4. Descend into the newest **relevant** session or PR decision record when the task
+   needs causal history, assumptions, or why a relationship moved. Do not read session
+   history merely to manufacture confidence.
+5. For accepted architecture, return to `docs/architecture/00-reading-guide.md` and
+   follow the owning source. Use `docs/Readme.md` and `docs/test-playground.html`
+   only when the task specifically implicates the historical v1 system.
 
-Do not start new work without reading the most recent session. Do not assume
-the system is in the state described in the README — the README documents
-intent, the continuity log documents reality.
+Recorded continuity can lag live work. A stale snapshot is a reason to re-ground the
+mutable facts, not a reason to replay history or treat old open work as current.
 
 ---
 

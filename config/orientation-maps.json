@@ -7,23 +7,70 @@
       "type": "routing",
       "scope": "repository-entry",
       "visibility": "public",
-      "authority": ["accepted", "partial"],
-      "sourcePaths": ["CLAUDE.md"],
+      "authority": [
+        "accepted",
+        "partial"
+      ],
+      "sourcePaths": [
+        "AGENTS.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "entry-order", "text": "What must a fresh instance read and verify first?" }
+        {
+          "id": "entry-order",
+          "text": "What must a fresh instance read and verify first?"
+        },
+        {
+          "id": "inherited-work-entry",
+          "text": "If I am continuing work another participant started, what decision record and checkpoint must I recover before changing it?"
+        }
       ],
-      "exclusions": ["live ownership", "complete architecture", "private implementation state"],
-      "triggers": ["cold start", "onboarding", "first read", "new instance"],
+      "exclusions": [
+        "live ownership",
+        "complete architecture",
+        "private implementation state"
+      ],
+      "triggers": [
+        "cold start",
+        "onboarding",
+        "first read",
+        "new instance",
+        "continue existing work",
+        "unfinished PR",
+        "successor handoff",
+        "predecessor work"
+      ],
       "forwardEdges": [
-        { "to": "culture", "relation": "requires-doctrine" },
-        { "to": "continuity", "relation": "routes-current-context" },
-        { "to": "work-coordination", "relation": "routes-live-work" },
-        { "to": "architecture", "relation": "routes-design" }
+        {
+          "to": "culture",
+          "relation": "requires-doctrine"
+        },
+        {
+          "to": "continuity",
+          "relation": "routes-current-context"
+        },
+        {
+          "to": "work-coordination",
+          "relation": "routes-live-work"
+        },
+        {
+          "to": "architecture",
+          "relation": "routes-design"
+        },
+        {
+          "to": "development-standard",
+          "relation": "routes-development-standard"
+        }
       ],
-      "health": { "state": "partial", "checker": "node lib/check-map-bindings.js" },
+      "health": {
+        "state": "partial",
+        "checker": "node lib/check-map-bindings.js"
+      },
       "freshness": "accepted-source-plus-live-verification",
-      "lastVerified": { "date": "2026-07-12", "evidence": "Orientation Integrity row 0 audit" },
+      "lastVerified": {
+        "date": "2026-12-04",
+        "evidence": "PR #617 plain-language cold-entry and inherited-work correction"
+      },
       "supersededBy": null
     },
     {
@@ -31,21 +78,71 @@
       "type": "doctrine",
       "scope": "reasoning-and-handoff",
       "visibility": "public",
-      "authority": ["accepted"],
-      "sourcePaths": ["docs/culture.md"],
+      "authority": [
+        "accepted"
+      ],
+      "sourcePaths": [
+        "docs/culture.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "interpretation-rules", "text": "How should ambiguity, maps, verification, and generated artifacts be interpreted?" }
+        {
+          "id": "foundation-reentry",
+          "text": "Which standing foundations must be carried or re-entered before this work proceeds?"
+        },
+        {
+          "id": "interpretation-rules",
+          "text": "How should ambiguity, maps, verification, and generated artifacts be interpreted?"
+        },
+        {
+          "id": "plain-language-grounding",
+          "text": "Can I explain the intended outcome, present evidence, missing facts, and next action without relying on repository shorthand?"
+        },
+        {
+          "id": "receive-scope-repair",
+          "text": "Have I received a fresh participant's actual contribution before scoping uncertainty or repairing drift?"
+        }
       ],
-      "exclusions": ["current queue state", "path ownership"],
-      "triggers": ["ambiguity", "generated artifact", "handoff", "integrity"],
+      "exclusions": [
+        "current queue state",
+        "path ownership"
+      ],
+      "triggers": [
+        "ambiguity",
+        "generated artifact",
+        "handoff",
+        "integrity",
+        "foundation",
+        "foundational change",
+        "owner unclear",
+        "source of truth",
+        "currentness conflict",
+        "partial result",
+        "fresh participant",
+        "companion instance",
+        "unfamiliar language",
+        "meaning drift",
+        "scope drift"
+      ],
       "forwardEdges": [
-        { "to": "continuity", "relation": "governs-handoff" },
-        { "to": "lessons", "relation": "routes-reusable-failures" }
+        {
+          "to": "continuity",
+          "relation": "governs-handoff"
+        },
+        {
+          "to": "lessons",
+          "relation": "routes-reusable-failures"
+        }
       ],
-      "health": { "state": "manual", "checker": null },
+      "health": {
+        "state": "manual",
+        "checker": null
+      },
       "freshness": "accepted-until-superseded",
-      "lastVerified": { "date": "2026-07-12", "evidence": "Orientation Integrity row 0 audit" },
+      "lastVerified": {
+        "date": "2026-12-04",
+        "evidence": "PR #617 meaning-first foundation and Receive-Scope-Repair alignment"
+      },
       "supersededBy": null
     },
     {
@@ -53,22 +150,65 @@
       "type": "narrative-index",
       "scope": "accepted-history-and-current-context",
       "visibility": "public",
-      "authority": ["accepted", "historical", "partial"],
-      "sourcePaths": ["docs/continuity/INDEX.md", "docs/continuity/CONTEXT-NOTES.md"],
+      "authority": [
+        "accepted",
+        "historical",
+        "partial"
+      ],
+      "sourcePaths": [
+        "docs/continuity/INDEX.md",
+        "docs/continuity/CONTEXT-NOTES.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "current-narrative", "text": "What changed recently, why, and which continuity record is active?" },
-        { "id": "preserved-reasoning", "text": "Which preserved reasoning applies to this task?" }
+        {
+          "id": "current-narrative",
+          "text": "What changed recently, why, and which continuity record is active?"
+        },
+        {
+          "id": "preserved-reasoning",
+          "text": "Which preserved reasoning applies to this task?"
+        },
+        {
+          "id": "inherited-work-context",
+          "text": "What was the prior participant trying to finish, what already completed, what failed, and what remains?"
+        }
       ],
-      "exclusions": ["unmerged PR state", "live availability", "implementation authority"],
-      "triggers": ["recent change", "session", "context note", "why did this move"],
+      "exclusions": [
+        "unmerged PR state",
+        "live availability",
+        "implementation authority"
+      ],
+      "triggers": [
+        "recent change",
+        "session",
+        "context note",
+        "why did this move",
+        "continue existing work",
+        "unfinished PR",
+        "successor handoff",
+        "predecessor",
+        "latest checkpoint"
+      ],
       "forwardEdges": [
-        { "to": "work-coordination", "relation": "requires-live-queue-check" },
-        { "to": "architecture", "relation": "routes-adopted-design" }
+        {
+          "to": "work-coordination",
+          "relation": "requires-live-queue-check"
+        },
+        {
+          "to": "architecture",
+          "relation": "routes-adopted-design"
+        }
       ],
-      "health": { "state": "checked-partial", "checker": "node lib/check-map-bindings.js" },
+      "health": {
+        "state": "checked-partial",
+        "checker": "node lib/check-map-bindings.js"
+      },
       "freshness": "accepted-history-plus-lag-report",
-      "lastVerified": { "date": "2026-07-12", "evidence": "map bindings and continuity-lag check" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "map bindings and continuity-lag check"
+      },
       "supersededBy": null
     },
     {
@@ -76,22 +216,58 @@
       "type": "live-registry",
       "scope": "participants-claims-and-bounded-paths",
       "visibility": "public",
-      "authority": ["accepted", "observed", "partial"],
-      "sourcePaths": ["config/work-coordination.json"],
+      "authority": [
+        "accepted",
+        "observed",
+        "partial"
+      ],
+      "sourcePaths": [
+        "config/work-coordination.json"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "current-work", "text": "Which participants and paths have visible active, waiting, or review claims?" },
-        { "id": "worker-availability", "text": "Is a registered worker actually available?" }
+        {
+          "id": "current-work",
+          "text": "Which participants and paths have visible active, waiting, or review claims?"
+        },
+        {
+          "id": "worker-availability",
+          "text": "Is a registered worker actually available?"
+        }
       ],
-      "exclusions": ["implementation permission", "human acceptance", "private work state", "inferred availability"],
-      "triggers": ["current work", "claim", "ownership", "worker", "window", "PR queue"],
+      "exclusions": [
+        "implementation permission",
+        "human acceptance",
+        "private work state",
+        "inferred availability"
+      ],
+      "triggers": [
+        "current work",
+        "claim",
+        "ownership",
+        "worker",
+        "window",
+        "PR queue"
+      ],
       "forwardEdges": [
-        { "to": "continuity", "relation": "adds-live-state-to-history" },
-        { "to": "public-private-boundary", "relation": "constrains-disclosure" }
+        {
+          "to": "continuity",
+          "relation": "adds-live-state-to-history"
+        },
+        {
+          "to": "public-private-boundary",
+          "relation": "constrains-disclosure"
+        }
       ],
-      "health": { "state": "live-required", "checker": "npm run current-work" },
+      "health": {
+        "state": "live-required",
+        "checker": "npm run current-work"
+      },
       "freshness": "live-open-pr-observation",
-      "lastVerified": { "date": "2026-07-12", "evidence": "live current-work report; unclaimed PR warning preserved" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "live current-work report; unclaimed PR warning preserved"
+      },
       "supersededBy": null
     },
     {
@@ -99,22 +275,118 @@
       "type": "design-corpus",
       "scope": "accepted-system-decisions",
       "visibility": "public",
-      "authority": ["accepted", "generated"],
-      "sourcePaths": ["docs/architecture"],
-      "projectionPaths": ["docs/architecture.md"],
+      "authority": [
+        "accepted",
+        "generated"
+      ],
+      "sourcePaths": [
+        "docs/architecture/00-reading-guide.md",
+        "docs/architecture"
+      ],
+      "projectionPaths": [
+        "docs/architecture.md"
+      ],
       "questions": [
-        { "id": "governing-architecture", "text": "Which accepted design constraint governs this task?" },
-        { "id": "architecture-projection", "text": "Does the assembled architecture match every numbered source?" }
+        {
+          "id": "governing-architecture",
+          "text": "Which accepted design constraint governs this task?"
+        },
+        {
+          "id": "architecture-projection",
+          "text": "Does the assembled architecture match every numbered source?"
+        }
       ],
-      "exclusions": ["live implementation status", "open ownership"],
-      "triggers": ["architecture", "design constraint", "source projection", "where should this file live"],
+      "exclusions": [
+        "live implementation status",
+        "open ownership"
+      ],
+      "triggers": [
+        "architecture",
+        "design constraint",
+        "source projection",
+        "where should this file live"
+      ],
       "forwardEdges": [
-        { "to": "lattice", "relation": "expands-file-impact" },
-        { "to": "work-coordination", "relation": "checks-live-ownership" }
+        {
+          "to": "lattice",
+          "relation": "expands-file-impact"
+        },
+        {
+          "to": "work-coordination",
+          "relation": "checks-live-ownership"
+        }
       ],
-      "health": { "state": "checked", "checker": "node lib/check-architecture-integrity.js" },
+      "health": {
+        "state": "checked",
+        "checker": "node lib/check-architecture-integrity.js"
+      },
       "freshness": "exact-source-projection-parity",
-      "lastVerified": { "date": "2026-07-12", "evidence": "Orientation Integrity row 1 checker" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "Orientation Integrity row 1 checker"
+      },
+      "supersededBy": null
+    },
+    {
+      "id": "development-standard",
+      "type": "development-standard-family",
+      "scope": "cross-product-feature-architecture-and-whole-feature-coherence",
+      "visibility": "public",
+      "authority": [
+        "accepted",
+        "proposed",
+        "partial"
+      ],
+      "sourcePaths": [
+        "pages/vexarchitecture-first-stable-body.html",
+        "pages/vexarchitecture-live-demonstration.html",
+        "pages/vexarchitecture-experience-graph-standard.html"
+      ],
+      "projectionPaths": [],
+      "questions": [
+        {
+          "id": "development-standard",
+          "text": "Which Development Standard surface answers this feature architecture question?"
+        },
+        {
+          "id": "whole-feature-coherence",
+          "text": "How should a whole human/Vex feature remain recognizable across rightful owners?"
+        }
+      ],
+      "exclusions": [
+        "runtime State authority",
+        "implementation-template authority",
+        "live product truth",
+        "live work ownership"
+      ],
+      "triggers": [
+        "Development Standard",
+        "whole-feature coherence",
+        "feature behavior",
+        "Experience Graph",
+        "Builder Field Guide",
+        "Live Demonstration",
+        "cross-product feature architecture"
+      ],
+      "forwardEdges": [
+        {
+          "to": "architecture",
+          "relation": "uses-rightful-owner-architecture"
+        },
+        {
+          "to": "work-coordination",
+          "relation": "checks-live-realization-ownership"
+        }
+      ],
+      "health": {
+        "state": "checked-partial",
+        "checker": "node --test tests/146-vexarchitecture-builder-guide.test.js tests/147-vexarchitecture-live-demonstration.test.js tests/148-vexarchitecture-experience-graph-standard.test.js"
+      },
+      "freshness": "accepted-two-surface-plus-stacked-experience-graph-candidate",
+      "lastVerified": {
+        "date": "2026-12-03",
+        "evidence": "Builder Field Guide and Live Demonstration accepted; Experience Graph #616 exact stacked candidate"
+      },
       "supersededBy": null
     },
     {
@@ -122,22 +394,55 @@
       "type": "dependency-graph",
       "scope": "mapped-file-impact",
       "visibility": "public",
-      "authority": ["accepted", "partial"],
-      "sourcePaths": ["docs/lattice-map.json"],
+      "authority": [
+        "accepted",
+        "partial"
+      ],
+      "sourcePaths": [
+        "docs/lattice-map.json"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "change-impact", "text": "What else must be checked if this mapped file changes?" },
-        { "id": "file-origin", "text": "Which mapped file reads, writes, loads, or tests this path?" }
+        {
+          "id": "change-impact",
+          "text": "What else must be checked if this mapped file changes?"
+        },
+        {
+          "id": "file-origin",
+          "text": "Which mapped file reads, writes, loads, or tests this path?"
+        }
       ],
-      "exclusions": ["complete repository coverage", "full symbol or runtime-value lineage"],
-      "triggers": ["change impact", "reads", "writes", "loaded by", "tested by", "dependency"],
+      "exclusions": [
+        "complete repository coverage",
+        "full symbol or runtime-value lineage"
+      ],
+      "triggers": [
+        "change impact",
+        "reads",
+        "writes",
+        "loaded by",
+        "tested by",
+        "dependency"
+      ],
       "forwardEdges": [
-        { "to": "terrain", "relation": "contributes-structure" },
-        { "to": "architecture", "relation": "returns-to-design-constraint" }
+        {
+          "to": "terrain",
+          "relation": "contributes-structure"
+        },
+        {
+          "to": "architecture",
+          "relation": "returns-to-design-constraint"
+        }
       ],
-      "health": { "state": "checked-partial", "checker": "node lib/check-lattice-edges.js" },
+      "health": {
+        "state": "checked-partial",
+        "checker": "node lib/check-lattice-edges.js"
+      },
       "freshness": "generated-headers-plus-edge-check",
-      "lastVerified": { "date": "2026-07-12", "evidence": "377 checked edges; explicit skips retained" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "377 checked edges; explicit skips retained"
+      },
       "supersededBy": null
     },
     {
@@ -145,21 +450,52 @@
       "type": "navigable-projection",
       "scope": "repository-structure-and-health",
       "visibility": "public",
-      "authority": ["generated", "partial"],
-      "sourcePaths": ["docs/lattice-map.json", "data/status.json"],
-      "projectionPaths": ["data/terrain-map.json", "pages/terrain-map.html"],
+      "authority": [
+        "generated",
+        "partial"
+      ],
+      "sourcePaths": [
+        "docs/lattice-map.json",
+        "data/status.json"
+      ],
+      "projectionPaths": [
+        "data/terrain-map.json",
+        "pages/terrain-map.html"
+      ],
       "questions": [
-        { "id": "terrain-navigation", "text": "Where can I navigate the repository structure and its mapped health?" }
+        {
+          "id": "terrain-navigation",
+          "text": "Where can I navigate the repository structure and its mapped health?"
+        }
       ],
-      "exclusions": ["source authority", "complete repository coverage"],
-      "triggers": ["terrain", "navigate repository", "map visualization"],
+      "exclusions": [
+        "source authority",
+        "complete repository coverage"
+      ],
+      "triggers": [
+        "terrain",
+        "navigate repository",
+        "map visualization"
+      ],
       "forwardEdges": [
-        { "to": "lattice", "relation": "returns-to-structural-source" },
-        { "to": "status", "relation": "returns-to-health-source" }
+        {
+          "to": "lattice",
+          "relation": "returns-to-structural-source"
+        },
+        {
+          "to": "status",
+          "relation": "returns-to-health-source"
+        }
       ],
-      "health": { "state": "checked-partial", "checker": "node --test tests/28-build-terrain-map.test.js" },
+      "health": {
+        "state": "checked-partial",
+        "checker": "node --test tests/28-build-terrain-map.test.js"
+      },
       "freshness": "generated-from-lattice-and-status",
-      "lastVerified": { "date": "2026-07-12", "evidence": "row 0 projection inventory" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "row 0 projection inventory"
+      },
       "supersededBy": null
     },
     {
@@ -167,21 +503,53 @@
       "type": "queue-registry",
       "scope": "debt-enhancements-and-open-questions",
       "visibility": "public",
-      "authority": ["accepted", "generated"],
-      "sourcePaths": ["data/status"],
-      "projectionPaths": ["data/status.json"],
+      "authority": [
+        "accepted",
+        "generated"
+      ],
+      "sourcePaths": [
+        "data/status"
+      ],
+      "projectionPaths": [
+        "data/status.json"
+      ],
       "questions": [
-        { "id": "known-gap", "text": "Which debt, enhancement, assumption, or discussion is already recorded?" }
+        {
+          "id": "known-gap",
+          "text": "Which debt, enhancement, assumption, or discussion is already recorded?"
+        }
       ],
-      "exclusions": ["selection priority", "implementation permission", "live ownership"],
-      "triggers": ["tech debt", "planned enhancement", "open discussion", "known gap", "status"],
+      "exclusions": [
+        "selection priority",
+        "implementation permission",
+        "live ownership"
+      ],
+      "triggers": [
+        "tech debt",
+        "planned enhancement",
+        "open discussion",
+        "known gap",
+        "status"
+      ],
       "forwardEdges": [
-        { "to": "terrain", "relation": "feeds-health-projection" },
-        { "to": "work-coordination", "relation": "requires-selection-and-claim" }
+        {
+          "to": "terrain",
+          "relation": "feeds-health-projection"
+        },
+        {
+          "to": "work-coordination",
+          "relation": "requires-selection-and-claim"
+        }
       ],
-      "health": { "state": "checked", "checker": "node --test tests/10-build-status.test.js" },
+      "health": {
+        "state": "checked",
+        "checker": "node --test tests/10-build-status.test.js"
+      },
       "freshness": "generated-from-authored-status-items",
-      "lastVerified": { "date": "2026-07-12", "evidence": "row 0 status inventory" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "row 0 status inventory"
+      },
       "supersededBy": null
     },
     {
@@ -189,21 +557,54 @@
       "type": "health-projection",
       "scope": "public-page-wiring-reachability-and-evidence",
       "visibility": "public",
-      "authority": ["generated", "partial"],
-      "sourcePaths": ["pages"],
-      "projectionPaths": ["data/page-health.json"],
+      "authority": [
+        "generated",
+        "partial"
+      ],
+      "sourcePaths": [
+        "pages"
+      ],
+      "projectionPaths": [
+        "data/page-health.json"
+      ],
       "questions": [
-        { "id": "page-health", "text": "Is a page wired, reachable, identified, localized, and evidenced?" }
+        {
+          "id": "page-health",
+          "text": "Is a page wired, reachable, identified, localized, and evidenced?"
+        }
       ],
-      "exclusions": ["visual correctness without inspection", "source authority", "private pages"],
-      "triggers": ["page", "reachable", "navigation", "FAB", "screenshot", "page health"],
+      "exclusions": [
+        "visual correctness without inspection",
+        "source authority",
+        "private pages"
+      ],
+      "triggers": [
+        "page",
+        "reachable",
+        "navigation",
+        "FAB",
+        "screenshot",
+        "page health"
+      ],
       "forwardEdges": [
-        { "to": "terrain", "relation": "contributes-page-health" },
-        { "to": "architecture", "relation": "returns-to-page-constraints" }
+        {
+          "to": "terrain",
+          "relation": "contributes-page-health"
+        },
+        {
+          "to": "architecture",
+          "relation": "returns-to-page-constraints"
+        }
       ],
-      "health": { "state": "checked-partial", "checker": "node --test tests/44-page-health.test.js" },
+      "health": {
+        "state": "checked-partial",
+        "checker": "node --test tests/44-page-health.test.js"
+      },
       "freshness": "generated-from-public-page-facts",
-      "lastVerified": { "date": "2026-07-12", "evidence": "row 0 page-health inventory" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "row 0 page-health inventory"
+      },
       "supersededBy": null
     },
     {
@@ -211,21 +612,52 @@
       "type": "failure-knowledge",
       "scope": "reusable-repository-lessons",
       "visibility": "public",
-      "authority": ["accepted", "historical", "generated"],
-      "sourcePaths": ["config/lessons"],
-      "projectionPaths": ["data/lessons.json"],
+      "authority": [
+        "accepted",
+        "historical",
+        "generated"
+      ],
+      "sourcePaths": [
+        "config/lessons"
+      ],
+      "projectionPaths": [
+        "data/lessons.json"
+      ],
       "questions": [
-        { "id": "reusable-failure", "text": "Has this failure pattern already been learned and recorded?" }
+        {
+          "id": "reusable-failure",
+          "text": "Has this failure pattern already been learned and recorded?"
+        }
       ],
-      "exclusions": ["mandatory cold-start reading", "live queue state"],
-      "triggers": ["lesson", "failure pattern", "regression", "known mistake"],
+      "exclusions": [
+        "mandatory cold-start reading",
+        "live queue state"
+      ],
+      "triggers": [
+        "lesson",
+        "failure pattern",
+        "regression",
+        "known mistake"
+      ],
       "forwardEdges": [
-        { "to": "culture", "relation": "supports-doctrine" },
-        { "to": "status", "relation": "may-identify-open-repair" }
+        {
+          "to": "culture",
+          "relation": "supports-doctrine"
+        },
+        {
+          "to": "status",
+          "relation": "may-identify-open-repair"
+        }
       ],
-      "health": { "state": "checked", "checker": "node --test tests/17-build-lessons.test.js" },
+      "health": {
+        "state": "checked",
+        "checker": "node --test tests/17-build-lessons.test.js"
+      },
       "freshness": "generated-from-authored-lessons",
-      "lastVerified": { "date": "2026-07-12", "evidence": "row 0 lessons inventory" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "row 0 lessons inventory"
+      },
       "supersededBy": null
     },
     {
@@ -233,20 +665,46 @@
       "type": "proposed-capability-map",
       "scope": "local-environment-evidence",
       "visibility": "public",
-      "authority": ["proposed", "unknown"],
-      "sourcePaths": ["docs/process/environment-health-design.md"],
+      "authority": [
+        "proposed",
+        "unknown"
+      ],
+      "sourcePaths": [
+        "docs/process/environment-health-design.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "environment-capability", "text": "What can this machine or session verifiably do right now?" }
+        {
+          "id": "environment-capability",
+          "text": "What can this machine or session verifiably do right now?"
+        }
       ],
-      "exclusions": ["inferred capability", "authorization", "implemented all-in-one command"],
-      "triggers": ["environment", "machine capability", "tool available", "authentication"],
+      "exclusions": [
+        "inferred capability",
+        "authorization",
+        "implemented all-in-one command"
+      ],
+      "triggers": [
+        "environment",
+        "machine capability",
+        "tool available",
+        "authentication"
+      ],
       "forwardEdges": [
-        { "to": "work-coordination", "relation": "does-not-imply-availability" }
+        {
+          "to": "work-coordination",
+          "relation": "does-not-imply-availability"
+        }
       ],
-      "health": { "state": "proposed", "checker": null },
+      "health": {
+        "state": "proposed",
+        "checker": null
+      },
       "freshness": "requires-present-command-evidence",
-      "lastVerified": { "date": "2026-07-12", "evidence": "design exists; complete command not implemented" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "design exists; complete command not implemented"
+      },
       "supersededBy": null
     },
     {
@@ -254,18 +712,45 @@
       "type": "visibility-boundary",
       "scope": "public-safe-routing",
       "visibility": "public-boundary",
-      "authority": ["accepted", "partial", "private-reference"],
-      "sourcePaths": ["docs/process/public-private-boundary.md"],
+      "authority": [
+        "accepted",
+        "partial",
+        "private-reference"
+      ],
+      "sourcePaths": [
+        "docs/process/public-private-boundary.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "visibility-boundary", "text": "What may public orientation state about private capabilities or repositories?" }
+        {
+          "id": "visibility-boundary",
+          "text": "What may public orientation state about private capabilities or repositories?"
+        }
       ],
-      "exclusions": ["private algorithms", "private counts", "private roadmap state", "credentials", "client data"],
-      "triggers": ["private", "public boundary", "SDK", "disclosure", "convergence"],
+      "exclusions": [
+        "private algorithms",
+        "private counts",
+        "private roadmap state",
+        "credentials",
+        "client data"
+      ],
+      "triggers": [
+        "private",
+        "public boundary",
+        "SDK",
+        "disclosure",
+        "convergence"
+      ],
       "forwardEdges": [],
-      "health": { "state": "manual", "checker": null },
+      "health": {
+        "state": "manual",
+        "checker": null
+      },
       "freshness": "accepted-boundary-plus-task-review",
-      "lastVerified": { "date": "2026-07-12", "evidence": "Orientation Integrity public/private review" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "Orientation Integrity public/private review"
+      },
       "supersededBy": null
     },
     {
@@ -273,20 +758,44 @@
       "type": "historical-architecture",
       "scope": "legacy-squarespace-system",
       "visibility": "public",
-      "authority": ["historical"],
-      "sourcePaths": ["docs/Readme.md"],
+      "authority": [
+        "historical"
+      ],
+      "sourcePaths": [
+        "docs/Readme.md"
+      ],
       "projectionPaths": [],
       "questions": [
-        { "id": "legacy-v1", "text": "How did the legacy v1 Squarespace system work?" }
+        {
+          "id": "legacy-v1",
+          "text": "How did the legacy v1 Squarespace system work?"
+        }
       ],
-      "exclusions": ["active v2 state", "current implementation authority"],
-      "triggers": ["v1", "legacy", "Squarespace", "historical loader"],
+      "exclusions": [
+        "active v2 state",
+        "current implementation authority"
+      ],
+      "triggers": [
+        "v1",
+        "legacy",
+        "Squarespace",
+        "historical loader"
+      ],
       "forwardEdges": [
-        { "to": "architecture", "relation": "contrasts-with-current-design" }
+        {
+          "to": "architecture",
+          "relation": "contrasts-with-current-design"
+        }
       ],
-      "health": { "state": "historical", "checker": null },
+      "health": {
+        "state": "historical",
+        "checker": null
+      },
       "freshness": "historical-only",
-      "lastVerified": { "date": "2026-07-12", "evidence": "row 0 historical-route inventory" },
+      "lastVerified": {
+        "date": "2026-07-12",
+        "evidence": "row 0 historical-route inventory"
+      },
       "supersededBy": "architecture"
     }
   ]

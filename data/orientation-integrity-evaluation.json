@@ -6,7 +6,7 @@
   "summary": {
     "invariants": 6,
     "failedInvariants": 0,
-    "scenarios": 10,
+    "scenarios": 13,
     "failedScenarios": 0
   },
   "invariants": [
@@ -28,23 +28,23 @@
     {
       "name": "forward-reverse-parity",
       "pass": true,
-      "detail": "13 maps"
+      "detail": "14 maps"
     },
     {
       "name": "question-targets-exist",
       "pass": true,
-      "detail": "17 question routes"
+      "detail": "24 question routes"
     },
     {
       "name": "registry-path-boundary",
       "pass": true,
-      "detail": "21 registered source/projection paths"
+      "detail": "25 registered source/projection paths"
     }
   ],
   "scenarios": [
     {
       "id": "cold-start-entry",
-      "description": "Explicit onboarding is fully routed by the safety baseline.",
+      "description": "Explicit onboarding carries the complete documented entry set while preserving the boundary that routing is not semantic comprehension.",
       "pass": true,
       "checks": [
         {
@@ -55,56 +55,132 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "5 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         },
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
+          "detail": ""
         },
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
-          "work-coordination"
+          "culture",
+          "work-coordination",
+          "continuity",
+          "architecture"
         ],
         "reads": [
-          "CLAUDE.md",
-          "config/work-coordination.json"
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
         ],
         "healthChecks": [
           "node lib/check-map-bindings.js",
-          "npm run current-work"
+          "npm run current-work",
+          "node lib/check-architecture-integrity.js"
         ],
-        "gaps": [
-          "No task-specific trigger matched; packet remains at the safety baseline."
-        ]
+        "gaps": []
       }
     },
     {
-      "id": "architecture-source-change",
-      "description": "An architecture source path routes to the corpus without bulk graph expansion.",
+      "id": "inherited-work-entry",
+      "description": "A fresh successor continuing unfinished work is routed through live work, causal continuity, and architecture instead of treating the current diff as the whole trajectory.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "5 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "culture",
+          "work-coordination",
+          "continuity",
+          "architecture"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work",
+          "node lib/check-architecture-integrity.js"
+        ],
+        "gaps": []
+      }
+    },
+    {
+      "id": "foundation-reentry",
+      "description": "Foundational ambiguity routes back to the mandatory culture foundation instead of allowing prior orientation to become permanent clearance.",
       "pass": true,
       "checks": [
         {
@@ -120,17 +196,17 @@
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, architecture"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, architecture"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -140,19 +216,82 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
+          "work-coordination"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work"
+        ],
+        "gaps": []
+      }
+    },
+    {
+      "id": "architecture-source-change",
+      "description": "An architecture source path routes to the corpus without bulk graph expansion.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "4 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, architecture"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, architecture"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "culture",
           "work-coordination",
           "architecture"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
+          "docs/architecture/00-reading-guide.md",
           "docs/architecture",
           "docs/architecture.md"
         ],
@@ -160,6 +299,71 @@
           "node lib/check-map-bindings.js",
           "npm run current-work",
           "node lib/check-architecture-integrity.js"
+        ],
+        "gaps": []
+      }
+    },
+    {
+      "id": "development-standard-whole-feature",
+      "description": "Whole-feature coherence routes to the three Development Standard surfaces without inferring implementation authority.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "4 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, development-standard"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, development-standard"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "culture",
+          "work-coordination",
+          "development-standard"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "pages/vexarchitecture-first-stable-body.html",
+          "pages/vexarchitecture-live-demonstration.html",
+          "pages/vexarchitecture-experience-graph-standard.html"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work",
+          "node --test tests/146-vexarchitecture-builder-guide.test.js tests/147-vexarchitecture-live-demonstration.test.js tests/148-vexarchitecture-experience-graph-standard.test.js"
         ],
         "gaps": []
       }
@@ -177,22 +381,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lattice"
+          "detail": "cold-start, culture, work-coordination, lattice"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lattice"
+          "detail": "cold-start, culture, work-coordination, lattice"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/lattice-map.json"
         },
         {
           "name": "required-gaps",
@@ -202,18 +406,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/lattice-map.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/lattice-map.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "lattice"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/lattice-map.json"
         ],
@@ -238,51 +444,51 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "3 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
+          "detail": ""
         },
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
           "node lib/check-map-bindings.js",
           "npm run current-work"
         ],
-        "gaps": [
-          "No task-specific trigger matched; packet remains at the safety baseline."
-        ]
+        "gaps": []
       }
     },
     {
@@ -298,22 +504,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, page-health"
+          "detail": "cold-start, culture, work-coordination, page-health"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, page-health"
+          "detail": "cold-start, culture, work-coordination, page-health"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages, data/page-health.json"
         },
         {
           "name": "required-gaps",
@@ -323,18 +529,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, pages, data/page-health.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, pages, data/page-health.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "page-health"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "pages",
           "data/page-health.json"
@@ -360,22 +568,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, v1-history"
+          "detail": "cold-start, culture, work-coordination, v1-history"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, v1-history"
+          "detail": "cold-start, culture, work-coordination, v1-history"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/Readme.md"
         },
         {
           "name": "required-gaps",
@@ -385,18 +593,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/Readme.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/Readme.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "v1-history"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/Readme.md"
         ],
@@ -420,22 +630,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "2 <= 5"
+          "detail": "3 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination"
+          "detail": "cold-start, culture, work-coordination"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         },
         {
           "name": "required-gaps",
@@ -445,17 +655,19 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
         }
       ],
       "packet": {
         "status": "partial",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json"
         ],
         "healthChecks": [
@@ -480,22 +692,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, public-private-boundary"
+          "detail": "cold-start, culture, work-coordination, public-private-boundary"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, public-private-boundary"
+          "detail": "cold-start, culture, work-coordination, public-private-boundary"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         },
         {
           "name": "required-gaps",
@@ -505,18 +717,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/public-private-boundary.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/public-private-boundary.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "public-private-boundary"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/process/public-private-boundary.md"
         ],
@@ -540,22 +754,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, environment-capability"
+          "detail": "cold-start, culture, work-coordination, environment-capability"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, environment-capability"
+          "detail": "cold-start, culture, work-coordination, environment-capability"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/environment-health-design.md"
         },
         {
           "name": "required-gaps",
@@ -565,18 +779,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, docs/process/environment-health-design.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/process/environment-health-design.md"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "environment-capability"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "docs/process/environment-health-design.md"
         ],
@@ -600,22 +816,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "4 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lessons"
+          "detail": "cold-start, culture, work-coordination, lessons"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, work-coordination, lessons"
+          "detail": "cold-start, culture, work-coordination, lessons"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, config/lessons, data/lessons.json"
         },
         {
           "name": "required-gaps",
@@ -625,18 +841,20 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "CLAUDE.md, config/work-coordination.json, config/lessons, data/lessons.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, config/lessons, data/lessons.json"
         }
       ],
       "packet": {
         "status": "routed",
         "maps": [
           "cold-start",
+          "culture",
           "work-coordination",
           "lessons"
         ],
         "reads": [
-          "CLAUDE.md",
+          "AGENTS.md",
+          "docs/culture.md",
           "config/work-coordination.json",
           "config/lessons",
           "data/lessons.json"
@@ -651,7 +869,7 @@
     }
   ],
   "interpretation": {
-    "passMeans": "The declared deterministic orientation contracts hold for this source state.",
-    "passDoesNotMean": "Victor reviewed or accepted the PRs, private state was inspected, or implementation authority was granted."
+    "passMeans": "The declared deterministic route, map, and scenario contracts agree for this source state.",
+    "passDoesNotMean": "A fresh participant understood the human intention, completed all downstream reading, verified mutable live state, or received permission to act; nor does it mean Victor reviewed or accepted the PRs or private state was inspected."
   }
 }

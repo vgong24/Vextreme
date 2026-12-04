@@ -1002,7 +1002,7 @@
     },
     "lib/audit-pages.js": {
       "role": "page wiring auditor — read-only report of which pages/*.html are wired to a God Script, blocked, or intentionally skipped",
-      "context": "The canonical way to answer 'what's the current wiring status' without manually reading every page. CLAUDE.md points here instead of describing wiring status in prose, since prose goes stale and this doesn't — it reads dist/ and pages/ directly on every run. Generated/dev/compatibility-shim exceptions remain in SKIP_PAGES; institutional identity is derived from config/institutional-surfaces.json and merged into AUTO_DISCOVERY_EXCLUSIONS. getRecordPageSlugs consumes that exclusion map plus existing non-production data/viewmodels.json classification so generated/dev/compatibility-shim, institutional, and already-classified demo/staging/experimental surfaces cannot leak back into Terrain Content as fake uncurated records. Production viewmodel pages remain records.",
+      "context": "The canonical way to answer 'what's the current wiring status' without manually reading every page. README.md points here instead of duplicating wiring status in mutable startup prose, since prose goes stale and this doesn't — it reads dist/ and pages/ directly on every run. Generated/dev/compatibility-shim exceptions remain in SKIP_PAGES; institutional identity is derived from config/institutional-surfaces.json and merged into AUTO_DISCOVERY_EXCLUSIONS. getRecordPageSlugs consumes that exclusion map plus existing non-production data/viewmodels.json classification so generated/dev/compatibility-shim, institutional, and already-classified demo/staging/experimental surfaces cannot leak back into Terrain Content as fake uncurated records. Production viewmodel pages remain records.",
       "reads": [
         "pages/*.html (checks for a dist/vextreme-{slug}.js script src)",
         "dist/*.js (checks which God Scripts exist)",
@@ -1014,7 +1014,7 @@
       ],
       "loadedBy": [
         "manual run: node lib/audit-pages.js",
-        "CLAUDE.md (points here as the wiring-status source of truth)",
+        "README.md (points here as the wiring-status source of truth)",
         "lib/check-key-alignment.js (imports AUTO_DISCOVERY_EXCLUSIONS + getPageSlugs)",
         "lib/build-index.js (AUTO_DISCOVERY_EXCLUSIONS + getPageSlugs, feeds auto-discovery)",
         "lib/build-archives.js (same shared exclusion, independently — see pe-011)",
@@ -1031,8 +1031,7 @@
       "testedBy": [],
       "changeMap": {
         "a page becomes wired/unwired": [
-          "SKIP_PAGES or BLOCKERS entry in this file may need updating if the reason changes",
-          "CLAUDE.md 'Current blockers' section (prose summary — keep loosely in sync)"
+          "SKIP_PAGES or BLOCKERS entry in this file may need updating if the reason changes"
         ],
         "SKIP_PAGES / record-page exclusion shape changed": [
           "lib/check-key-alignment.js (destructures AUTO_DISCOVERY_EXCLUSIONS + getPageSlugs)",
@@ -2110,7 +2109,7 @@
           "tests/24-append-session-continuation.test.js"
         ],
         "VXG marker completion rule changed": [
-          "CLAUDE.md (continuity marker rule)",
+          "docs/culture.md (continuity marker rule)",
           "docs/continuity/INDEX.md (continuity rules)",
           "docs/continuity/batch-003/README.md",
           "tests/24-append-session-continuation.test.js"
@@ -2123,9 +2122,9 @@
     },
     "lib/check-map-bindings.js": {
       "role": "pe-013 layered-maps drift detector — verifies the bindings between cold-start maps and the files they claim to bind",
-      "context": "Built in Session 024 after Session 023's continuity entries were injected into the wrong session record and nothing mechanical noticed: INDEX.md claimed one latest session while the record held another. The layered-maps culture (docs/culture.md) says every new context layer needs the health check that would detect its map drifting; this is that check for the continuity layer. Checks: CLAUDE.md → CONTEXT-NOTES.md pointer; CONTEXT-NOTES.md Notes table ↔ context-notes/*.md both directions; Batch Registry rows exist, exactly one active row, last, agreeing with the Active batch line; directory-form batch has README.md and convention-named session files inside the declared range; INDEX.md's 'Last updated: Session NNN' equals the newest session file on disk. Any finding exits 1 — drift posture like build-lattice-headers --check, not informational like check-key-alignment.",
+      "context": "Built in Session 024 after Session 023's continuity entries were injected into the wrong session record and nothing mechanical noticed: INDEX.md claimed one latest session while the record held another. The layered-maps culture (docs/culture.md) says every new context layer needs the health check that would detect its map drifting; this is that check for the continuity layer. Checks: AGENTS.md → CONTEXT-NOTES.md pointer; CONTEXT-NOTES.md Notes table ↔ context-notes/*.md both directions; Batch Registry rows exist, exactly one active row, last, agreeing with the Active batch line; directory-form batch has README.md and convention-named session files inside the declared range; INDEX.md's 'Last updated: Session NNN' equals the newest session file on disk. Any finding exits 1 — drift posture like build-lattice-headers --check, not informational like check-key-alignment.",
       "reads": [
-        "CLAUDE.md (CONTEXT-NOTES.md pointer)",
+        "AGENTS.md (CONTEXT-NOTES.md pointer)",
         "docs/continuity/INDEX.md (batch registry, Active batch line, Last updated line)",
         "docs/continuity/CONTEXT-NOTES.md (Notes table rows)",
         "docs/continuity/context-notes/ directory listing",

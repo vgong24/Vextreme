@@ -17,7 +17,7 @@ public-safe participant references and fail-closed policy.
 
 ## Cold-start flow
 
-1. Complete the `CLAUDE.md` reading sequence.
+1. Enter through `AGENTS.md` and complete the question-shaped prerequisites it routes for the work.
 2. Run `npm run current-work`.
 3. Read every validated claim touching the paths you intend to change.
 4. If GitHub state is unavailable, a lease is expired, a claim is malformed, or
