@@ -1,8 +1,8 @@
 # Vextreme
 
 VexLife Website and all related documents — a personal content archive with
-its own build pipeline, hosted two ways, that a Claude Code instance can
-develop autonomously alongside Victor Gong.
+its own build pipeline, hosted two ways, that human and AI collaborators can
+develop alongside Victor Gong.
 
 This file is the orientation for a new visitor. It stays short on purpose —
 each section below points at the file that actually owns that depth.
