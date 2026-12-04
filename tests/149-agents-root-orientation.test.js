@@ -120,5 +120,24 @@ test('ORIENTATION ROOT: continuity is subordinate to root entry rather than a co
   assert.ok(index.includes('Recorded continuity can lag live work.'));
 });
 
+
+test('ORIENTATION ROOT: generated orientation map carries the Development Standard route', () => {
+  const registry = JSON.parse(read('config/orientation-maps.json'));
+  const coldStart = registry.maps.find(map => map.id === 'cold-start');
+  const development = registry.maps.find(map => map.id === 'development-standard');
+
+  assert.ok(development);
+  assert.ok(coldStart.forwardEdges.some(edge => edge.to === 'development-standard'));
+  assert.deepEqual(development.sourcePaths, [
+    'pages/vexarchitecture-first-stable-body.html',
+    'pages/vexarchitecture-live-demonstration.html',
+    'pages/vexarchitecture-experience-graph-standard.html',
+  ]);
+  assert.deepEqual(development.authority, ['accepted', 'proposed', 'partial']);
+
+  const suite = JSON.parse(read('config/orientation-integrity-evaluation.json'));
+  assert.ok(suite.scenarios.some(scenario => scenario.id === 'development-standard-whole-feature'));
+});
+
 // Historical continuity/session records may truthfully retain CLAUDE.md references.
 // [VXG RealForever]
