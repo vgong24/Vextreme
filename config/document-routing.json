@@ -13,21 +13,21 @@
       "path": "docs/continuity/CONTEXT-NOTES.md",
       "category": "context-note-registry",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/continuity/INDEX.md",
       "healthCheck": "node lib/check-map-bindings.js"
     },
     {
       "path": "docs/continuity/INDEX.md",
       "category": "continuity-index",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/check-map-bindings.js"
     },
     {
       "path": "docs/culture.md",
       "category": "doctrine",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
@@ -41,49 +41,49 @@
       "path": "docs/lattice-map.json",
       "category": "dependency-map",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/check-lattice-edges.js"
     },
     {
       "path": "docs/process/cross-model-orchestration.md",
       "category": "process",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/culture.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
       "path": "docs/process/document-routing.md",
       "category": "process",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
       "path": "docs/process/environment-health-design.md",
       "category": "proposed-process",
       "authority": "proposed",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/process/cross-model-orchestration.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
       "path": "docs/process/multi-agent-work-coordination.md",
       "category": "process",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/work-coordination.js --check-config"
     },
     {
       "path": "docs/process/orientation-integrity-evaluation.md",
       "category": "process-evaluation",
       "authority": "generated-evidence",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/process/orientation-integrity.md",
       "healthCheck": "node lib/evaluate-orientation-integrity.js --check"
     },
     {
       "path": "docs/process/orientation-integrity.md",
       "category": "process",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/evaluate-orientation-integrity.js --check"
     },
     {
@@ -97,21 +97,21 @@
       "path": "docs/process/public-private-boundary.md",
       "category": "visibility-boundary",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "AGENTS.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
       "path": "docs/process/task-aware-orientation-packets.md",
       "category": "process",
       "authority": "accepted",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/process/orientation-integrity.md",
       "healthCheck": "node --test tests/50-orientation-packets.test.js"
     },
     {
       "path": "docs/Readme.md",
       "category": "historical-architecture",
       "authority": "historical",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "README.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
@@ -125,7 +125,7 @@
       "path": "docs/test-playground.html",
       "category": "v1-diagnostic",
       "authority": "historical-active-tool",
-      "routeOwner": "CLAUDE.md",
+      "routeOwner": "docs/Readme.md",
       "healthCheck": "node lib/check-document-routes.js"
     },
     {
