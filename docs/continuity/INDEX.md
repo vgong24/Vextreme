@@ -1,9 +1,9 @@
 # VEXTREME — Continuity Index
 
-**Read this file first. Always.**
+**When `AGENTS.md` routes you here for continuity/current-state context, read this file before descending into session history.**
 
-This is the entry point for any AI instance (or human) continuing work on
-this codebase. It tells you where you are, what's open, and where to go next.
+This is the continuity entry point for any human or AI continuing work on
+this codebase. It is not the repository root router and does not replace live provider/current-work evidence. It tells you where you are, what's open, and where to go next.
 It is maintained by convention — each session updates the Current State section
 and the Open Work list before closing.
 
