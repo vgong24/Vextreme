@@ -5,6 +5,7 @@ const assert = require('node:assert/strict');
 const projection = require('../data/orientation-map.json');
 const {
   BASELINE_MAPS,
+  COLD_START_REQUIRED_MAPS,
   DEFAULT_MAX_MAPS,
   normalizeRepoPath,
   selectOrientationContext,
@@ -62,12 +63,23 @@ test('ORIENTATION-PACKET: unmatched task remains partial instead of widening', (
   assert.ok(packet.gaps.some(gap => /No task-specific trigger/.test(gap)));
 });
 
-test('ORIENTATION-PACKET: an explicit cold-start trigger is routed by the baseline itself', () => {
+test('ORIENTATION-PACKET: explicit cold entry carries continuity and architecture instead of stopping at the three-map baseline', () => {
   const packet = selectOrientationContext(projection, { task: 'onboarding a new instance at cold start' });
-  assert.deepEqual(ids(packet), BASELINE_MAPS);
+  assert.deepEqual(ids(packet), [...BASELINE_MAPS, ...COLD_START_REQUIRED_MAPS]);
   assert.equal(packet.status, 'routed');
   assert.ok(packet.maps.find(map => map.id === 'cold-start').score > 0);
+  assert.ok(packet.readOrder.some(read => read.path === 'docs/continuity/INDEX.md'));
+  assert.ok(packet.readOrder.some(read => read.path === 'docs/architecture/00-reading-guide.md'));
   assert.deepEqual(packet.gaps, []);
+});
+
+test('ORIENTATION-PACKET: max-maps cannot remove explicit cold-entry obligations', () => {
+  const packet = selectOrientationContext(projection, {
+    task: 'new instance at cold start',
+    maxMaps: 3,
+  });
+  assert.deepEqual(ids(packet), [...BASELINE_MAPS, ...COLD_START_REQUIRED_MAPS]);
+  assert.equal(packet.selectionPolicy.maxMaps, 5);
 });
 
 test('ORIENTATION-PACKET: unsafe absolute and parent-traversal paths fail closed', () => {

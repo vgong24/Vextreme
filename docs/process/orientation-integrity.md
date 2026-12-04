@@ -32,6 +32,23 @@ The working principle is:
 > authority, freshness, visibility, and scope of the answer. Traversal preserves
 > how the understanding was formed.**
 
+### Meaning before routing vocabulary
+
+A mechanically valid route can still be misunderstood. Before treating map vocabulary as
+an answer, reconstruct the task in ordinary language: what is being attempted, what already
+exists, what prior work is being continued, what is uncertain, and what action actually
+depends on that uncertainty.
+
+Repository terms such as `authority`, `freshness`, `owner`, `projection`,
+`partial`, and `unknown` are precision labels after that relationship is understood.
+Repeating the labels is not evidence of understanding.
+
+The task-aware selector's `routed` status means a relevant route was found. It does not
+mean the returned sources were read, the human intention was recovered, live facts were
+verified, or the participant is ready to act. A fresh companion continuing inherited work
+must recover that work's decision record and latest substantive checkpoint before treating
+the live diff as a complete explanation of the trajectory.
+
 ## Authority and freshness order
 
 For claims about current repository state, use this order:
@@ -348,7 +365,8 @@ formation on a fresh entry.
 - The task-aware selector matches authored task triggers literally. A semantically
   related phrase that does not match is a `partial` routing result, not evidence that
   the unmatched depth is irrelevant; use an exact question/path or follow a named
-  adjacent route.
+  adjacent route. Conversely, `routed` proves only that a route matched; it does not
+  prove semantic comprehension.
 - Environment Health remains design-only.
 - No measured token/context savings claim exists for task-aware selection.
 - Private capability status is intentionally not knowable from the public map.

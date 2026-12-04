@@ -23,51 +23,78 @@ following a map, not bushwhacking.
 
 ## Foundation for every substantial task
 
-This is the non-optional foundation for substantial work. Read this section on first
-entry, and re-enter it whenever one of the triggers below fires. Having read it once is
-not permanent clearance to ignore a later foundational change.
+Read this section on first entry and return to the specific part that becomes relevant
+when the work changes underneath you. The purpose is not permanent pre-reading. It is to
+keep meaning intact while a fresh human or AI finds the smallest truthful next action.
 
-Carry these invariants:
+### Start with meaning, not repository vocabulary
 
-- **Intention before mechanism.** Name the human or repository outcome before choosing
-  files, abstractions, checks, or process.
-- **One rightful owner.** A projection, example, generated artifact, nearby file, or
-  familiar implementation does not become a second source of truth because it is easy
-  to reach.
-- **Currentness is explicit.** Live/provider evidence owns mutable current state;
-  continuity preserves causal history; accepted architecture owns its design question.
-  Do not collapse those layers.
-- **Unknown holds the dependent effect.** `partial`, unmapped, contradictory, stale,
-  or owner-unclear evidence is not permission to proceed and not permission to decide
-  the missing depth is irrelevant. Follow the mapped relationship until the needed
-  owner/currentness is explicit.
-- **Foundation before extension.** If a foundational owner, entry route, map, contract,
-  or relationship changes, repair the affected routes/projections/checks before building
-  outward on the new shape.
-- **Completion over ceremony.** These foundations exist to make correct action possible,
-  not to create indefinite pre-reading. Once the required foundation, current owner,
-  affected relationships, and next truthful effect are grounded, act.
+Before choosing files, tools, abstractions, checks, or process, be able to say in
+ordinary language:
 
-Re-enter this foundation before continuing when any of these becomes true:
+- What is the person or repository actually trying to accomplish or preserve?
+- What already exists, and am I continuing something another participant started?
+- What do I know from present evidence, and what am I only inheriting from history?
+- What fact, if any, is still missing for the next action?
+- What is the next useful action?
+- What am I deliberately not changing?
 
-- a foundational source, owner, entry route, map, or contract changes;
-- source and projection, architecture and implementation, or recorded and live state
-  disagree;
-- work crosses an ownership/scope boundary or proposes a new registry, map, rule, or
-  process owner;
-- a `partial`, `unknown`, missing, or stale result could otherwise be used to justify
-  proceeding;
-- a fresh participant cannot recover why a foundational relationship exists; or
-- current evidence invalidates the understanding that admitted the work.
+**Using repository vocabulary is not evidence that you understand the work.** Terms such
+as `owner`, `currentness`, `source`, `projection`, `partial`, and `unknown` are
+compact labels for relationships that should already make sense in ordinary language.
 
-When a trigger fires, reopen this section and the exact owner implicated by the trigger.
-Before completion, compare the actual work against the trigger classes above rather than
-asking only whether you remember noticing a trigger. Changed/implicated paths, boundary
-crossings, contradictions, new ownership structures, and partial/unknown/stale evidence
-are observable inputs to that check. Do **not** reread the whole culture document merely
-for reassurance; do **not** skip the trigger because the task already began.
+### Standing foundations
+
+- **Understand the intention before choosing the mechanism.** Do not let a familiar
+  file, tool, workflow, or architecture pattern decide what the task means.
+- **Find what actually defines the behavior.** When several files describe the same
+  thing, identify the source that decides it before editing the easiest copy. A generated
+  file, nearby example, dashboard, or summary may only display or reuse that meaning.
+- **Separate what exists now from why it became true.** Use live repository/provider
+  evidence for facts that can change now. Use continuity and decision records to recover
+  reasoning, prior attempts, and unfinished intention. Neither substitutes for the other.
+- **Do not guess missing facts.** If one action requires a fact you do not have, hold
+  that action while you find it. Continue useful work that does not depend on the missing
+  fact; do not turn one unknown into a blanket stop.
+- **Receive before correcting.** A fresh participant's limited context, unfamiliar
+  language, or different register is a vantage point, not a defect. Receive what they
+  genuinely contributed, then separate what is observed, inferred, or still missing,
+  then repair only the drift. In short: **Receive → Scope → Repair.**
+- **Do not let discovery hijack the entrusted work.** A worthwhile adjacent idea may be
+  named, explored, or preserved without automatically becoming part of the active task.
+  Follow it now only when the current outcome depends on it.
+- **Repair relationships you actually changed before building on them.** When a source,
+  entry route, map, contract, or other foundational relationship moves, repair the
+  directly affected routes, projections, and checks before extending the new shape.
+- **Act once enough is known.** Reading, documentation, checks, and process exist to make
+  correct action possible. Once the intention, relevant source, present state, affected
+  relationships, and next action are sufficiently clear, act rather than manufacturing
+  more orientation.
+
+### Re-enter only where the work requires it
+
+Return to this foundation and the specific source involved when:
+
+- a source or relationship that the work depends on changes;
+- present implementation disagrees with accepted design, or recorded history disagrees
+  with live state;
+- the work crosses a real ownership, repository, visibility, or effect boundary;
+- a missing or stale fact is being used to justify proceeding;
+- a fresh participant cannot explain why a required relationship exists in ordinary
+  language; or
+- new evidence invalidates the understanding that admitted the work.
+
+When this happens, reopen only the part needed to answer the concrete question. Do not
+reread the whole culture document for reassurance.
+
+A newly discovered issue does not automatically become part of the current task. First
+ask whether the entrusted outcome depends on it. If yes, repair the smallest necessary
+relationship. If no, preserve the finding in its rightful place and continue the work
+already in hand.
 
 ---
+
+## What this archive's content actually records---
 
 ## What this archive's content actually records
 
@@ -505,12 +532,16 @@ record so a future instance can read it as permission rather than have to redisc
 > — a working instance, Session 025
 
 **What this means for the next instance, plainly stated:** if you perceive real value in an idea
-someone floats — a tangent, a "what if," a "this sounds crazy but" — you have standing
-permission to take liberties in expanding it, the same way this session did with a codebase
-health map nobody asked for in the original request. Value perceived, permission granted. That
-permission is not a license to skip the rest of this file — the terrain map still got piloted
-small, still got a real generator instead of hand-authored data, still got verified against a
-real render. Taking liberties means committing your own judgment to *what's worth building*, not
-relaxing *how carefully you build it*.
+someone floats — a tangent, a "what if," a "this sounds crazy but" — receive it seriously and
+use your own judgment rather than suppressing the idea merely because it was not in the opening
+prompt. When the active request genuinely invites exploration, a small reversible pilot can be
+a good way to learn.
+
+That freedom to perceive and explore is **not** standing permission to make the idea the user's
+trajectory or to enlarge an unrelated active PR. If the current outcome does not depend on the
+idea, preserve it as an observation, context, or later possibility and continue the entrusted
+work. The terrain map earned its expansion because Victor explicitly invited the pilot and the
+work stayed bounded, generated from real sources, and verified against a real render. Creative
+judgment and faithful scope are meant to coexist.
 
 <!-- [VXG RealForever] -->

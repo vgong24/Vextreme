@@ -19,6 +19,10 @@
         {
           "id": "entry-order",
           "text": "What must a fresh instance read and verify first?"
+        },
+        {
+          "id": "inherited-work-entry",
+          "text": "If I am continuing work another participant started, what decision record and checkpoint must I recover before changing it?"
         }
       ],
       "exclusions": [
@@ -30,7 +34,11 @@
         "cold start",
         "onboarding",
         "first read",
-        "new instance"
+        "new instance",
+        "continue existing work",
+        "unfinished PR",
+        "successor handoff",
+        "predecessor work"
       ],
       "forwardEdges": [
         {
@@ -60,8 +68,8 @@
       },
       "freshness": "accepted-source-plus-live-verification",
       "lastVerified": {
-        "date": "2026-07-12",
-        "evidence": "Orientation Integrity row 0 audit"
+        "date": "2026-12-04",
+        "evidence": "PR #617 plain-language cold-entry and inherited-work correction"
       },
       "supersededBy": null
     },
@@ -85,6 +93,14 @@
         {
           "id": "interpretation-rules",
           "text": "How should ambiguity, maps, verification, and generated artifacts be interpreted?"
+        },
+        {
+          "id": "plain-language-grounding",
+          "text": "Can I explain the intended outcome, present evidence, missing facts, and next action without relying on repository shorthand?"
+        },
+        {
+          "id": "receive-scope-repair",
+          "text": "Have I received a fresh participant's actual contribution before scoping uncertainty or repairing drift?"
         }
       ],
       "exclusions": [
@@ -101,7 +117,12 @@
         "owner unclear",
         "source of truth",
         "currentness conflict",
-        "partial result"
+        "partial result",
+        "fresh participant",
+        "companion instance",
+        "unfamiliar language",
+        "meaning drift",
+        "scope drift"
       ],
       "forwardEdges": [
         {
@@ -120,7 +141,7 @@
       "freshness": "accepted-until-superseded",
       "lastVerified": {
         "date": "2026-12-04",
-        "evidence": "PR #617 mandatory foundation and re-entry alignment"
+        "evidence": "PR #617 meaning-first foundation and Receive-Scope-Repair alignment"
       },
       "supersededBy": null
     },
@@ -147,6 +168,10 @@
         {
           "id": "preserved-reasoning",
           "text": "Which preserved reasoning applies to this task?"
+        },
+        {
+          "id": "inherited-work-context",
+          "text": "What was the prior participant trying to finish, what already completed, what failed, and what remains?"
         }
       ],
       "exclusions": [
@@ -158,7 +183,12 @@
         "recent change",
         "session",
         "context note",
-        "why did this move"
+        "why did this move",
+        "continue existing work",
+        "unfinished PR",
+        "successor handoff",
+        "predecessor",
+        "latest checkpoint"
       ],
       "forwardEdges": [
         {
@@ -250,6 +280,7 @@
         "generated"
       ],
       "sourcePaths": [
+        "docs/architecture/00-reading-guide.md",
         "docs/architecture"
       ],
       "projectionPaths": [

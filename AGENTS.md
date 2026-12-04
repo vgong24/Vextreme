@@ -11,56 +11,69 @@ a nearby page.
 ## Foundation that stays in force
 
 Before substantial work, read
-`docs/culture.md#foundation-for-every-substantial-task`. That short section is the
-non-optional foundation; the rest of culture is depth reached by its triggers and the
-routes below. Reading the foundation once does not exempt later work from re-entry when
-a foundational owner, map, contract, currentness claim, or source relationship changes.
+`docs/culture.md#foundation-for-every-substantial-task`. That short section carries
+the standing foundation; follow deeper culture and process sources only when the work
+actually reaches them.
 
-The practical contract is:
+The foundation is there to help a fresh participant understand the work, not to make
+the participant speak in repository vocabulary. Before acting, be able to explain in
+ordinary language:
 
-```text
-carry foundation
-  -> name the actual intention/question
-  -> ground current ownership/currentness
-  -> follow the smallest rightful route
-  -> if a foundation trigger fires, re-enter foundation + exact owner
-  -> act when grounded
-```
+- what the person or repository is trying to accomplish or preserve;
+- what already exists and what work, if any, you are continuing;
+- what is known from present evidence and what is still missing;
+- what the next useful action is; and
+- what you are deliberately **not** changing.
+
+Using words such as `owner`, `currentness`, `projection`, `partial`, or
+`foundation trigger` is not evidence that the underlying relationships are
+understood. Repository vocabulary adds precision after the meaning is clear; it does
+not replace the meaning.
 
 ## Enter
 
 For substantial work:
 
-1. carry the mandatory foundation above and state the human/repository question in
-   ordinary meaning;
-2. observe current work with `npm run current-work` when repository mutation may
-   overlap another PR;
-3. use `docs/continuity/INDEX.md` for the latest **recorded** narrative coordinate
-   and relevant session history; re-ground live provider/current-work evidence before
-   treating recorded continuity as current repository state;
-4. read `docs/architecture/00-reading-guide.md`;
-5. follow the one architecture source that owns the question;
-6. inspect the owning write-side source, transformation/runtime consumer, and focused
-   proof that can change the next decision;
-7. act once the next truthful effect is grounded.
+1. receive the request, handoff, or contribution before trying to correct it, and state
+   the intended human/repository outcome in ordinary language;
+2. if you are continuing work another participant already started, read that work's
+   live PR/decision record and latest substantive checkpoint, return, or handoff before
+   changing it. Recover what they were trying to finish, what already completed, what
+   actually failed, and what remained. A nearby failure is not automatically a source
+   defect;
+3. observe current work with `npm run current-work` when repository mutation may
+   overlap another PR, and use live repository/provider evidence for facts that can
+   change now;
+4. use `docs/continuity/INDEX.md` for causal history and the latest relevant recorded
+   coordinate. Recorded continuity explains how the work got here; it does not prove
+   mutable state is still current;
+5. read `docs/architecture/00-reading-guide.md` and follow the smallest architecture
+   source that actually answers the question;
+6. inspect the source that defines the behavior, the consumer or transformation that
+   uses it, and the focused proof that can change the next decision;
+7. if a needed fact is missing, do not guess it. Pause only the action that depends on
+   that fact and continue any useful work that does not; and
+8. act once the next correct effect is clear.
 
-Do not broad-read every historical document before working. **Foundation first; map
-second; depth when triggered.**
+Do not broad-read every historical document before working. **Start with meaning; map
+the repository; read deeper only when the work requires it.**
 
-Routing is not a relevance verdict. If the rightful owner or required depth is not
-yet obvious, keep that question unresolved and follow the nearest mapped relationship
-(document route owner, architecture reading guide, lattice/changeMap, continuity
-trigger, or live claim) until ownership is explicit. A task-aware orientation packet
-that returns `partial` means the question needs narrowing or another mapped edge; it
-does not mean unmatched depth is irrelevant.
+A task-aware orientation packet is a routing aid. `routed` means that the selector
+found relevant repository paths; it does **not** mean the task was understood, the
+downstream reading was completed, live state was verified, or work is ready to begin.
 
-For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
+If the work exposes an interesting adjacent improvement, receive and preserve the
+finding without silently making it the current task. Follow it now only when the
+entrusted outcome actually depends on it.
+
+For deeper constraints and procedures,For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
 
 ## Common routes
 
 | If the task is about... | Start with |
 |---|---|
-| Foundational ambiguity, ownership/currentness contradiction, or a foundational route/map/contract change | `docs/culture.md#foundation-for-every-substantial-task`, then the exact owner implicated by the trigger |
+| Continuing an unfinished PR, successor handoff, or another participant's work | The live PR/decision record and latest substantive checkpoint/return for that work, then `docs/continuity/INDEX.md` only for relevant causal history |
+| Foundational ambiguity, ownership/currentness contradiction, or a foundational route/map/contract change | `docs/culture.md#foundation-for-every-substantial-task`, then the exact source or relationship that is unclear |
 | A new content page or slug | `README.md`, then `docs/architecture/02-slug.md` and `03-data.md` |
 | A preserved conversation / source-backed record reader | `docs/architecture/19-record-readers.md#fresh-instance-starter-map` — classify first, then use the worked readers as examples rather than skeletons |
 | A generated projection such as Terrain, index, status, or architecture output | `docs/architecture/03-data.md` and `04-build-time.md` |
@@ -129,15 +142,21 @@ If nothing important would be lost, do not add the structure merely for symmetry
 
 ## Finish
 
-Before claiming completion, compare the work itself against every foundation re-entry
-trigger: changed or implicated paths, ownership/scope crossings, source/projection or
-live/recorded contradictions, new maps/registries/rules/process owners, and any
-partial/unknown/stale evidence encountered. Do not rely on remembering that a trigger
-"appeared." If any trigger applies, confirm the exact owner/currentness was re-grounded
-and affected routes, projections, or checks were repaired. An unresolved foundation
-trigger holds completion even when the nearby implementation and tests are green.
+Before claiming completion, compare the result with the intended outcome in ordinary
+language:
 
-Use the proof that owns the claim:
+- Did the work finish what was entrusted, rather than an adjacent improvement that
+  became interesting along the way?
+- Did the change move any directly connected source, consumer, route, projection, or
+  check that now needs repair?
+- When a conclusion depends on mutable state, was that state checked live rather than
+  inherited from an old note?
+- If this continued earlier work, was the predecessor's completed work preserved and
+  only the genuinely unfinished edge advanced?
+- Does any missing fact still block a particular effect? If so, hold that effect
+  explicitly rather than turning the whole task into `unknown`.
+
+Use the proof that matches the claim:
 
 ```text
 source invariant       -> focused source/test proof
@@ -149,6 +168,7 @@ human acceptance       -> Victor
 ```
 
 Keep current-state receipts in their owning PR/evidence surfaces. Keep this router
+small.Keep current-state receipts in their owning PR/evidence surfaces. Keep this router
 small.
 
 <!-- [VXG RealForever][VEXTREME][FRESH-ENTRY] -->

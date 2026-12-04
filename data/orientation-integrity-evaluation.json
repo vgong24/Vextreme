@@ -6,7 +6,7 @@
   "summary": {
     "invariants": 6,
     "failedInvariants": 0,
-    "scenarios": 12,
+    "scenarios": 13,
     "failedScenarios": 0
   },
   "invariants": [
@@ -33,18 +33,18 @@
     {
       "name": "question-targets-exist",
       "pass": true,
-      "detail": "20 question routes"
+      "detail": "24 question routes"
     },
     {
       "name": "registry-path-boundary",
       "pass": true,
-      "detail": "24 registered source/projection paths"
+      "detail": "25 registered source/projection paths"
     }
   ],
   "scenarios": [
     {
       "id": "cold-start-entry",
-      "description": "Explicit onboarding is fully routed by the safety baseline.",
+      "description": "Explicit onboarding carries the complete documented entry set while preserving the boundary that routing is not semantic comprehension.",
       "pass": true,
       "checks": [
         {
@@ -55,22 +55,22 @@
         {
           "name": "map-cap",
           "pass": true,
-          "detail": "3 <= 5"
+          "detail": "5 <= 5"
         },
         {
           "name": "required-maps",
           "pass": true,
-          "detail": "cold-start, culture, work-coordination"
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
         },
         {
           "name": "excluded-maps",
           "pass": true,
-          "detail": "cold-start, culture, work-coordination"
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
         },
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         },
         {
           "name": "required-gaps",
@@ -80,7 +80,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         }
       ],
       "packet": {
@@ -88,16 +88,92 @@
         "maps": [
           "cold-start",
           "culture",
-          "work-coordination"
+          "work-coordination",
+          "continuity",
+          "architecture"
         ],
         "reads": [
           "AGENTS.md",
           "docs/culture.md",
-          "config/work-coordination.json"
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
         ],
         "healthChecks": [
           "node lib/check-map-bindings.js",
-          "npm run current-work"
+          "npm run current-work",
+          "node lib/check-architecture-integrity.js"
+        ],
+        "gaps": []
+      }
+    },
+    {
+      "id": "inherited-work-entry",
+      "description": "A fresh successor continuing unfinished work is routed through live work, causal continuity, and architecture instead of treating the current diff as the whole trajectory.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "5 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, culture, work-coordination, continuity, architecture"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/continuity/INDEX.md, docs/continuity/CONTEXT-NOTES.md, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "culture",
+          "work-coordination",
+          "continuity",
+          "architecture"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "docs/culture.md",
+          "config/work-coordination.json",
+          "docs/continuity/INDEX.md",
+          "docs/continuity/CONTEXT-NOTES.md",
+          "docs/architecture/00-reading-guide.md",
+          "docs/architecture",
+          "docs/architecture.md"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work",
+          "node lib/check-architecture-integrity.js"
         ],
         "gaps": []
       }
@@ -190,7 +266,7 @@
         {
           "name": "required-reads",
           "pass": true,
-          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         },
         {
           "name": "required-gaps",
@@ -200,7 +276,7 @@
         {
           "name": "forbidden-reads",
           "pass": true,
-          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture, docs/architecture.md"
+          "detail": "AGENTS.md, docs/culture.md, config/work-coordination.json, docs/architecture/00-reading-guide.md, docs/architecture, docs/architecture.md"
         }
       ],
       "packet": {
@@ -215,6 +291,7 @@
           "AGENTS.md",
           "docs/culture.md",
           "config/work-coordination.json",
+          "docs/architecture/00-reading-guide.md",
           "docs/architecture",
           "docs/architecture.md"
         ],
@@ -792,7 +869,7 @@
     }
   ],
   "interpretation": {
-    "passMeans": "The declared deterministic orientation contracts hold for this source state.",
-    "passDoesNotMean": "Victor reviewed or accepted the PRs, private state was inspected, or implementation authority was granted."
+    "passMeans": "The declared deterministic route, map, and scenario contracts agree for this source state.",
+    "passDoesNotMean": "A fresh participant understood the human intention, completed all downstream reading, verified mutable live state, or received permission to act; nor does it mean Victor reviewed or accepted the PRs or private state was inspected."
   }
 }

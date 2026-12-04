@@ -140,7 +140,7 @@ test('ORIENTATION ROOT: generated orientation map carries the Development Standa
 });
 
 
-test('ORIENTATION ROOT: mandatory foundation is visible and re-enters on foundational ambiguity', () => {
+test('ORIENTATION ROOT: mandatory foundation preserves ordinary meaning before repository shorthand', () => {
   const agents = read('AGENTS.md');
   const culture = read('docs/culture.md');
   const registry = JSON.parse(read('config/orientation-maps.json'));
@@ -148,16 +148,18 @@ test('ORIENTATION ROOT: mandatory foundation is visible and re-enters on foundat
   const cultureMap = registry.maps.find(map => map.id === 'culture');
 
   assert.ok(agents.includes('docs/culture.md#foundation-for-every-substantial-task'));
-  assert.ok(agents.includes('Foundation first; map'));
+  assert.ok(agents.includes('Using words such as `owner`, `currentness`, `projection`'));
+  assert.ok(agents.includes('if you are continuing work another participant already started'));
+  assert.ok(agents.includes('`routed` means that the selector found relevant repository paths'));
   assert.ok(culture.includes('## Foundation for every substantial task'));
-  assert.ok(culture.includes('Having read it once is'));
-  assert.ok(culture.includes('do **not** skip the'));
+  assert.ok(culture.includes('Using repository vocabulary is not evidence that you understand the work.'));
+  assert.ok(culture.includes('Receive → Scope → Repair'));
+  assert.ok(culture.includes('Do not let discovery hijack the entrusted work.'));
   assert.ok(cultureMap.questions.some(question => question.id === 'foundation-reentry'));
+  assert.ok(cultureMap.questions.some(question => question.id === 'plain-language-grounding'));
+  assert.ok(cultureMap.questions.some(question => question.id === 'receive-scope-repair'));
   assert.ok(suite.scenarios.some(scenario => scenario.id === 'foundation-reentry'));
-  assert.ok(agents.includes('Before claiming completion, compare the work itself against every foundation re-entry'));
-  assert.ok(agents.includes('Do not rely on remembering that a trigger'));
-  assert.match(agents, /unresolved foundation\s+trigger/);
-  assert.ok(culture.includes('compare the actual work against the trigger classes above'));
+  assert.ok(suite.scenarios.some(scenario => scenario.id === 'inherited-work-entry'));
 });
 
 // Historical continuity/session records may truthfully retain CLAUDE.md references.
