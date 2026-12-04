@@ -20,7 +20,7 @@ test('ORIENTATION-PACKET: page/navigation task selects page health plus the safe
     task: 'Fix a public page whose navigation and FAB are missing',
     paths: ['pages/example.html'],
   });
-  assert.deepEqual(ids(packet).slice(0, 2), BASELINE_MAPS);
+  assert.deepEqual(ids(packet).slice(0, BASELINE_MAPS.length), BASELINE_MAPS);
   assert.ok(ids(packet).includes('page-health'));
   assert.equal(packet.status, 'routed');
 });
@@ -101,6 +101,13 @@ test('ORIENTATION-PACKET: CLI arguments preserve repeated questions and paths', 
     paths: ['pages/a.html', 'lib/a.js'],
     maxMaps: 4,
   });
+});
+
+
+test('ORIENTATION-PACKET: mandatory culture foundation is present in every packet', () => {
+  const packet = selectOrientationContext(projection, { task: 'fix nav' });
+  assert.deepEqual(ids(packet).slice(0, BASELINE_MAPS.length), BASELINE_MAPS);
+  assert.ok(packet.readOrder.some(read => read.path === 'docs/culture.md'));
 });
 
 // [VXG RealForever]
