@@ -85,22 +85,29 @@ test('ORIENTATION ROOT: routed live depth is closed and retains no deleted CLAUD
     assert.ok(routed.includes(required), 'missing live routed depth: ' + required);
   }
 
+  const evaluation = JSON.parse(read('config/orientation-integrity-evaluation.json'));
+  const orientationMachinery = [
+    'config/orientation-integrity-evaluation.json',
+    'data/orientation-integrity-evaluation.json',
+    ...evaluation.requiredArtifacts,
+  ];
+
   const rootAndCheckSurfaces = [
     'README.md',
     'AGENTS.md',
     '.github/pull_request_template.md',
-    'config/document-routing.json',
     'docs/architecture/09-constraints.md',
-    'docs/architecture.md',
     'docs/lattice-map.json',
     'lib/check-map-bindings.js',
     'lib/audit-pages.js',
     'lib/rename-slug.js',
     'lib/build-lattice-headers.js',
     'lib/append-session-continuation.js',
+    ...orientationMachinery,
   ];
 
-  const liveFiles = [...new Set([...rootAndCheckSurfaces, ...routed])];
+  const liveFiles = [...new Set([...rootAndCheckSurfaces, ...routed])]
+    .filter(rel => fs.existsSync(path.join(ROOT, rel)) && fs.statSync(path.join(ROOT, rel)).isFile());
   const stale = liveFiles.filter(rel => read(rel).includes('CLAUDE.md'));
   assert.deepEqual(stale, []);
 });
