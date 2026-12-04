@@ -118,7 +118,8 @@ Before generating a bounded task packet, use `docs/process/task-aware-orientatio
 |---|---|---|---|
 | What is happening now? | `npm run current-work` and validated open-PR claims | `docs/continuity/INDEX.md`, then the newest session | The command does not fetch. Unavailable GitHub state means ownership is `unknown`. |
 | Why did the system move? | The relevant merged PR decision record | Session narrative, culture, lesson registry | A diff shows what, not why. An open PR body is not accepted history. |
-| Which architecture governs this task? | `docs/architecture/00-reading-guide.md` | One task-relevant source chapter | Chapters 11–17 are not routed by the guide at this audit point. |
+| Which architecture governs this task? | `docs/architecture/00-reading-guide.md` | One task-relevant source chapter | The guide routes numbered sources 00–19; it does not replace live implementation/currentness evidence. |
+| Which Development Standard surface answers this feature? | Development Standard route from `AGENTS.md` or orientation question `development-standard` | Builder Field Guide → Live Demonstration → Experience Graph, stopping at the smallest surface that answers the question | The Experience Graph remains a stacked candidate until #616 is accepted; worked examples are witnesses, not templates. |
 | Is the architecture projection current? | Architecture source listing + `lib/build-architecture.js` | `docs/architecture.md` | No current health check proves parity. |
 | What else moves if this file changes? | `docs/lattice-map.json` | Follow `changeMap`, `reads`, `writes`, `loadedBy`, and tests until the circuit closes | Coverage is partial and file-level. |
 | Where does this function/global/value originate? | Lattice when covered, then targeted `rg` and tests | Relevant build/runtime sources | Function/value reverse traversal is the unbuilt `pe-014`; broad grep is still sometimes required. |
@@ -139,6 +140,7 @@ Before generating a bounded task packet, use `docs/process/task-aware-orientatio
 | Continuity | `INDEX.md`, batch files | `accepted`, `historical`, `partial` | Yes, index to active batch/session | Partial, through previous-session links and PR references | Map bindings + continuity-lag report | Narrative freshness cannot be inferred from green structural checks alone. |
 | Work coordination | participant registry + open PR claim blocks; `current-work` projection | `accepted`, `observed`, `partial` | Yes, participant/window/claim to PR/path | PR disappears from live set when closed; durable historical reverse route depends on PR history | Claim, window-cap, ordered-overlap, and lease validation | No visible claim means availability `unknown`; legacy/unclaimed PRs remain warnings. |
 | Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for numbered sources 00–19 through the question/trigger table | Source-to-projection transform and guide/source/projection parity are checked; symbol/value reverse lookup remains incomplete | `node lib/check-architecture-integrity.js` | Corpus routing/currentness is mechanically checked; full symbol/runtime-value lineage remains outside this map. |
+| Development Standard | Builder Field Guide + Live Demonstration + Experience Graph | `accepted`, `proposed`, `partial` | Yes, from AGENTS and the generated orientation map to the three ordered surfaces | Reverse route returns to cold-start and architecture through generated map edges | Three focused VexArchitecture tests + orientation evaluation | Builder/Live are accepted; Experience Graph is the stacked #616 candidate. No surface is runtime/product truth or a mandatory implementation template. |
 | Context notes | `CONTEXT-NOTES.md` + note files | `proposed`, `historical`, `partial` | Registry carries `Use When` and conversion path | Bidirectional registry/file binding | `check-map-bindings` | Preserved reasoning is not adopted work. |
 | File lattice | `docs/lattice-map.json` + generated in-file headers | `accepted`, `partial` | Reads/writes/loadedBy/changeMap | Reciprocal edges and generated headers | Header drift and lattice-edge checks | 61 mapped nodes; status reports 52 of 67 eligible files (78% coverage). File-level, not full symbol/value lineage. |
 | Terrain | lattice/status/screenshots → `data/terrain-map.json` → Terrain page | `generated`, `partial` | Source/build/projection/consumer chain | UI cross-references and lattice edges | Builder tests plus lattice checks | A navigable projection, not source truth or complete repository coverage. |
@@ -327,8 +329,8 @@ realized as repository sources rather than future instructions:
    inference.
 5. **`4/4` — Evaluation and closeout:**
    `config/orientation-integrity-evaluation.json` and its generated evaluation
-   exercise cold start, routing, partial results, public/private safety, and named
-   environment limits.
+   exercise cold start, routing, Development Standard whole-feature reachability,
+   partial results, public/private safety, and named environment limits.
 
 This lineage explains why the layers exist. It is not a command to replay their
 formation on a fresh entry.
