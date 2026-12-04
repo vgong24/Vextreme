@@ -6,7 +6,7 @@
   "summary": {
     "invariants": 6,
     "failedInvariants": 0,
-    "scenarios": 10,
+    "scenarios": 11,
     "failedScenarios": 0
   },
   "invariants": [
@@ -28,17 +28,17 @@
     {
       "name": "forward-reverse-parity",
       "pass": true,
-      "detail": "13 maps"
+      "detail": "14 maps"
     },
     {
       "name": "question-targets-exist",
       "pass": true,
-      "detail": "17 question routes"
+      "detail": "19 question routes"
     },
     {
       "name": "registry-path-boundary",
       "pass": true,
-      "detail": "21 registered source/projection paths"
+      "detail": "24 registered source/projection paths"
     }
   ],
   "scenarios": [
@@ -160,6 +160,69 @@
           "node lib/check-map-bindings.js",
           "npm run current-work",
           "node lib/check-architecture-integrity.js"
+        ],
+        "gaps": []
+      }
+    },
+    {
+      "id": "development-standard-whole-feature",
+      "description": "Whole-feature coherence routes to the three Development Standard surfaces without inferring implementation authority.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "3 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, work-coordination, development-standard"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, work-coordination, development-standard"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, config/work-coordination.json, pages/vexarchitecture-first-stable-body.html, pages/vexarchitecture-live-demonstration.html, pages/vexarchitecture-experience-graph-standard.html"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "work-coordination",
+          "development-standard"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "config/work-coordination.json",
+          "pages/vexarchitecture-first-stable-body.html",
+          "pages/vexarchitecture-live-demonstration.html",
+          "pages/vexarchitecture-experience-graph-standard.html"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work",
+          "node --test tests/146-vexarchitecture-builder-guide.test.js tests/147-vexarchitecture-live-demonstration.test.js tests/148-vexarchitecture-experience-graph-standard.test.js"
         ],
         "gaps": []
       }
