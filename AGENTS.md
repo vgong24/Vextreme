@@ -129,10 +129,13 @@ If nothing important would be lost, do not add the structure merely for symmetry
 
 ## Finish
 
-Before claiming completion, re-check the foundation triggers that appeared during the
-work. If any trigger fired, confirm the exact owner/currentness was re-grounded and any
-affected routes, projections, or checks were repaired. An unresolved foundation trigger
-holds completion even when the nearby implementation and tests are green.
+Before claiming completion, compare the work itself against every foundation re-entry
+trigger: changed or implicated paths, ownership/scope crossings, source/projection or
+live/recorded contradictions, new maps/registries/rules/process owners, and any
+partial/unknown/stale evidence encountered. Do not rely on remembering that a trigger
+"appeared." If any trigger applies, confirm the exact owner/currentness was re-grounded
+and affected routes, projections, or checks were repaired. An unresolved foundation
+trigger holds completion even when the nearby implementation and tests are green.
 
 Use the proof that owns the claim:
 
