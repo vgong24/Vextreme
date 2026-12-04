@@ -128,7 +128,7 @@ for the bounded relay protocol Victor, Vex, Claude, and Codex use to hand work t
 
 ### Layered maps, not top-heavy memory
 
-Cold-start files should route attention, not absorb every detail. `CLAUDE.md` should name the
+Cold-start files should route attention, not absorb every detail. `AGENTS.md` should name the
 reading order and point to the right front doors; folder-level READMEs and registries should carry
 the local rules for their own files.
 
