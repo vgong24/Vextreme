@@ -21,6 +21,51 @@ following a map, not bushwhacking.
 
 ---
 
+## Foundation for every substantial task
+
+This is the non-optional foundation for substantial work. Read this section on first
+entry, and re-enter it whenever one of the triggers below fires. Having read it once is
+not permanent clearance to ignore a later foundational change.
+
+Carry these invariants:
+
+- **Intention before mechanism.** Name the human or repository outcome before choosing
+  files, abstractions, checks, or process.
+- **One rightful owner.** A projection, example, generated artifact, nearby file, or
+  familiar implementation does not become a second source of truth because it is easy
+  to reach.
+- **Currentness is explicit.** Live/provider evidence owns mutable current state;
+  continuity preserves causal history; accepted architecture owns its design question.
+  Do not collapse those layers.
+- **Unknown holds the dependent effect.** `partial`, unmapped, contradictory, stale,
+  or owner-unclear evidence is not permission to proceed and not permission to decide
+  the missing depth is irrelevant. Follow the mapped relationship until the needed
+  owner/currentness is explicit.
+- **Foundation before extension.** If a foundational owner, entry route, map, contract,
+  or relationship changes, repair the affected routes/projections/checks before building
+  outward on the new shape.
+- **Completion over ceremony.** These foundations exist to make correct action possible,
+  not to create indefinite pre-reading. Once the required foundation, current owner,
+  affected relationships, and next truthful effect are grounded, act.
+
+Re-enter this foundation before continuing when any of these becomes true:
+
+- a foundational source, owner, entry route, map, or contract changes;
+- source and projection, architecture and implementation, or recorded and live state
+  disagree;
+- work crosses an ownership/scope boundary or proposes a new registry, map, rule, or
+  process owner;
+- a `partial`, `unknown`, missing, or stale result could otherwise be used to justify
+  proceeding;
+- a fresh participant cannot recover why a foundational relationship exists; or
+- current evidence invalidates the understanding that admitted the work.
+
+When a trigger fires, reopen this section and the exact owner implicated by the trigger.
+Do **not** reread the whole culture document merely for reassurance; do **not** skip the
+trigger because the task already began.
+
+---
+
 ## What this archive's content actually records
 
 Read this before forming a view on the subject matter of `data/nodes.json`.
