@@ -19,7 +19,7 @@ Orientation Integrity answers a question that no single existing map answers:
 > the answer be traced back to its sources, decisions, evidence, and known gaps?
 
 This is a routing contract, not a new source of product truth. It does not replace
-`CLAUDE.md`, culture, continuity, architecture, the lattice, status registries,
+`AGENTS.md`, culture, continuity, architecture, the lattice, status registries,
 pull requests, or live work claims. It describes how to choose among them without
 silently promoting history, proposals, generated projections, private references,
 or missing live state into current authority.
@@ -90,7 +90,7 @@ The current front doors form a layered route rather than one monolith.
 
 | Front door | Questions answered | Status | Does not answer | Health / freshness |
 |---|---|---|---|---|
-| `CLAUDE.md` | What must be read first? Which hard constraints and commands govern entry? | `accepted`, `partial` | Live PR ownership, full current architecture, or task-specific implementation depth | Some pointers are checked by `lib/check-map-bindings.js`; the entire route is not mechanically bound. |
+| `AGENTS.md` | What must be read first? Which hard constraints and commands govern entry? | `accepted`, `partial` | Live PR ownership, full current architecture, or task-specific implementation depth | Some pointers are checked by `lib/check-map-bindings.js`; the entire route is not mechanically bound. |
 | `docs/culture.md` | How should ambiguity, maps, generated artifacts, verification, continuity, and handoff be interpreted? | `accepted` | Current state or path ownership | Human/PR review; no corpus-level route check. |
 | `docs/continuity/INDEX.md` | What is the current narrative snapshot, open work, active batch, and latest session coordinate? | `accepted`, `partial` | Live PR claims or accepted technical design by itself | Batch/context bindings via `lib/check-map-bindings.js`; narrative lag is reported by `lib/check-continuity-lag.js`. |
 | Newest active session file | What changed most recently, why, and with which assumptions? | `accepted`, `historical` | The complete current state after later merges or open PRs | Filename/range/latest-session binding is checked; content accuracy remains review-dependent. |
@@ -103,11 +103,12 @@ The current front doors form a layered route rather than one monolith.
 Two wording conflicts are observable today and must be treated as routing defects,
 not interpreted away:
 
-1. `CLAUDE.md` routes culture before continuity, while `INDEX.md` says “Read this
-   file first. Always.” The cold-start entry point should eventually state which
-   instruction owns the total order.
+1. `AGENTS.md` owns the repository entry order. `INDEX.md` is the continuity entry
+   reached from that route and no longer claims the total repository startup order.
 2. `INDEX.md` links `docs/README.md`, but the tracked filename is
    `docs/Readme.md`. That path works only on case-insensitive filesystems.
+
+Before generating a bounded task packet, use `docs/process/task-aware-orientation-packets.md`. Interpret its deterministic result through `docs/process/orientation-integrity-evaluation.md`; neither document replaces this source's authority/freshness distinctions.
 
 ## Question-to-map routing
 
@@ -131,7 +132,7 @@ not interpreted away:
 
 | Map family | Sources and projections | Status | Forward route present? | Reverse route present? | Drift protection | Explicit limitation |
 |---|---|---|---|---|---|---|
-| Cold-start routing | `CLAUDE.md` | `accepted`, `partial` | Yes, to culture, continuity, coordination, architecture, and v1 history | No generated “why this route” index | Partial pointer checks only | Stale embedded snapshots and inconsistent subordinate instructions can remain. |
+| Cold-start routing | `AGENTS.md` | `accepted`, `partial` | Yes, to culture, continuity, coordination, architecture, Development Standard, and task-specific owners | No generated “why this route” index | Partial pointer checks plus cold-review pressure | The router can still drift if a subordinate owner changes without its route/currentness checks following. |
 | Culture | `docs/culture.md` | `accepted` | Yes, to selected process/architecture examples | Prose cross-links only | Review | Doctrine is not current state. |
 | Continuity | `INDEX.md`, batch files | `accepted`, `historical`, `partial` | Yes, index to active batch/session | Partial, through previous-session links and PR references | Map bindings + continuity-lag report | Narrative freshness cannot be inferred from green structural checks alone. |
 | Work coordination | participant registry + open PR claim blocks; `current-work` projection | `accepted`, `observed`, `partial` | Yes, participant/window/claim to PR/path | PR disappears from live set when closed; durable historical reverse route depends on PR history | Claim, window-cap, ordered-overlap, and lease validation | No visible claim means availability `unknown`; legacy/unclaimed PRs remain warnings. |
