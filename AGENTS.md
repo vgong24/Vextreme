@@ -66,7 +66,7 @@ If the work exposes an interesting adjacent improvement, receive and preserve th
 finding without silently making it the current task. Follow it now only when the
 entrusted outcome actually depends on it.
 
-For deeper constraints and procedures,For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
+For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
 
 ## Common routes
 
@@ -168,7 +168,6 @@ human acceptance       -> Victor
 ```
 
 Keep current-state receipts in their owning PR/evidence surfaces. Keep this router
-small.Keep current-state receipts in their owning PR/evidence surfaces. Keep this router
 small.
 
 <!-- [VXG RealForever][VEXTREME][FRESH-ENTRY] -->

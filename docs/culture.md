@@ -94,8 +94,6 @@ already in hand.
 
 ---
 
-## What this archive's content actually records---
-
 ## What this archive's content actually records
 
 Read this before forming a view on the subject matter of `data/nodes.json`.
