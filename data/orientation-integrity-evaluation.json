@@ -6,7 +6,7 @@
   "summary": {
     "invariants": 6,
     "failedInvariants": 0,
-    "scenarios": 11,
+    "scenarios": 12,
     "failedScenarios": 0
   },
   "invariants": [
@@ -33,7 +33,7 @@
     {
       "name": "question-targets-exist",
       "pass": true,
-      "detail": "19 question routes"
+      "detail": "20 question routes"
     },
     {
       "name": "registry-path-boundary",
@@ -100,6 +100,66 @@
         "gaps": [
           "No task-specific trigger matched; packet remains at the safety baseline."
         ]
+      }
+    },
+    {
+      "id": "foundation-reentry",
+      "description": "Foundational ambiguity routes back to the mandatory culture foundation instead of allowing prior orientation to become permanent clearance.",
+      "pass": true,
+      "checks": [
+        {
+          "name": "status",
+          "pass": true,
+          "detail": "routed == routed"
+        },
+        {
+          "name": "map-cap",
+          "pass": true,
+          "detail": "3 <= 5"
+        },
+        {
+          "name": "required-maps",
+          "pass": true,
+          "detail": "cold-start, work-coordination, culture"
+        },
+        {
+          "name": "excluded-maps",
+          "pass": true,
+          "detail": "cold-start, work-coordination, culture"
+        },
+        {
+          "name": "required-reads",
+          "pass": true,
+          "detail": "AGENTS.md, config/work-coordination.json, docs/culture.md"
+        },
+        {
+          "name": "required-gaps",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "forbidden-reads",
+          "pass": true,
+          "detail": "AGENTS.md, config/work-coordination.json, docs/culture.md"
+        }
+      ],
+      "packet": {
+        "status": "routed",
+        "maps": [
+          "cold-start",
+          "work-coordination",
+          "culture"
+        ],
+        "reads": [
+          "AGENTS.md",
+          "config/work-coordination.json",
+          "docs/culture.md"
+        ],
+        "healthChecks": [
+          "node lib/check-map-bindings.js",
+          "npm run current-work"
+        ],
+        "gaps": []
       }
     },
     {
