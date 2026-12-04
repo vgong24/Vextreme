@@ -195,7 +195,7 @@ VXG-WORK-CLAIM -->
 ## For the next instance
 
 <!--
-  One paragraph. What does a cold-start Claude instance need to know
+  One paragraph. What does a cold-start instance need to know
   that isn't visible in the diff or the sections above?
 
   Think about: what would you wish you'd known before working on this?
