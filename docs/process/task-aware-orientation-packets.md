@@ -29,11 +29,12 @@ Inputs may be repeated:
 
 ## Selection contract
 
-Every packet contains `cold-start` and `work-coordination`. These are the safety
-baseline: repository rules plus live-claim verification. Task-specific maps are
-then ranked by exact question id, registered path containment, and literal trigger
-matches. Ties resolve by map id. At most three task-specific maps join the two
-baseline maps.
+Every packet contains `cold-start`, `culture`, and `work-coordination`. These are the
+safety baseline: repository entry, mandatory standing foundation, and live-claim
+verification. Task-specific maps are then ranked by exact question id, registered path
+containment, and literal trigger matches. Ties resolve by map id. At most two
+task-specific maps join the three baseline maps under the five-map cap; additional
+adjacent depth remains available through `nextRoutes`.
 
 The selector does not recursively load adjacent maps. It returns forward and
 reverse edges as bounded next routes so the reader can expand only when the first
@@ -58,6 +59,8 @@ boundary map; it does not reveal or infer private paths, algorithms, counts,
 roadmap state, client data, credentials, worker availability, or implementation
 permission.
 
+`culture` is always present because the mandatory foundation must travel with every
+substantial-work packet rather than depending on a reader to remember a follow-up link.
 `work-coordination` is always present because a technically relevant source can
 still be actively owned. Its claim visibility never proves availability, capacity,
 authorization, review, merge order, or human acceptance.
