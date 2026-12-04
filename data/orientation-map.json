@@ -49,6 +49,10 @@
         {
           "to": "architecture",
           "relation": "routes-design"
+        },
+        {
+          "to": "development-standard",
+          "relation": "routes-development-standard"
         }
       ],
       "health": {
@@ -265,6 +269,10 @@
           "relation": "requires-live-queue-check"
         },
         {
+          "from": "development-standard",
+          "relation": "checks-live-realization-ownership"
+        },
+        {
           "from": "environment-capability",
           "relation": "does-not-imply-availability"
         },
@@ -339,6 +347,10 @@
           "relation": "routes-adopted-design"
         },
         {
+          "from": "development-standard",
+          "relation": "uses-rightful-owner-architecture"
+        },
+        {
           "from": "lattice",
           "relation": "returns-to-design-constraint"
         },
@@ -349,6 +361,74 @@
         {
           "from": "v1-history",
           "relation": "contrasts-with-current-design"
+        }
+      ]
+    },
+    "development-standard": {
+      "id": "development-standard",
+      "type": "development-standard-family",
+      "scope": "cross-product-feature-architecture-and-whole-feature-coherence",
+      "visibility": "public",
+      "authority": [
+        "accepted",
+        "proposed",
+        "partial"
+      ],
+      "sourcePaths": [
+        "pages/vexarchitecture-first-stable-body.html",
+        "pages/vexarchitecture-live-demonstration.html",
+        "pages/vexarchitecture-experience-graph-standard.html"
+      ],
+      "projectionPaths": [],
+      "questions": [
+        {
+          "id": "development-standard",
+          "text": "Which Development Standard surface answers this feature architecture question?"
+        },
+        {
+          "id": "whole-feature-coherence",
+          "text": "How should a whole human/Vex feature remain recognizable across rightful owners?"
+        }
+      ],
+      "exclusions": [
+        "runtime State authority",
+        "implementation-template authority",
+        "live product truth",
+        "live work ownership"
+      ],
+      "triggers": [
+        "Development Standard",
+        "whole-feature coherence",
+        "feature behavior",
+        "Experience Graph",
+        "Builder Field Guide",
+        "Live Demonstration",
+        "cross-product feature architecture"
+      ],
+      "forwardEdges": [
+        {
+          "to": "architecture",
+          "relation": "uses-rightful-owner-architecture"
+        },
+        {
+          "to": "work-coordination",
+          "relation": "checks-live-realization-ownership"
+        }
+      ],
+      "health": {
+        "state": "checked-partial",
+        "checker": "node --test tests/146-vexarchitecture-builder-guide.test.js tests/147-vexarchitecture-live-demonstration.test.js tests/148-vexarchitecture-experience-graph-standard.test.js"
+      },
+      "freshness": "accepted-two-surface-plus-stacked-experience-graph-candidate",
+      "lastVerified": {
+        "date": "2026-12-03",
+        "evidence": "Builder Field Guide and Live Demonstration accepted; Experience Graph #616 exact stacked candidate"
+      },
+      "supersededBy": null,
+      "reverseEdges": [
+        {
+          "from": "cold-start",
+          "relation": "routes-development-standard"
         }
       ]
     },
@@ -828,6 +908,10 @@
       "mapId": "work-coordination",
       "text": "Which participants and paths have visible active, waiting, or review claims?"
     },
+    "development-standard": {
+      "mapId": "development-standard",
+      "text": "Which Development Standard surface answers this feature architecture question?"
+    },
     "entry-order": {
       "mapId": "cold-start",
       "text": "What must a fresh instance read and verify first?"
@@ -875,6 +959,10 @@
     "visibility-boundary": {
       "mapId": "public-private-boundary",
       "text": "What may public orientation state about private capabilities or repositories?"
+    },
+    "whole-feature-coherence": {
+      "mapId": "development-standard",
+      "text": "How should a whole human/Vex feature remain recognizable across rightful owners?"
     },
     "worker-availability": {
       "mapId": "work-coordination",
@@ -998,6 +1086,24 @@
       "projectionFor": [
         "terrain"
       ]
+    },
+    "pages/vexarchitecture-experience-graph-standard.html": {
+      "sourceFor": [
+        "development-standard"
+      ],
+      "projectionFor": []
+    },
+    "pages/vexarchitecture-first-stable-body.html": {
+      "sourceFor": [
+        "development-standard"
+      ],
+      "projectionFor": []
+    },
+    "pages/vexarchitecture-live-demonstration.html": {
+      "sourceFor": [
+        "development-standard"
+      ],
+      "projectionFor": []
     }
   },
   "workers": [
