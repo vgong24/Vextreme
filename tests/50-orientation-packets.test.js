@@ -67,6 +67,7 @@ test('ORIENTATION-PACKET: an explicit cold-start trigger is routed by the baseli
   assert.deepEqual(ids(packet), BASELINE_MAPS);
   assert.equal(packet.status, 'routed');
   assert.ok(packet.maps.find(map => map.id === 'cold-start').score > 0);
+  assert.deepEqual(packet.gaps, []);
 });
 
 test('ORIENTATION-PACKET: unsafe absolute and parent-traversal paths fail closed', () => {
@@ -108,6 +109,17 @@ test('ORIENTATION-PACKET: mandatory culture foundation is present in every packe
   const packet = selectOrientationContext(projection, { task: 'fix nav' });
   assert.deepEqual(ids(packet).slice(0, BASELINE_MAPS.length), BASELINE_MAPS);
   assert.ok(packet.readOrder.some(read => read.path === 'docs/culture.md'));
+});
+
+
+test('ORIENTATION-PACKET: baseline foundation trigger is routed without a false gap', () => {
+  const packet = selectOrientationContext(projection, {
+    task: 'foundational change owner unclear source of truth currentness conflict',
+  });
+  assert.ok(ids(packet).includes('culture'));
+  assert.ok(packet.maps.find(map => map.id === 'culture').score > 0);
+  assert.equal(packet.status, 'routed');
+  assert.deepEqual(packet.gaps, []);
 });
 
 // [VXG RealForever]
