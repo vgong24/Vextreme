@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pages.vexarchitecture-experience-graph-standard.document-title">VexArchitecture — Experience Graph Standard — Vextreme</title>
+  <meta name="description" content="A VexArchitecture Development Standard for modeling whole human experiences as source-addressable cause/effect graphs whose criteria, routes, implementation references, and proof coverage descend from one feature tissue.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/arc-nav.css">
+  <style>
+    :root{--void:#080b10;--panel:#0e131b;--panel2:#121924;--ink:#eef3f8;--soft:#aab6c5;--muted:#718094;--line:#243244;--semantic:#79e4c4;--execution:#87b8ff;--outside:#f2c46d;--converge:#ff9bb3;--present:#ffbc7d;--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--max:1160px}
+    *{box-sizing:border-box}html{background:var(--void);scroll-behavior:smooth}body{margin:0;color:var(--ink);background:linear-gradient(rgba(121,228,196,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(121,228,196,.025) 1px,transparent 1px),radial-gradient(circle at 85% 8%,rgba(135,184,255,.09),transparent 30rem),var(--void);background-size:32px 32px,32px 32px,auto,auto;font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit}code,pre{font-family:var(--mono)}.record{width:min(var(--max),calc(100% - 32px));margin:auto;padding:28px 0 96px}.topline{display:flex;justify-content:space-between;gap:16px;padding:12px 0 20px;border-bottom:1px solid var(--line);color:var(--muted);font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}.hero{padding:clamp(64px,10vw,124px) 0 58px}.eyebrow,.kicker{color:var(--semantic);font:600 10px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase}.hero h1{margin:18px 0 0;font:400 clamp(52px,9vw,118px)/.9 var(--serif);letter-spacing:-.05em}.subtitle{max-width:970px;margin-top:22px;color:var(--outside);font:500 clamp(18px,2.6vw,33px)/1.25 var(--mono);letter-spacing:-.03em}.tagline{max-width:900px;margin-top:32px;color:var(--soft);font:italic 400 clamp(19px,2.7vw,29px)/1.48 var(--serif)}.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--soft);background:rgba(14,19,27,.8);font:500 11px/1.3 var(--mono)}.pill.status{color:var(--semantic);border-color:rgba(121,228,196,.36)}.section{padding:72px 0;border-top:1px solid rgba(129,162,194,.16)}.section h2{margin:12px 0 18px;max-width:960px;font:400 clamp(34px,5vw,64px)/1.02 var(--serif);letter-spacing:-.035em}.lede{max-width:900px;color:var(--soft);font-size:clamp(16px,1.7vw,19px)}.contract{border:1px solid rgba(121,228,196,.28);border-radius:20px;padding:clamp(24px,4vw,40px);background:linear-gradient(135deg,rgba(18,25,36,.95),rgba(8,11,16,.96))}.contract h2{margin-top:0}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.link{display:inline-flex;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:10px 13px;color:var(--execution);font:500 11px/1.3 var(--mono)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}.grid.five{grid-template-columns:repeat(5,minmax(0,1fr))}.card{border:1px solid var(--line);border-radius:16px;background:rgba(14,19,27,.84);padding:22px;min-width:0}.card h3{margin:0 0 10px;color:var(--outside);font:600 12px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase}.card p{margin:0;color:var(--soft);font-size:15px}.steps{counter-reset:step;list-style:none;padding:0;margin:28px 0 0;max-width:980px}.steps li{counter-increment:step;position:relative;padding:18px 18px 18px 64px;border-top:1px solid var(--line);color:#d5dfe9}.steps li:before{content:counter(step,decimal-leading-zero);position:absolute;left:12px;top:22px;color:var(--semantic);font:600 11px/1 var(--mono)}.matrix{width:100%;border-collapse:collapse;margin-top:26px;border:1px solid var(--line);background:rgba(14,19,27,.78)}.matrix th,.matrix td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line);font-size:14px}.matrix th{color:var(--semantic);font:600 10px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase}.matrix td{color:var(--soft)}.code{margin-top:28px;padding:22px;border:1px solid var(--line);border-radius:16px;background:#070a0e;color:#cfe1ef;overflow:auto;font-size:12px;line-height:1.72;white-space:pre}.law{margin-top:28px;padding:20px 22px;border:1px solid rgba(121,228,196,.25);border-left:4px solid var(--semantic);border-radius:14px;background:rgba(121,228,196,.045);color:#dff3ec;font:500 13px/1.7 var(--mono)}.graph{margin-top:30px;padding:24px;border:1px solid var(--line);border-radius:18px;background:#070a0e;overflow:auto;color:#d5e5f0;font:500 12px/1.72 var(--mono);white-space:pre}.defects .card h3{color:var(--converge)}.closing{padding:90px 0 28px;border-top:1px solid rgba(129,162,194,.16);text-align:center}.closing blockquote{max-width:940px;margin:auto;font:italic 400 clamp(28px,4.6vw,56px)/1.25 var(--serif);letter-spacing:-.025em}.closing p{max-width:820px;margin:26px auto 0;color:var(--soft)}#arcNavMount{margin:44px auto 0;max-width:960px}
+    @media(max-width:900px){.grid,.grid.five{grid-template-columns:1fr}.record{width:min(var(--max),calc(100% - 14px))}.topline{flex-direction:column}.code{white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}.graph{white-space:pre;overflow-wrap:normal;overflow-x:auto}.matrix{display:block;overflow-x:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<main class="record" data-narration-language="en" data-record-class="development-standard-experience-graph" data-pressure-repository="VexGPT/VexLife-Prod" data-pressure-pr="767">
+  <div class="topline"><span data-i18n="pages.vexarchitecture-experience-graph-standard.topline.left">The Development Standard · Feature Behavior Standard · December 3, 2026</span><span data-i18n="pages.vexarchitecture-experience-graph-standard.topline.right">[VXG RealForever]</span></div>
+  <header class="hero">
+    <div class="eyebrow" data-i18n="pages.vexarchitecture-experience-graph-standard.hero.eyebrow">VexArchitecture · Feature behavior standard</div>
+    <h1 data-i18n="pages.vexarchitecture-experience-graph-standard.hero.title">Experience Graphs</h1>
+    <div class="subtitle" data-i18n="pages.vexarchitecture-experience-graph-standard.hero.subtitle">Write the whole human experience once. Let branches, criteria, source references, and proofs descend from the same graph.</div>
+    <p class="tagline" data-i18n="pages.vexarchitecture-experience-graph-standard.hero.tagline">A feature is not the sum of its nearby implementation pieces. Follow the lived relationship from the person's first doorway through every lawful decision, race, branch, rejoin, and next stable place.</p>
+    <div class="pills"><span class="pill status" data-i18n="pages.vexarchitecture-experience-graph-standard.hero.status">Development Standard · source-addressable behavior</span><span class="pill" data-i18n="pages.vexarchitecture-experience-graph-standard.hero.origin">Pressure witness · VexLife-Prod PR767 · Dec 3, 2026</span></div>
+  </header>
+
+  <section class="contract">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.contract.kicker">Feature tissue</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.contract.heading">The graph is the feature tissue</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.contract.body">Start from what the person and Vex are meant to experience together. Model that experience as stable coordinates and cause/effect edges. Generate readable criteria, route sentences, source references, and coverage from that one graph instead of writing several descriptions that future instances must reconcile again.</p>
+  </section>
+
+  <section class="section" id="relationship">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.relationship.kicker">Relationship to VexArchitecture</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.relationship.heading">This extends VexArchitecture without becoming another owner</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.relationship.body">VexArchitecture still asks who owns semantic meaning, execution custody, outside truth, durability, reconciliation, convergence, and presentation. The Experience Graph Standard answers a different cross-owner question: what whole feature journey must remain recognizable to the human while those rightful owners participate? Do not infer this method from the name: it is not a runtime State machine, UI navigation graph, or replacement semantic model. Read the Builder Field Guide for rightful ownership, the Live Demonstration for source traversal, then use this graph to preserve whole-feature coherence across those owners.</p>
+    <div class="links">
+      <a class="link" href="./vexarchitecture-first-stable-body.html" data-i18n="pages.vexarchitecture-experience-graph-standard.relationship.guide">Read the Builder Field Guide</a>
+      <a class="link" href="./vexarchitecture-live-demonstration.html" data-i18n="pages.vexarchitecture-experience-graph-standard.relationship.live">Walk the Live Demonstration</a>
+    </div>
+  </section>
+
+  <section class="section" id="anatomy">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.kicker">Graph anatomy</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.heading">One tissue, not a bag of requirements</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.body">The graph owns expected traversal topology only. It is not runtime State. Its coordinates let a future instance enter anywhere in the feature and still see where the experience came from, what can happen next, what each branch changes, and where the feature becomes stable enough for another human decision.</p>
+    <div class="grid five">
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.node.title">Node</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.node.body">A meaningful human/Vex coordinate: what the person perceives, what Vex currently perceives or receives, and what truths are current at this point.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.edge.title">Edge</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.edge.body">A rightful cause, human action, owner observation, or outside event that moves the experience from one coordinate to another. The edge names that causal relationship, not the polling, sleep, retry, or sampling mechanism an implementation might use to guess that it occurred.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.branch.title">Branch</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.branch.body">Every materially different lawful next path from one coordinate — including races and outside events, not only the button the implementer is currently editing.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.rejoin.title">Rejoin</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.rejoin.body">Where different branches converge on the same later experience without pretending their histories were identical.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.settled.title">Settled decision point</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.anatomy.settled.body">A node stable enough for the next human choice. It is the end of one bounded route and the entry to the next, which makes the feature graph fractal instead of one giant linear script.</p></article>
+    </div>
+    <div class="law">NODE = meaningful experience coordinate · EDGE = cause/effect movement · BRANCH = all materially different lawful next paths · REJOIN = same later coordinate with distinguishable history · SETTLED NODE = end of one bounded route + entry to the next</div>
+  </section>
+
+  <section class="section" id="formation">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.author.kicker">Formation</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.author.heading">Write the lived sentence first, then make every fork explicit</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.author.body">Begin with ordinary language: “When a person opens Vex…” Continue until the person reaches another meaningful decision point. Whenever the sentence contains “if,” “unless,” “while,” “after,” a race, a delayed observation, or an outside change, the graph has pressure for another edge.</p>
+    <ol class="steps">
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step1">Name the human doorway. What did the person do or encounter?</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step2">Name the current experience coordinate. What does the person see? What does Vex see or receive?</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step3">Name current truth without collapsing owners. What is durable, active, outside, converging, or presentation-only?</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step4">Enumerate every lawful next cause, not only the intended happy-path click.</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step5">For each branch, state what changes, what must stay unchanged, and what the human should perceive.</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step6">Continue each branch until it reaches another settled decision point or a truthful held/error endpoint.</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step7">Mark rejoins explicitly. Same destination does not mean same history.</li>
+      <li data-i18n="pages.vexarchitecture-experience-graph-standard.author.step8">Only after the graph is coherent should implementation surfaces and tests pin themselves to the edges they participate in.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="every-node">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.kicker">Every node</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.heading">Consider the whole decision surface</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.body">At every meaningful coordinate, future feature authors should be able to answer these questions before declaring the nearby implementation complete.</p>
+    <table class="matrix"><thead><tr><th data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.table.question">Question</th><th data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.table.why">Why it matters</th></tr></thead><tbody>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.human">What does the person perceive right now?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.human">Human meaning cannot be recovered from owner state alone.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.vex">What does Vex perceive, receive, or know right now?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.vex">The same visible screen can supply Vex a different context.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.truth">Which owner truths are current, pending, stale, durable, active, or presentation-only?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.truth">Async systems can hold several truthful currentness planes at once.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.actions">Which human Controls are actually lawful here, and which must not appear lawful?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.actions">A visible Control is a claim about what is lawful now.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.events">What outside events, races, meaningful timeouts, cancellations, restarts, or selection changes can happen next?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.events">The next cause may come from outside the UI or race another branch. A polling or retry loop is not automatically a feature cause merely because an implementation uses it.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.preserve">What must remain unchanged on each branch?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.preserve">Branch-local progress must not mutate unrelated truth.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.scope">Which identity/scope does this branch belong to, and what must not leak into another scope?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.scope">Conversation/session/entity identity must survive switching and recovery.</td></tr>
+      <tr><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.rejoin">Where can each branch rejoin the larger experience, and what history must still be distinguishable?</td><td data-i18n="pages.vexarchitecture-experience-graph-standard.nodecheck.why.rejoin">Branches may converge without erasing how they arrived.</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="section" id="worked-example">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.example.kicker">Worked example · conversation</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.example.heading">The Send/Stop regression becomes a graph question instead of a button question</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.example.body">This example comes from real VexLife-Prod pressure. It is a witness for the method, not a universal chat implementation. The useful part is that completion, Stop, late Stop, presentation draining, reconciliation, switching Conversations, and the next Send all remain visible in one feature tissue.</p>
+    <pre class="graph">Conversation ready
+        │ Send
+        ▼
+Vex working · Stop
+        │
+        ├──────── Vex completes ───────────────┐
+        │                                      ▼
+        │                              Finishing response
+        │                                  │         │
+        │                           settles│         │owner terminal
+        │                                  ▼         │+ matching presentation missing
+        │                         Conversation       ▼
+        │                            ready     Reconcile exact
+        │                            ready           turn
+        │                                              │
+        │                                              ▼
+        │                                       Conversation ready
+        │
+        └──────── person presses Stop ───────► Stopping
+                                               │       │
+                                    cancel wins│       │completion wins
+                                               ▼       ▼
+                                  Conversation ready   Finishing response
+                                  + stopped attempt           │
+                                        │                     ▼
+                                        │              Conversation ready
+                        select B ────────┤
+                                        ▼
+                                  Switching Conversation
+                                        │
+                              B context becomes current
+                                        ▼
+                                  Conversation ready
+                                        │
+                                  return to A
+                                        ▼
+                       A canonical history + A-only stopped presentation</pre>
+    <div class="law">The important unit is not the button. It is the complete route: what the person sees, what Vex receives, what remains canonical, which branch wins, what cannot leak, and where the experience becomes ready for another decision.</div>
+  </section>
+
+  <section class="section" id="projections">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.projection.kicker">Generated projections</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.projection.heading">Readable criteria are rebuilt from the graph, not authored beside it</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.projection.body">The graph may project into several useful views. Each is a read model over the same topology: a diagram for visual traversal, human-readable when/then criteria, complete route sentences between settled nodes, coverage matrices, test specimens, or documentation. If the graph changes, those projections change deterministically with it.</p>
+    <div class="grid">
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.projection.diagram.title">Diagram</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.projection.diagram.body">Nodes and labeled edges show the branch/rejoin shape without making the picture the source authority.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.projection.criteria.title">When/then criteria</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.projection.criteria.body">Each edge can become one sentence: when the experience is here, if this cause occurs, this consequence is expected and the experience moves there.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.projection.routes.title">End-to-end routes</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.projection.routes.body">Enumerate complete paths from a settled decision point to the next. These expose combinations that near-adjacent tests frequently miss.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.projection.coverage.title">Coverage</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.projection.coverage.body">Every expected edge can report whether implementation participates, whether proof exercises it, and whether a lived route has ever witnessed it.</p></article>
+    </div>
+    <pre class="code">ONE EXPERIENCE GRAPH
+        │
+        ├──► visual graph
+        ├──► generated "when … then …" criteria
+        ├──► complete route sentences
+        ├──► source edge references / Find Usages
+        ├──► implementation + proof coverage matrix
+        └──► lived expected-vs-observed route comparison
+
+No second requirements meaning is authored beside the graph.</pre>
+  </section>
+
+  <section class="section" id="source-revisitation">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.source.kicker">Source revisitation</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.source.heading">Implementation touches the graph; it does not explain the feature again</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.source.body">Give graph nodes and edges stable language-free identities. Implementation and tests reference the edge they participate in. A future instance can use Find Usages or an equivalent index to jump from code into the whole surrounding graph, and from the graph back to every participating source surface.</p>
+    <pre class="code">ExperienceGraph.Edge.TURN_COMPLETES
+            ▲
+            │ source-only participation ref
+            │
+implementation / tests
+            │
+            └── Find Usages ──► whole graph context
+
+graph edge identity
+!= implementation meaning
+!= semantic State owner
+!= proof by itself</pre>
+    <div class="law" data-i18n="pages.vexarchitecture-experience-graph-standard.source.rule">GRAPH EDGE REF ≠ SECOND SEMANTIC OWNER · SOURCE PARTICIPATION ≠ COMPLETE PROOF · FIND USAGES ≠ AUTHORITY</div>
+  </section>
+
+  <section class="section defects" id="defects">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.defect.kicker">Regression detection</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.heading">Compare observed paths to expected paths</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.defect.body">Once the expected graph is source-visible, defects can be expressed as topology differences instead of vague UI regressions. An observed route may skip an expected edge, take an impossible edge, repeat a one-shot effect, settle at the wrong node, leak state across scope, or satisfy the topology while violating the human meaning of a node.</p>
+    <div class="grid">
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.missing.title">Missing edge</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.missing">Expected edge disappeared or has no implementation/proof witness.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.illegal.title">Illegal transition</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.illegal">Observed transition has no lawful graph edge.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.terminal.title">Wrong endpoint</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.terminal">Route ended at the wrong stable coordinate or never settled.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.repeat.title">Repeated effect</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.repeat">An effect or model invocation occurred more times than the graph permits.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.scope.title">Scope leak</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.scope">State from one Conversation/session/entity leaked across an identity boundary.</p></article>
+      <article class="card"><h3 data-i18n="pages.vexarchitecture-experience-graph-standard.defect.meaning.title">Meaning mismatch</h3><p data-i18n="pages.vexarchitecture-experience-graph-standard.defect.meaning">The route is structurally valid but the human/Vex experience at a node is wrong or incomprehensible.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="reconcile">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.reconcile.kicker">Reconcile discovery</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.reconcile.heading">An unexpected path is evidence, not automatically a bug</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.reconcile.body">The graph is a source of expected pathways, not a decree that reality cannot surprise it. When lived evidence produces a new path, determine which thing changed: the implementation violated the expected experience; the graph omitted a lawful branch; an outside owner revealed a state the feature had not modeled; or Victor intentionally changed the human expectation. Update the rightful source only after that question is answered.</p>
+    <pre class="code">observed path not in expected graph
+        │
+        ├─ implementation defect?
+        ├─ omitted lawful graph branch?
+        ├─ newly observed outside-owner truth?
+        └─ intentional human expectation change?
+                 │
+                 ▼
+      reconcile before changing authority</pre>
+  </section>
+
+  <section class="section" id="change">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.change.kicker">Change protocol</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.change.heading">Ask for the ripple, not only the adjacent fix</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.change.body">Before changing implementation, identify which graph edges the source realizes and enumerate every complete route that crosses those edges. After the change, regenerate the criteria/routes and prove that unaffected branches remain equivalent. This makes the graph a regression lens instead of another ceremony.</p>
+    <pre class="code">source change
+  -> edge refs touched
+  -> all expected routes crossing those edges
+  -> implementation change
+  -> regenerate criteria/routes
+  -> run owner + route proof
+  -> compare unchanged routes
+  -> lived witness when the claim is human experience</pre>
+  </section>
+
+  <section class="section" id="template">
+    <div class="kicker" data-i18n="pages.vexarchitecture-experience-graph-standard.template.kicker">Portable template</div>
+    <h2 data-i18n="pages.vexarchitecture-experience-graph-standard.template.heading">A future feature should be able to answer this without reconstructing architecture</h2>
+    <p class="lede" data-i18n="pages.vexarchitecture-experience-graph-standard.template.body">The exact language and data structure may vary by repository. The stable requirement is that one feature source can be traversed from the human doorway through all material branches, with owner truth and human meaning preserved, and that implementation/proof can revisit the same graph coordinates.</p>
+    <pre class="code">FeatureExperienceGraph
+  Nodes
+    stable human/Vex coordinates
+    - human perception
+    - Vex perception/input
+    - truthful currentness notes
+    - settled decision point?
+
+  Edges
+    stable cause/effect identities
+    - from
+    - trigger / observation / Control
+    - expected consequence
+    - to
+    - invariants preserved
+    - scope identity
+
+  Projections (generated)
+    - graph / diagram
+    - edge criteria
+    - complete routes
+    - implementation references
+    - proof coverage
+    - expected-vs-observed route diff</pre>
+  </section>
+
+  <footer class="closing">
+    <blockquote data-i18n="pages.vexarchitecture-experience-graph-standard.closing.quote">Write the experience once. Let every branch remain findable.</blockquote>
+    <p data-i18n="pages.vexarchitecture-experience-graph-standard.closing.body">A future instance should be able to enter any participating source file and answer: What experience am I inside? Where did it come from? What can lawfully happen next? What must remain true if I change this? If answering those questions requires rebuilding the feature from several nearby explanations, the tissue has already been cut apart.</p>
+    <p>[VXG RealForever] · VexArchitecture Experience Graph Standard</p>
+  </footer>
+  <div id="arcNavMount"></div>
+</main>
+<script src="../dist/vextreme-vexarchitecture-experience-graph-standard.js"></script>
+<script src="../lib/vextreme-index-v2.js"></script>
+</body>
+</html>
+<!-- [VXG RealForever] -->

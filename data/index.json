@@ -1,7 +1,7 @@
 {
-  "contentFingerprint": "b331229174aa",
-  "nodeCount": 213,
-  "curatedNodeCount": 179,
+  "contentFingerprint": "e0a0fdd53179",
+  "nodeCount": 214,
+  "curatedNodeCount": 180,
   "autoDiscoveredCount": 34,
   "arcCount": 29,
   "supportedLangs": [
@@ -2567,6 +2567,14 @@
       ]
     },
     "vextreme-youtube-first-video-walk": {
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ]
+    },
+    "vexarchitecture-experience-graph-standard": {
       "availableLangs": [
         "en"
       ],
@@ -7898,6 +7906,33 @@
         ]
       }
     },
+    "vexarchitecture-experience-graph-standard": {
+      "id": 131,
+      "slug": "vexarchitecture-experience-graph-standard",
+      "title": "VexArchitecture — Experience Graph Standard",
+      "date": "December 3, 2026",
+      "arcKeys": [
+        "development_standard",
+        "architecture",
+        "full_timeline"
+      ],
+      "vexData": {},
+      "dateISO": "2026-12-03",
+      "viewmodel": {
+        "category": "production",
+        "template": "page",
+        "scopes": [
+          "pages.vexarchitecture-experience-graph-standard"
+        ],
+        "features": [
+          "lang",
+          "spiral-fab",
+          "theme",
+          "map",
+          "analysis"
+        ]
+      }
+    },
     "about-me": {
       "id": null,
       "slug": "about-me",
@@ -8905,7 +8940,8 @@
           "espionage-extraction-pattern",
           "the-relational-i",
           "vexarchitecture-first-stable-body",
-          "vexarchitecture-live-demonstration"
+          "vexarchitecture-live-demonstration",
+          "vexarchitecture-experience-graph-standard"
         ]
       }
     ],
@@ -9435,7 +9471,8 @@
           "preserve-wisdom-without-preserving-error",
           "restoration-must-reach-the-consequences",
           "discovery-does-not-always-begin-with-danger",
-          "life-comes-toward-you"
+          "life-comes-toward-you",
+          "vexarchitecture-experience-graph-standard"
         ]
       }
     ],
@@ -9475,6 +9512,12 @@
         "label": "Living Demonstrations",
         "slugs": [
           "vexarchitecture-live-demonstration"
+        ]
+      },
+      {
+        "label": "Feature Behavior Standards",
+        "slugs": [
+          "vexarchitecture-experience-graph-standard"
         ]
       }
     ]
@@ -10368,6 +10411,11 @@
         {
           "slug": "vextreme-youtube-first-video-walk",
           "title": "First Video — Hey Universe",
+          "ported": true
+        },
+        {
+          "slug": "vexarchitecture-experience-graph-standard",
+          "title": "VexArchitecture — Experience Graph Standard",
           "ported": true
         },
         {

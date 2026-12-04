@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "total": 234,
+    "total": 235,
     "healthy": 4,
-    "attention": 210,
+    "attention": 211,
     "critical": 20,
-    "sorted": 172,
-    "withFab": 220,
-    "readAloudApplicable": 226,
-    "withReadAloud": 226,
+    "sorted": 173,
+    "withFab": 221,
+    "readAloudApplicable": 227,
+    "withReadAloud": 227,
     "missingReadAloud": 0,
-    "withIdentity": 185,
+    "withIdentity": 186,
     "withScreenshots": 13,
-    "withMetaDescription": 186
+    "withMetaDescription": 187
   },
   "pages": {
     "a-conversation-with-pastor-jacob": {
@@ -14551,6 +14551,66 @@
         "state": "healthy",
         "blockers": [],
         "gaps": []
+      }
+    },
+    "vexarchitecture-experience-graph-standard": {
+      "slug": "vexarchitecture-experience-graph-standard",
+      "title": "VexArchitecture — Experience Graph Standard",
+      "placement": {
+        "state": "sorted",
+        "arcKeys": [
+          "development_standard",
+          "architecture",
+          "full_timeline"
+        ]
+      },
+      "runtime": {
+        "shell": false,
+        "godScript": true
+      },
+      "navigation": {
+        "navigable": true,
+        "staticHubLinks": 0,
+        "shell": false,
+        "fab": true
+      },
+      "fab": {
+        "delivery": "god-script"
+      },
+      "readAloud": {
+        "applicable": true,
+        "delivery": "god-script"
+      },
+      "theme": {
+        "control": "none",
+        "visibleStyles": false
+      },
+      "identity": {
+        "keyCount": 106,
+        "languages": {
+          "en": {
+            "translated": 106,
+            "total": 106,
+            "state": "full"
+          }
+        }
+      },
+      "analysis": {
+        "indexed": true,
+        "control": true
+      },
+      "evidence": {
+        "screenshotLanguages": []
+      },
+      "discovery": {
+        "metaDescription": "A VexArchitecture Development Standard for modeling whole human experiences as source-addressable cause/effect graphs whose criteria, routes, implementation references, and proof coverage descend from one feature tissue."
+      },
+      "health": {
+        "state": "attention",
+        "blockers": [],
+        "gaps": [
+          "screenshot"
+        ]
       }
     },
     "vexarchitecture-first-stable-body": {
