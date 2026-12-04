@@ -36,6 +36,8 @@ test('VEXARCHITECTURE EXPERIENCE GRAPH: page teaches one feature tissue instead 
   assert.ok(page.includes('BRANCH = all materially different lawful next paths'));
   assert.ok(page.includes('SETTLED NODE = end of one bounded route + entry to the next'));
   assert.ok(page.includes('No second requirements meaning is authored beside the graph.'));
+  assert.ok(page.includes('it is not a runtime State machine, UI navigation graph, or replacement semantic model'));
+  assert.ok(page.includes('The edge names that causal relationship, not the polling, sleep, retry, or sampling mechanism'));
 });
 
 test('VEXARCHITECTURE EXPERIENCE GRAPH: worked Conversation graph includes completion Stop races switching and rejoin', () => {
@@ -50,6 +52,8 @@ test('VEXARCHITECTURE EXPERIENCE GRAPH: worked Conversation graph includes compl
     'completion wins',
     'Finishing response',
     'Reconcile exact',
+    'owner terminal',
+    '+ matching presentation missing',
     'Switching Conversation',
     'B context becomes current',
     'A canonical history + A-only stopped presentation',
