@@ -75,7 +75,7 @@
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
+          "detail": ""
         },
         {
           "name": "forbidden-reads",
@@ -99,9 +99,7 @@
           "node lib/check-map-bindings.js",
           "npm run current-work"
         ],
-        "gaps": [
-          "No task-specific trigger matched; packet remains at the safety baseline."
-        ]
+        "gaps": []
       }
     },
     {
@@ -137,7 +135,7 @@
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
+          "detail": ""
         },
         {
           "name": "forbidden-reads",
@@ -161,9 +159,7 @@
           "node lib/check-map-bindings.js",
           "npm run current-work"
         ],
-        "gaps": [
-          "No task-specific trigger matched; packet remains at the safety baseline."
-        ]
+        "gaps": []
       }
     },
     {
@@ -391,7 +387,7 @@
         {
           "name": "required-gaps",
           "pass": true,
-          "detail": "No task-specific trigger matched; packet remains at the safety baseline."
+          "detail": ""
         },
         {
           "name": "forbidden-reads",
@@ -415,9 +411,7 @@
           "node lib/check-map-bindings.js",
           "npm run current-work"
         ],
-        "gaps": [
-          "No task-specific trigger matched; packet remains at the safety baseline."
-        ]
+        "gaps": []
       }
     },
     {
