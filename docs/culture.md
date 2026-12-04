@@ -14,8 +14,9 @@ The goal is a system whose integrity is self-evident: a future developer (human 
 reading the codebase should be able to answer "why is this here?" for every file they
 open, without needing a Slack thread or a person to ask.
 
-The current content (88 nodes, 16 arcs, 2 languages) is the proving ground, not the point.
-The point is that adding a 89th node, a 17th arc, or a 3rd language should feel like
+The evolving content corpus is the proving ground, not the point. Stable culture should
+not freeze mutable node, arc, or language counts; live/generated repository evidence owns
+those numbers. The point is that adding the next node, arc, or language should feel like
 following a map, not bushwhacking.
 
 ---
