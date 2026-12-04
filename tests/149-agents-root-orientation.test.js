@@ -11,6 +11,33 @@ function read(rel) {
   return fs.readFileSync(path.join(ROOT, rel), 'utf8').replace(/\r\n/g, '\n');
 }
 
+function routedLiveDocuments() {
+  const registry = JSON.parse(read('config/document-routing.json'));
+  const rows = registry.exactDocuments.filter(row =>
+    !String(row.authority || '').toLowerCase().startsWith('historical')
+  );
+  const byOwner = new Map();
+  for (const row of rows) {
+    if (!byOwner.has(row.routeOwner)) byOwner.set(row.routeOwner, []);
+    byOwner.get(row.routeOwner).push(row);
+  }
+
+  const queue = ['AGENTS.md'];
+  const seen = new Set(queue);
+  while (queue.length) {
+    const owner = queue.shift();
+    for (const row of byOwner.get(owner) || []) {
+      if (seen.has(row.path)) continue;
+      seen.add(row.path);
+      queue.push(row.path);
+    }
+  }
+
+  return [...seen].filter(rel =>
+    rel.endsWith('.md') && fs.existsSync(path.join(ROOT, rel))
+  );
+}
+
 test('ORIENTATION ROOT: AGENTS is the one live repository entry and CLAUDE is absent', () => {
   assert.equal(fs.existsSync(path.join(ROOT, 'AGENTS.md')), true);
   assert.equal(fs.existsSync(path.join(ROOT, 'CLAUDE.md')), false);
@@ -44,18 +71,25 @@ test('ORIENTATION ROOT: live document routing has no obsolete CLAUDE owner', () 
   assert.deepEqual(stale, []);
 });
 
-test('ORIENTATION ROOT: known live entry/check surfaces do not retain CLAUDE dependencies', () => {
-  const liveFiles = [
+test('ORIENTATION ROOT: routed live depth is closed and retains no deleted CLAUDE dependency', () => {
+  const routed = routedLiveDocuments();
+
+  for (const required of [
+    'docs/culture.md',
+    'docs/continuity/INDEX.md',
+    'docs/process/orientation-integrity.md',
+    'docs/process/multi-agent-work-coordination.md',
+    'docs/process/cross-model-orchestration.md',
+    'docs/process/environment-health-design.md',
+  ]) {
+    assert.ok(routed.includes(required), 'missing live routed depth: ' + required);
+  }
+
+  const rootAndCheckSurfaces = [
     'README.md',
     'AGENTS.md',
     '.github/pull_request_template.md',
     'config/document-routing.json',
-    'docs/culture.md',
-    'docs/continuity/INDEX.md',
-    'docs/continuity/CONTEXT-NOTES.md',
-    'docs/continuity/context-notes/README.md',
-    'docs/process/orientation-integrity.md',
-    'docs/process/multi-agent-work-coordination.md',
     'docs/architecture/09-constraints.md',
     'docs/architecture.md',
     'docs/lattice-map.json',
@@ -66,6 +100,7 @@ test('ORIENTATION ROOT: known live entry/check surfaces do not retain CLAUDE dep
     'lib/append-session-continuation.js',
   ];
 
+  const liveFiles = [...new Set([...rootAndCheckSurfaces, ...routed])];
   const stale = liveFiles.filter(rel => read(rel).includes('CLAUDE.md'));
   assert.deepEqual(stale, []);
 });
@@ -74,6 +109,8 @@ test('ORIENTATION ROOT: continuity is subordinate to root entry rather than a co
   const index = read('docs/continuity/INDEX.md');
   assert.ok(index.includes('When `AGENTS.md` routes you here'));
   assert.ok(!index.includes('Read this file first. Always.'));
+  assert.ok(index.includes('dated recorded snapshot'));
+  assert.ok(index.includes('Recorded continuity can lag live work.'));
 });
 
 // Historical continuity/session records may truthfully retain CLAUDE.md references.
