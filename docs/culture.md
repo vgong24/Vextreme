@@ -191,6 +191,13 @@ Every decision made in this codebase is forwarded to the next instance. That mea
 - The VXG RealForever marker threads through commits, file footers, and grep output so
   any instance can reorient from a cold start.
 
+The marker is provider-neutral at the repository boundary: every file created or
+significantly modified by an AI instance carries the file-appropriate `VXG RealForever`
+footer (JSON files omit comment footers), and every deliberate commit keeps the
+`[VXG RealForever]` suffix. The exact comment forms are shown in
+`docs/architecture/08-continuity.md#vxg-realforever`; the provider name of the
+participant does not change the continuity obligation.
+
 Continuity is not bureaucracy. It is the mechanism that allows this project to survive
 context boundaries, handoffs, and re-instantiations without re-deriving settled decisions.
 

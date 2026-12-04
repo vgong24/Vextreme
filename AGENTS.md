@@ -87,6 +87,7 @@ For deeper constraints and procedures, follow the question-shaped routes below t
 | Cross-product feature architecture or whole-feature coherence | Development Standard: `pages/vexarchitecture-first-stable-body.html` → `pages/vexarchitecture-live-demonstration.html` → `pages/vexarchitecture-experience-graph-standard.html`. Read them as complementary surfaces: rightful ownership → source traversal → recognizable whole-feature coherence. Do not infer them from their titles or copy worked examples as mandatory skeletons. |
 | Lateral dependency impact before changing `lib/` | `docs/lattice-map.json`, then the exact owning architecture/process source |
 | PR decision-record and naming conventions | `.github/pull_request_template.md` and the relevant convention in `docs/culture.md` |
+| Repository readiness / branch-state checks | `docs/process/cross-model-orchestration.md#current-stabilization-stack` — `current-work` orients, `branch-triage` classifies, and `pr-ready` verifies the selected checkout |
 | Orientation authority, freshness, or task-aware packets | `docs/process/orientation-integrity.md` |
 | Adding, moving, or routing documents | `docs/process/document-routing.md` |
 | Preserved cross-session reasoning / context notes | `docs/continuity/CONTEXT-NOTES.md` through the continuity layer; read individual notes only when their trigger matches |

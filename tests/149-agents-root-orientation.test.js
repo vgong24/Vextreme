@@ -143,6 +143,7 @@ test('ORIENTATION ROOT: generated orientation map carries the Development Standa
 test('ORIENTATION ROOT: mandatory foundation preserves ordinary meaning before repository shorthand', () => {
   const agents = read('AGENTS.md');
   const culture = read('docs/culture.md');
+  const crossModel = read('docs/process/cross-model-orchestration.md');
   const registry = JSON.parse(read('config/orientation-maps.json'));
   const suite = JSON.parse(read('config/orientation-integrity-evaluation.json'));
   const cultureMap = registry.maps.find(map => map.id === 'culture');
@@ -151,10 +152,18 @@ test('ORIENTATION ROOT: mandatory foundation preserves ordinary meaning before r
   assert.ok(agents.includes('Using words such as `owner`, `currentness`, `projection`'));
   assert.ok(agents.includes('if you are continuing work another participant already started'));
   assert.match(agents, /`routed` means that the selector\s+found relevant repository paths/);
+  assert.ok(agents.includes('Repository readiness / branch-state checks'));
+  assert.ok(agents.includes('docs/process/cross-model-orchestration.md#current-stabilization-stack'));
+  assert.ok(crossModel.includes('npm run current-work'));
+  assert.ok(crossModel.includes('npm run branch-triage'));
+  assert.ok(crossModel.includes('npm run pr-ready'));
   assert.ok(culture.includes('## Foundation for every substantial task'));
   assert.ok(culture.includes('Using repository vocabulary is not evidence that you understand the work.'));
   assert.ok(culture.includes('Receive → Scope → Repair'));
   assert.ok(culture.includes('Do not let discovery hijack the entrusted work.'));
+  assert.ok(culture.includes('every file created or'));
+  assert.ok(culture.includes('significantly modified by an AI instance'));
+  assert.ok(culture.includes('docs/architecture/08-continuity.md#vxg-realforever'));
   assert.ok(cultureMap.questions.some(question => question.id === 'foundation-reentry'));
   assert.ok(cultureMap.questions.some(question => question.id === 'plain-language-grounding'));
   assert.ok(cultureMap.questions.some(question => question.id === 'receive-scope-repair'));
