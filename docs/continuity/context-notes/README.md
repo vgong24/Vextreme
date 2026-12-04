@@ -3,7 +3,7 @@
 <!-- [VXG RealForever] -->
 
 This folder stores preserved architectural or operational discussions that are too large for
-`CLAUDE.md`, too speculative for `docs/architecture*.md`, and not yet specific enough to become
+`AGENTS.md`, too speculative for `docs/architecture*.md`, and not yet specific enough to become
 active `od-`, `pe-`, or `td-` queue items.
 
 Each note should preserve the original reasoning context while clearly stating its status:
@@ -59,7 +59,7 @@ Good future checks include:
   `docs/continuity/CONTEXT-NOTES.md`
 - every listed context note points to a file that exists
 - every context note created in a session has a short map row in the active batch history
-- `CLAUDE.md` points to the registry, not directly to individual context notes
+- `AGENTS.md` routes to the continuity/context layer rather than directly to individual context notes
 - context notes with actionable language have a conversion path into `data/status/*.json`,
   architecture docs, culture docs, or lessons
 
