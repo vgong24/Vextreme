@@ -79,6 +79,10 @@
       "projectionPaths": [],
       "questions": [
         {
+          "id": "foundation-reentry",
+          "text": "Which standing foundations must be carried or re-entered before this work proceeds?"
+        },
+        {
           "id": "interpretation-rules",
           "text": "How should ambiguity, maps, verification, and generated artifacts be interpreted?"
         }
@@ -91,7 +95,13 @@
         "ambiguity",
         "generated artifact",
         "handoff",
-        "integrity"
+        "integrity",
+        "foundation",
+        "foundational change",
+        "owner unclear",
+        "source of truth",
+        "currentness conflict",
+        "partial result"
       ],
       "forwardEdges": [
         {
@@ -109,8 +119,8 @@
       },
       "freshness": "accepted-until-superseded",
       "lastVerified": {
-        "date": "2026-07-12",
-        "evidence": "Orientation Integrity row 0 audit"
+        "date": "2026-12-04",
+        "evidence": "PR #617 mandatory foundation and re-entry alignment"
       },
       "supersededBy": null
     },
