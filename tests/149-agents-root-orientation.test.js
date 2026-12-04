@@ -156,7 +156,7 @@ test('ORIENTATION ROOT: mandatory foundation is visible and re-enters on foundat
   assert.ok(suite.scenarios.some(scenario => scenario.id === 'foundation-reentry'));
   assert.ok(agents.includes('Before claiming completion, compare the work itself against every foundation re-entry'));
   assert.ok(agents.includes('Do not rely on remembering that a trigger'));
-  assert.ok(agents.includes('unresolved foundation trigger'));
+  assert.match(agents, /unresolved foundation\s+trigger/);
   assert.ok(culture.includes('compare the actual work against the trigger classes above'));
 });
 
