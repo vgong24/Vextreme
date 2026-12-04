@@ -1,6 +1,6 @@
 # Task-aware orientation packets
 
-**Status:** proposed by Orientation Integrity `3/4`, pending review
+**Status:** accepted deterministic orientation process; bounded routing evidence, not authority
 
 ## Purpose
 
@@ -64,8 +64,9 @@ authorization, review, merge order, or human acceptance.
 
 ## Reading the packet
 
-1. Check `status` and `gaps`. A partial packet is a request for a narrower question,
-   not permission to broaden the search.
+1. Check `status` and `gaps`. A partial packet is a request for a narrower question
+   or another mapped edge. It is not permission to proceed as though unmatched depth
+   were irrelevant, and it does not waive a foundation re-entry trigger.
 2. Follow `readOrder` in sequence and preserve each item's `source` or `projection`
    role.
 3. Run only the returned `healthChecks` that apply to the current environment.
