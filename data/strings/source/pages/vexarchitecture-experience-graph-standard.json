@@ -135,7 +135,7 @@
   "pages.vexarchitecture-experience-graph-standard.relationship.body": {
     "strings": {
       "en": {
-        "text": "VexArchitecture still asks who owns semantic meaning, execution custody, outside truth, durability, reconciliation, convergence, and presentation. The Experience Graph Standard answers a different cross-owner question: what whole feature journey must remain recognizable to the human while those rightful owners participate?"
+        "text": "VexArchitecture still asks who owns semantic meaning, execution custody, outside truth, durability, reconciliation, convergence, and presentation. The Experience Graph Standard answers a different cross-owner question: what whole feature journey must remain recognizable to the human while those rightful owners participate? Do not infer this method from the name: it is not a runtime State machine, UI navigation graph, or replacement semantic model. Read the Builder Field Guide for rightful ownership, the Live Demonstration for source traversal, then use this graph to preserve whole-feature coherence across those owners."
       }
     },
     "surfaces": [
@@ -225,7 +225,7 @@
   "pages.vexarchitecture-experience-graph-standard.anatomy.edge.body": {
     "strings": {
       "en": {
-        "text": "A cause, human action, owner observation, or outside event that moves the experience from one coordinate to another."
+        "text": "A rightful cause, human action, owner observation, or outside event that moves the experience from one coordinate to another. The edge names that causal relationship, not the polling, sleep, retry, or sampling mechanism an implementation might use to guess that it occurred."
       }
     },
     "surfaces": [
@@ -475,7 +475,7 @@
   "pages.vexarchitecture-experience-graph-standard.nodecheck.events": {
     "strings": {
       "en": {
-        "text": "What outside events, races, delays, retries, cancellations, restarts, or selection changes can happen next?"
+        "text": "What outside events, races, meaningful timeouts, cancellations, restarts, or selection changes can happen next?"
       }
     },
     "surfaces": [
@@ -975,7 +975,7 @@
   "pages.vexarchitecture-experience-graph-standard.nodecheck.why.events": {
     "strings": {
       "en": {
-        "text": "The next cause may come from outside the UI or race another branch."
+        "text": "The next cause may come from outside the UI or race another branch. A polling or retry loop is not automatically a feature cause merely because an implementation uses it."
       }
     },
     "surfaces": [
