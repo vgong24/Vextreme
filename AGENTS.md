@@ -2,8 +2,7 @@
 
 `[VXG RealForever]`
 
-This file routes substantial work. It intentionally stays smaller than `CLAUDE.md`,
-the architecture corpus, continuity history, and process manuals.
+This file is the canonical fresh-entry router for substantial human/AI work. It intentionally stays smaller than the architecture corpus, continuity history, and process manuals. Provider- or tool-specific filenames do not create a second startup sequence.
 
 A fresh human or AI should be able to identify the **right owner for the next
 question** without loading the whole repository or reconstructing architecture from
@@ -27,8 +26,7 @@ For substantial work:
 Do not broad-read every historical document before working. **Map first; depth
 second.**
 
-For the full coding-agent cold-start sequence, hard repository constraints, PR
-conventions, and continuity mechanics, continue to `CLAUDE.md`.
+For deeper constraints and procedures, follow the question-shaped routes below to the source that actually owns them. There is no second repository startup sequence.
 
 ## Common routes
 
@@ -44,6 +42,9 @@ conventions, and continuity mechanics, continue to `CLAUDE.md`.
 | Navigation reachability | `docs/architecture/16-nav-coverage.md` |
 | FAB delivery/autoload | `docs/architecture/17-fab-autoload.md` |
 | A public institutional surface | `docs/architecture/18-institutional-pages.md` |
+| Cross-product feature architecture or whole-feature coherence | Development Standard: `pages/vexarchitecture-first-stable-body.html` → `pages/vexarchitecture-live-demonstration.html` → `pages/vexarchitecture-experience-graph-standard.html`. Read them as complementary surfaces: rightful ownership → source traversal → recognizable whole-feature coherence. Do not infer them from their titles or copy worked examples as mandatory skeletons. |
+| Lateral dependency impact before changing `lib/` | `docs/lattice-map.json`, then the exact owning architecture/process source |
+| PR decision-record and naming conventions | `.github/pull_request_template.md` and the relevant convention in `docs/culture.md` |
 | Current ownership / overlapping source work | `docs/process/multi-agent-work-coordination.md` |
 
 ## Source before projection
