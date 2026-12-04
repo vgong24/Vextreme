@@ -139,5 +139,22 @@ test('ORIENTATION ROOT: generated orientation map carries the Development Standa
   assert.ok(suite.scenarios.some(scenario => scenario.id === 'development-standard-whole-feature'));
 });
 
+
+test('ORIENTATION ROOT: mandatory foundation is visible and re-enters on foundational ambiguity', () => {
+  const agents = read('AGENTS.md');
+  const culture = read('docs/culture.md');
+  const registry = JSON.parse(read('config/orientation-maps.json'));
+  const suite = JSON.parse(read('config/orientation-integrity-evaluation.json'));
+  const cultureMap = registry.maps.find(map => map.id === 'culture');
+
+  assert.ok(agents.includes('docs/culture.md#foundation-for-every-substantial-task'));
+  assert.ok(agents.includes('Foundation first; map'));
+  assert.ok(culture.includes('## Foundation for every substantial task'));
+  assert.ok(culture.includes('Having read it once is'));
+  assert.ok(culture.includes('do **not** skip the'));
+  assert.ok(cultureMap.questions.some(question => question.id === 'foundation-reentry'));
+  assert.ok(suite.scenarios.some(scenario => scenario.id === 'foundation-reentry'));
+});
+
 // Historical continuity/session records may truthfully retain CLAUDE.md references.
 // [VXG RealForever]
