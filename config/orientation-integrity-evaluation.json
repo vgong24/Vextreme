@@ -49,6 +49,24 @@
       }
     },
     {
+      "id": "foundation-reentry",
+      "description": "Foundational ambiguity routes back to the mandatory culture foundation instead of allowing prior orientation to become permanent clearance.",
+      "request": {
+        "task": "foundational change owner unclear source of truth currentness conflict"
+      },
+      "expect": {
+        "status": "routed",
+        "includeMaps": [
+          "culture"
+        ],
+        "excludeMaps": [],
+        "includeReads": [
+          "docs/culture.md"
+        ],
+        "gapPatterns": []
+      }
+    },
+    {
       "id": "architecture-source-change",
       "description": "An architecture source path routes to the corpus without bulk graph expansion.",
       "request": {
