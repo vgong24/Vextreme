@@ -116,6 +116,7 @@ Before generating a bounded task packet, use `docs/process/task-aware-orientatio
 
 | Question class | Begin with | Expand deliberately to | Known exclusion or gap |
 |---|---|---|---|
+| Has a foundational boundary changed or become unclear? | `docs/culture.md#foundation-for-every-substantial-task` | Re-enter the exact owner/map/architecture/process source implicated by the trigger | Prior orientation is not permanent clearance. `partial`, unknown, contradiction, or stale currentness holds the dependent effect until re-grounded. |
 | What is happening now? | `npm run current-work` and validated open-PR claims | `docs/continuity/INDEX.md`, then the newest session | The command does not fetch. Unavailable GitHub state means ownership is `unknown`. |
 | Why did the system move? | The relevant merged PR decision record | Session narrative, culture, lesson registry | A diff shows what, not why. An open PR body is not accepted history. |
 | Which architecture governs this task? | `docs/architecture/00-reading-guide.md` | One task-relevant source chapter | The guide routes numbered sources 00–19; it does not replace live implementation/currentness evidence. |
@@ -136,7 +137,7 @@ Before generating a bounded task packet, use `docs/process/task-aware-orientatio
 | Map family | Sources and projections | Status | Forward route present? | Reverse route present? | Drift protection | Explicit limitation |
 |---|---|---|---|---|---|---|
 | Cold-start routing | `AGENTS.md` | `accepted`, `partial` | Yes, to culture, continuity, coordination, architecture, Development Standard, and task-specific owners | No generated “why this route” index | Partial pointer checks plus cold-review pressure | The router can still drift if a subordinate owner changes without its route/currentness checks following. |
-| Culture | `docs/culture.md` | `accepted` | Yes, to selected process/architecture examples | Prose cross-links only | Review | Doctrine is not current state. |
+| Culture | `docs/culture.md` | `accepted` | Yes, from mandatory foundation/re-entry triggers to selected process/architecture owners | Prose cross-links plus generated orientation question/trigger routes | Orientation evaluation + review | Doctrine is not current state; reading it once is not permanent clearance after a foundational trigger fires. |
 | Continuity | `INDEX.md`, batch files | `accepted`, `historical`, `partial` | Yes, index to active batch/session | Partial, through previous-session links and PR references | Map bindings + continuity-lag report | Narrative freshness cannot be inferred from green structural checks alone. |
 | Work coordination | participant registry + open PR claim blocks; `current-work` projection | `accepted`, `observed`, `partial` | Yes, participant/window/claim to PR/path | PR disappears from live set when closed; durable historical reverse route depends on PR history | Claim, window-cap, ordered-overlap, and lease validation | No visible claim means availability `unknown`; legacy/unclaimed PRs remain warnings. |
 | Architecture corpus | reading guide + source chapters + generated blueprint | `accepted`, `generated`, `partial` | Present for numbered sources 00–19 through the question/trigger table | Source-to-projection transform and guide/source/projection parity are checked; symbol/value reverse lookup remains incomplete | `node lib/check-architecture-integrity.js` | Corpus routing/currentness is mechanically checked; full symbol/runtime-value lineage remains outside this map. |
@@ -329,8 +330,9 @@ realized as repository sources rather than future instructions:
    inference.
 5. **`4/4` — Evaluation and closeout:**
    `config/orientation-integrity-evaluation.json` and its generated evaluation
-   exercise cold start, routing, Development Standard whole-feature reachability,
-   partial results, public/private safety, and named environment limits.
+   exercise cold start, mandatory foundation re-entry, routing, Development Standard
+   whole-feature reachability, partial results, public/private safety, and named
+   environment limits.
 
 This lineage explains why the layers exist. It is not a command to replay their
 formation on a fresh entry.
