@@ -129,6 +129,11 @@ If nothing important would be lost, do not add the structure merely for symmetry
 
 ## Finish
 
+Before claiming completion, re-check the foundation triggers that appeared during the
+work. If any trigger fired, confirm the exact owner/currentness was re-grounded and any
+affected routes, projections, or checks were repaired. An unresolved foundation trigger
+holds completion even when the nearby implementation and tests are green.
+
 Use the proof that owns the claim:
 
 ```text
