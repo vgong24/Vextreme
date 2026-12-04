@@ -150,7 +150,7 @@ test('ORIENTATION ROOT: mandatory foundation preserves ordinary meaning before r
   assert.ok(agents.includes('docs/culture.md#foundation-for-every-substantial-task'));
   assert.ok(agents.includes('Using words such as `owner`, `currentness`, `projection`'));
   assert.ok(agents.includes('if you are continuing work another participant already started'));
-  assert.ok(agents.includes('`routed` means that the selector found relevant repository paths'));
+  assert.match(agents, /`routed` means that the selector\s+found relevant repository paths/);
   assert.ok(culture.includes('## Foundation for every substantial task'));
   assert.ok(culture.includes('Using repository vocabulary is not evidence that you understand the work.'));
   assert.ok(culture.includes('Receive → Scope → Repair'));
