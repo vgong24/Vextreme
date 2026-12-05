@@ -433,6 +433,8 @@ test('ASSEMBLER: same-origin God Scripts bind runtime data to the executing depl
   assert.ok(langConsumer > baseAssignment, 'same-origin base must be established before fab-lang selects its runtime data base');
   assert.ok(script.includes("var _vexGodScriptMarker = '/dist/vextreme-';"),
     'God Script base derivation must be scoped to the generated dist script path');
+  assert.ok(script.includes('_vexGodScriptMarkerAt >= 0'),
+    'same-origin revision binding must also work when /dist is mounted at the origin root');
 });
 
 test('ASSEMBLER: exact index fingerprint is baked into the God Script for runtime currentness', () => {
