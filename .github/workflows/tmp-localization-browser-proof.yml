@@ -1,0 +1,133 @@
+name: Temporary localization browser proof
+
+on:
+  push:
+    branches:
+      - VXG-120426-chatgpt-god-script-localization-browser-proof-a001
+
+permissions:
+  contents: read
+
+jobs:
+  browser-proof:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+        with:
+          ref: cfa526311cc40b8d8b5772dd9330e8eed8fff942
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install repository dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Install temporary Playwright browser
+        run: |
+          npm install --no-save --package-lock=false playwright@1.57.0
+          npx playwright install --with-deps chromium
+          echo "VEX_PLAYWRIGHT_PATH=$GITHUB_WORKSPACE/node_modules/playwright" >> "$GITHUB_ENV"
+          echo "VEX_CHROMIUM_PATH=$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")" >> "$GITHUB_ENV"
+
+      - name: Prove restored Arabic and Chinese runtime localization
+        run: |
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const capture = require('./scripts/screenshot-page.js');
+
+          const slug = 'burden-release-guide';
+          const keyReturn = 'pages.burden-release-guide.recovered.return-phrase.label';
+          const keyMenu = 'pages.burden-release-guide.recovered.menu.label';
+          const outDir = '/tmp/vextreme-localization-browser-proof';
+          fs.mkdirSync(outDir, { recursive: true });
+
+          (async () => {
+            const session = await capture.createCaptureSession(slug);
+            const receipts = [];
+            try {
+              for (const locale of ['ar', 'zh']) {
+                const bundle = JSON.parse(fs.readFileSync(
+                  path.join(process.cwd(), 'data', 'strings', 'compiled', 'scopes', 'production', 'pages', slug + '.' + locale + '.json'),
+                  'utf8'
+                ));
+                const context = await session.browser.newContext({ viewport: capture.VIEWPORT });
+                const page = await context.newPage();
+                const requested = [];
+                page.on('request', request => requested.push(request.url()));
+                await capture.installLocalCdnRoute(page);
+                const pageUrl = session.baseUrl + '/pages/' + slug + '.html';
+                await page.goto(pageUrl, { waitUntil: 'networkidle' });
+                await capture.switchLocale(page, locale);
+                await page.waitForTimeout(500);
+
+                const runtime = await page.evaluate(({ keyReturn, keyMenu }) => {
+                  const textFor = key => {
+                    const node = document.querySelector('[data-i18n="' + key + '"]');
+                    return node ? node.textContent.trim() : null;
+                  };
+                  return {
+                    lang: document.documentElement.lang,
+                    storedLang: localStorage.getItem('vex-lang'),
+                    base: window.VEXTREME_BASE || null,
+                    returnPhrase: textFor(keyReturn),
+                    menu: textFor(keyMenu),
+                  };
+                }, { keyReturn, keyMenu });
+
+                assert.equal(runtime.lang, locale);
+                assert.equal(runtime.storedLang, locale);
+                assert.equal(runtime.base, session.baseUrl);
+                assert.equal(runtime.returnPhrase, bundle[keyReturn].text);
+                assert.equal(runtime.menu, bundle[keyMenu].text);
+                assert.notEqual(runtime.returnPhrase, 'The Return Phrase');
+                assert.notEqual(runtime.menu, 'The Menu');
+
+                const localeScopeNeedle = '/data/strings/compiled/scopes/production/pages/' + slug + '.' + locale + '.json';
+                const matchingScopeRequests = requested.filter(url => url.includes(localeScopeNeedle));
+                assert.ok(matchingScopeRequests.length >= 1, locale + ': expected page-scope locale request');
+                assert.ok(matchingScopeRequests.every(url => url.startsWith(session.baseUrl + localeScopeNeedle)),
+                  locale + ': locale scope must come from same candidate server');
+                assert.equal(requested.some(url => url.includes('cdn.jsdelivr.net') && url.includes(localeScopeNeedle)), false,
+                  locale + ': candidate must not fetch page locale scope from jsDelivr @main');
+
+                const screenshot = path.join(outDir, slug + '-' + locale + '.png');
+                await page.screenshot({ path: screenshot, fullPage: true });
+                receipts.push({
+                  locale,
+                  pageUrl,
+                  runtimeBase: runtime.base,
+                  returnPhrase: runtime.returnPhrase,
+                  menu: runtime.menu,
+                  localeScopeRequests: matchingScopeRequests,
+                  screenshot
+                });
+                await context.close();
+              }
+            } finally {
+              await session.close();
+            }
+            fs.writeFileSync(path.join(outDir, 'browser-proof.json'), JSON.stringify({
+              candidateHead: 'cfa526311cc40b8d8b5772dd9330e8eed8fff942',
+              candidateTree: '3b2ca925e336c3a349efcbe972c796bcf22682f3',
+              receipts
+            }, null, 2) + '\n');
+            console.log(JSON.stringify(receipts, null, 2));
+          })().catch(error => {
+            console.error(error);
+            process.exitCode = 1;
+          });
+          NODE
+
+      - name: Upload browser proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: burden-release-guide-localization-browser-proof-cfa52631
+          path: /tmp/vextreme-localization-browser-proof/
+          if-no-files-found: error
+          retention-days: 7
