@@ -6,6 +6,21 @@
 (function () {
   'use strict';
 
+  /* Revision-coherent runtime base — same-origin God Scripts consume sibling
+     deployed data instead of a mutable CDN branch alias. Cross-origin/CDN
+     delivery preserves the existing fab-lang.js CDN fallback. */
+  if (!window.VEXTREME_BASE) {
+    try {
+      var _vexGodScript = document.currentScript;
+      var _vexGodScriptUrl = _vexGodScript && _vexGodScript.src ? new URL(_vexGodScript.src, document.baseURI) : null;
+      var _vexGodScriptMarker = '/dist/vextreme-';
+      var _vexGodScriptMarkerAt = _vexGodScriptUrl ? _vexGodScriptUrl.pathname.lastIndexOf(_vexGodScriptMarker) : -1;
+      if (_vexGodScriptUrl && _vexGodScriptUrl.origin === window.location.origin && _vexGodScriptMarkerAt >= 0 && /\.js$/.test(_vexGodScriptUrl.pathname)) {
+        window.VEXTREME_BASE = _vexGodScriptUrl.origin + _vexGodScriptUrl.pathname.slice(0, _vexGodScriptMarkerAt);
+      }
+    } catch (e) {}
+  }
+
   /* Per-page viewmodel — baked in at build time */
   window.VEX_VIEWMODEL          = {"category":"production","template":"page","scopes":["pages.source-of-truth-relay"],"features":["lang","spiral-fab","theme","map","analysis","arc-nav"]};
 

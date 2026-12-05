@@ -516,6 +516,12 @@ storage("vex-lang")               -> normal parent/iframe/sibling synchronizatio
 vextreme:languagechange/v1 message -> child->parent notification fallback
 ```
 
+Generated God Scripts establish `window.VEXTREME_BASE` from their own executing
+script when that script is same-origin. That makes page HTML, God Script, and non-English
+scope/arc bundle fetches consume the same deployed revision on GitHub Pages and same-origin
+revision previews. Cross-origin/CDN God Script delivery preserves the existing CDN fallback.
+This avoids mixing newly deployed HTML with a branch-cached `@main` locale bundle.
+
 `widgets/fab-lang.js` owns this runtime contract for both God-Script pages and
 the shell-era auto-loader. A language change updates the FAB's visible state,
 the current document URL, `<html lang>`, translated `data-i18n` text, and
