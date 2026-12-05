@@ -26,12 +26,14 @@ jobs:
       - name: Install repository dependencies
         run: npm ci --ignore-scripts
 
-      - name: Install temporary Playwright browser
+      - name: Bind Playwright to runner browser
         run: |
           npm install --no-save --package-lock=false playwright@1.57.0
-          npx playwright install --with-deps chromium
+          browser="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)"
+          [ -n "$browser" ] || { echo "No qualified runner Chrome/Chromium executable found." >&2; exit 1; }
+          "$browser" --version
           echo "VEX_PLAYWRIGHT_PATH=$GITHUB_WORKSPACE/node_modules/playwright" >> "$GITHUB_ENV"
-          echo "VEX_CHROMIUM_PATH=$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")" >> "$GITHUB_ENV"
+          echo "VEX_CHROMIUM_PATH=$browser" >> "$GITHUB_ENV"
 
       - name: Prove restored Arabic and Chinese runtime localization
         run: |
