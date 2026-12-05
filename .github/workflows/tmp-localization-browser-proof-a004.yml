@@ -1,0 +1,170 @@
+name: Temporary localization browser proof A004
+
+on:
+  push:
+    branches:
+      - VXG-120426-chatgpt-god-script-localization-browser-proof-a004
+
+permissions:
+  contents: read
+
+jobs:
+  browser-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@v4
+        with:
+          ref: 3239f34f0ec7b4fbed04e82c31182b04c73b5730
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Bind runner browser
+        run: |
+          npm install --no-save --package-lock=false playwright@1.57.0
+          browser="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)"
+          [ -n "$browser" ] || { echo "No runner Chrome/Chromium executable found." >&2; exit 1; }
+          "$browser" --version
+          echo "VEX_BROWSER=$browser" >> "$GITHUB_ENV"
+
+      - name: Run exact-head browser assertions
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/vextreme-localization-browser-proof
+          python3 -m http.server 8123 --bind 127.0.0.1 >/tmp/vextreme-browser-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            curl -fsS http://127.0.0.1:8123/pages/burden-release-guide.html >/dev/null && break
+            sleep 0.25
+          done
+
+          timeout 120s node <<'NODE'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { chromium } = require('playwright');
+
+          const head = '3239f34f0ec7b4fbed04e82c31182b04c73b5730';
+          const tree = '787e6b9ff763e6397fa227ddb7c653700cbaadd0';
+          const origin = 'http://127.0.0.1:8123';
+          const slug = 'burden-release-guide';
+          const returnKey = 'pages.burden-release-guide.recovered.return-phrase.label';
+          const menuKey = 'pages.burden-release-guide.recovered.menu.label';
+          const outDir = '/tmp/vextreme-localization-browser-proof';
+
+          async function selectLocale(page, locale) {
+            const fab = page.locator('#vex-lang-fab-btn');
+            await fab.waitFor({ state: 'attached', timeout: 10000 });
+            if (!await fab.isVisible()) {
+              const trigger = page.locator('#vex-spiral-trigger');
+              await trigger.waitFor({ state: 'visible', timeout: 10000 });
+              await trigger.click({ timeout: 10000 });
+              await fab.waitFor({ state: 'visible', timeout: 10000 });
+            }
+            await fab.click({ timeout: 10000 });
+            const item = page.locator('.vex-lang-item[data-lang="' + locale + '"]');
+            await item.waitFor({ state: 'visible', timeout: 10000 });
+            await item.click({ timeout: 10000 });
+            await page.waitForFunction(expected => (
+              localStorage.getItem('vex-lang') === expected
+              && document.documentElement.lang === expected
+            ), locale, { timeout: 10000 });
+          }
+
+          (async () => {
+            const browser = await chromium.launch({
+              executablePath: process.env.VEX_BROWSER,
+              headless: true,
+              args: ['--no-sandbox', '--disable-dev-shm-usage'],
+              timeout: 15000
+            });
+            const receipts = [];
+            try {
+              for (const locale of ['ar', 'zh']) {
+                const bundlePath = path.join(process.cwd(), 'data/strings/compiled/scopes/production/pages', slug + '.' + locale + '.json');
+                const bundle = JSON.parse(fs.readFileSync(bundlePath, 'utf8'));
+                const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+                const page = await context.newPage();
+                page.setDefaultTimeout(10000);
+                page.setDefaultNavigationTimeout(12000);
+                const requests = [];
+                const blockedExternal = [];
+                page.on('request', req => requests.push(req.url()));
+                await page.route('**/*', async route => {
+                  const url = route.request().url();
+                  if (url.startsWith(origin + '/') || url.startsWith('data:') || url.startsWith('blob:')) {
+                    await route.continue();
+                  } else {
+                    blockedExternal.push(url);
+                    await route.abort();
+                  }
+                });
+
+                console.log('A004 ' + locale + ' navigate');
+                await page.goto(origin + '/pages/' + slug + '.html', { waitUntil: 'domcontentloaded', timeout: 12000 });
+                await page.waitForTimeout(400);
+                console.log('A004 ' + locale + ' select');
+                await selectLocale(page, locale);
+
+                await page.waitForFunction(({ returnKey, expected }) => {
+                  const node = document.querySelector('[data-i18n="' + returnKey + '"]');
+                  return node && node.textContent.trim() === expected;
+                }, { returnKey, expected: bundle[returnKey].text }, { timeout: 10000 });
+
+                const state = await page.evaluate(({ returnKey, menuKey }) => {
+                  const text = key => document.querySelector('[data-i18n="' + key + '"]')?.textContent.trim() || null;
+                  return {
+                    lang: document.documentElement.lang,
+                    storedLang: localStorage.getItem('vex-lang'),
+                    base: window.VEXTREME_BASE || null,
+                    returnPhrase: text(returnKey),
+                    menu: text(menuKey)
+                  };
+                }, { returnKey, menuKey });
+
+                assert.equal(state.lang, locale);
+                assert.equal(state.storedLang, locale);
+                assert.equal(state.base, origin);
+                assert.equal(state.returnPhrase, bundle[returnKey].text);
+                assert.equal(state.menu, bundle[menuKey].text);
+                assert.notEqual(state.returnPhrase, 'The Return Phrase');
+                assert.notEqual(state.menu, 'The Menu');
+
+                const scopeNeedle = '/data/strings/compiled/scopes/production/pages/' + slug + '.' + locale + '.json';
+                const scopeRequests = requests.filter(url => url.includes(scopeNeedle));
+                assert.ok(scopeRequests.length >= 1, locale + ': scope bundle request missing');
+                assert.ok(scopeRequests.every(url => url.startsWith(origin + scopeNeedle)), locale + ': scope bundle not same-origin');
+                assert.equal(requests.some(url => url.includes('cdn.jsdelivr.net') && url.includes(scopeNeedle)), false,
+                  locale + ': page scope requested from jsDelivr @main');
+
+                const screenshot = path.join(outDir, slug + '-' + locale + '.png');
+                await page.screenshot({ path: screenshot, fullPage: true, timeout: 15000 });
+                const receipt = { locale, ...state, scopeRequests, blockedExternal, screenshot };
+                receipts.push(receipt);
+                console.log('A004_PASS ' + JSON.stringify(receipt));
+                await context.close();
+              }
+            } finally {
+              await browser.close();
+            }
+            fs.writeFileSync(path.join(outDir, 'browser-proof.json'), JSON.stringify({ head, tree, receipts }, null, 2) + '\n');
+            console.log('A004_COMPLETE');
+          })().catch(err => {
+            console.error('A004_FAIL', err && err.stack ? err.stack : err);
+            process.exitCode = 1;
+          });
+          NODE
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: burden-release-guide-localization-browser-proof-a004
+          path: /tmp/vextreme-localization-browser-proof/
+          if-no-files-found: error
+          retention-days: 7
