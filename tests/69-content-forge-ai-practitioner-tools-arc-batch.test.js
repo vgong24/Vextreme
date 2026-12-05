@@ -16,6 +16,8 @@ const NODES = path.join(ROOT,'data','nodes.json');
 const ARCS = path.join(ROOT,'data','arcs-v2.json');
 const INTENTS = path.join(ROOT,'config','content-intents.json');
 const VIEWMODELS = path.join(ROOT,'data','viewmodels.json');
+const BURDEN_RECOVERY_SOURCE_REL='docs/ingestion/source-pages/part-016/burden-release-guide-recovered-20261204.html';
+const BURDEN_RECOVERY_SOURCE=path.join(ROOT,...BURDEN_RECOVERY_SOURCE_REL.split('/'));
 
 const json = file => JSON.parse(fs.readFileSync(file,'utf8'));
 const hash = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
@@ -95,7 +97,14 @@ test('Content Forge AI Practitioner Tools completes the exact canonical arc from
   const viewmodels=json(VIEWMODELS);
   for(const member of formation.members){
     const node=nodesBySlug.get(member.slug); const source=fs.readFileSync(path.join(ROOT,member.sourcePath)); const page=fs.readFileSync(path.join(ROOT,'pages',member.slug+'.html'),'utf8'); const strings=json(path.join(ROOT,'data','strings','source','pages',member.slug+'.json'));
-    assert.ok(page.includes('data-content-forge-generator="'+projector.GENERATOR_REF+'"')); assert.ok(page.includes('data-content-forge-body="'+member.slug+'"')); assert.ok(page.includes('id="arcNavMount"')); assert.ok(page.includes('../dist/vextreme-'+member.slug+'.js')); assert.equal((page.match(/<h1(?:\s|>)/g)||[]).length,1,member.slug+': one H1');
+    const successorRecovery=member.slug==='burden-release-guide';
+    if(successorRecovery){
+      assert.ok(page.includes('data-vextreme-successor-recovery="authenticated-source-20261204"'),member.slug+': successor recovery marker');
+      assert.ok(page.includes('data-source-lineage="'+BURDEN_RECOVERY_SOURCE_REL+'"'),member.slug+': recovery source lineage');
+    } else {
+      assert.ok(page.includes('data-content-forge-generator="'+projector.GENERATOR_REF+'"'));
+    }
+    assert.ok(page.includes('data-content-forge-body="'+member.slug+'"')); assert.ok(page.includes('id="arcNavMount"')); assert.ok(page.includes('../dist/vextreme-'+member.slug+'.js')); assert.equal((page.match(/<h1(?:\s|>)/g)||[]).length,1,member.slug+': one H1');
     if(member.slug==='ai-cheat-sheet'){
       assert.ok(page.includes('class="vex-long-page-escape"'));
       assert.ok(page.includes('href="ai-practitioner-tools.html"'));
@@ -109,7 +118,20 @@ test('Content Forge AI Practitioner Tools completes the exact canonical arc from
     for(const marker of ['window.__RESCUE_SOURCE','/__rescue/','data-sqsp-','data-vex-id=','vex-generated:','vexsite-provider-shell','common.nav.']) assert.equal(page.includes(marker),false,member.slug+': forbidden '+marker);
     const scope='pages.'+member.slug; assert.equal(strings._meta.scope,scope); assert.equal(strings._meta.sourceProvenance.adapterClass,'AUTHORED_MAIN_FRAGMENT'); assert.equal(strings._meta.sourceProvenance.route,member.sourceRoute); assert.equal(strings._meta.sourceProvenance.preservedPath,member.sourcePath); assert.equal(strings._meta.sourceProvenance.preservedGitBlob,member.sourceGitBlob); assert.equal(strings._meta.sourceProvenance.preservedHtmlSha256,member.preservedHtmlSha256); assert.equal(strings._meta.sourceProvenance.pageId,member.pageId); assert.equal(strings._meta.sourceProvenance.proposalRecordRef,member.proposalRecordRef);
     assert.deepEqual(viewmodels[member.slug],{title:node.title,category:'production',template:'page',scopes:[scope],features:['lang','spiral-fab','theme','map','analysis','arc-nav']});
-    const expected=expectedAuthoredMain(parse5.parse(source.toString('utf8'))); const actual=outputMain(parse5.parse(page),member.slug); assert.ok(actual); assert.deepEqual(textLeaves(actual),textLeaves(expected),member.slug+': authored text order'); assert.deepEqual(semanticShape(actual),semanticShape(expected),member.slug+': semantic shape'); assert.equal(strings._meta.projectionStats.authoredTextLeafCount,textLeaves(expected).length);
+    const expected=expectedAuthoredMain(parse5.parse(source.toString('utf8'))); const actual=outputMain(parse5.parse(page),member.slug); assert.ok(actual);
+    if(successorRecovery){
+      const recoveredSource=fs.readFileSync(BURDEN_RECOVERY_SOURCE,'utf8');
+      for(const phrase of ['The Return Phrase','Questions You Have Exhausted','Anything That Arrives in Awareness','Instructions for Use']) assert.ok(recoveredSource.includes(phrase),member.slug+': recovered source '+phrase);
+      assert.equal((page.match(/class="burden-item(?: catchall)?"/g)||[]).length,15,member.slug+': restored fifteen-item menu');
+      assert.equal((page.match(/<details class="expand-item"/g)||[]).length,3,member.slug+': repository-native disclosures');
+      const currentKeys=[...page.matchAll(/data-i18n="([^"]+)"/g)].map(match=>match[1]);
+      assert.ok(currentKeys.length>textLeaves(expected).length,member.slug+': successor recovery extends historical projection');
+      for(const key of currentKeys) assert.notEqual(strings[key]?.strings?.en?.text,undefined,member.slug+': localized successor key '+key);
+      assert.equal(strings._meta.sourceProvenance.recovery?.recoveryClass,'AUTHENTICATED_SQUARESPACE_SOURCE_RECOVERY');
+      assert.ok(strings._meta.projectionStats.authoredTextLeafCount>textLeaves(expected).length,member.slug+': successor leaf count exceeds truncated historical source');
+    } else {
+      assert.deepEqual(textLeaves(actual),textLeaves(expected),member.slug+': authored text order'); assert.deepEqual(semanticShape(actual),semanticShape(expected),member.slug+': semantic shape'); assert.equal(strings._meta.projectionStats.authoredTextLeafCount,textLeaves(expected).length);
+    }
   }
   assert.deepEqual({nodes:hash(NODES),arcs:hash(ARCS),intents:hash(INTENTS),projector:hash(path.join(ROOT,'tools','vex-content-forge','project_arc_batch.js'))},protectedBefore);
 });
