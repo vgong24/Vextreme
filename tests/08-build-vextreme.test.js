@@ -431,7 +431,7 @@ test('ASSEMBLER: same-origin God Scripts bind runtime data to the executing depl
   assert.ok(baseBinding >= 0, 'God Script must inspect its executing script for same-origin deployment identity');
   assert.ok(baseAssignment > baseBinding, 'God Script must project the same-origin deployment root through VEXTREME_BASE');
   assert.ok(langConsumer > baseAssignment, 'same-origin base must be established before fab-lang selects its runtime data base');
-  assert.match(script, /\\/dist\\/vextreme-/,
+  assert.ok(script.includes("var _vexGodScriptMarker = '/dist/vextreme-';"),
     'God Script base derivation must be scoped to the generated dist script path');
 });
 
