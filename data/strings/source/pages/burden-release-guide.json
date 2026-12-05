@@ -2,7 +2,7 @@
   "_meta": {
     "scope": "pages.burden-release-guide",
     "category": "production",
-    "description": "Repository-native English string source for Burden Release Guide.",
+    "description": "Repository-native string source for Burden Release Guide, including recovered authored menu content.",
     "keyConvention": "pages.burden-release-guide.{document-title|eyebrow|title|meta.*|body.<structural-path>.textNNN}",
     "sourceProvenance": {
       "adapterClass": "AUTHORED_MAIN_FRAGMENT",
@@ -12,11 +12,16 @@
       "preservedHtmlSha256": "3d9f82e7bd2fe9272f94a1fc2d6fba0a3a71a0a6788983e4722646491a5a9dab",
       "pageId": "804fdccf4e7a713f",
       "proposalRecordRef": "content-forge.source-record.f47a04b91ba4bbf7db97",
-      "projectionRule": "SOURCE_LINEAGES_PRESERVED__DIRECT_COPY_FORBIDDEN"
+      "projectionRule": "SOURCE_LINEAGES_PRESERVED__DIRECT_COPY_FORBIDDEN",
+      "recovery": {
+        "recoveryClass": "AUTHENTICATED_SQUARESPACE_SOURCE_RECOVERY",
+        "recoveredKeyCount": 74,
+        "recoveryReason": "Restored authored return phrase, burden menu 01-15, instructions, closing, and disclosure content omitted by the prior preserved projection."
+      }
     },
     "projectionStats": {
       "adapterClass": "AUTHORED_MAIN_FRAGMENT",
-      "authoredTextLeafCount": 61
+      "authoredTextLeafCount": 134
     }
   },
   "pages.burden-release-guide.document-title": {
@@ -2056,6 +2061,2522 @@
       },
       "hi": {
         "text": "VXG"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.label": {
+    "strings": {
+      "en": {
+        "text": "The Return Phrase"
+      },
+      "zh": {
+        "text": "归还语句"
+      },
+      "ja": {
+        "text": "返却の言葉"
+      },
+      "ko": {
+        "text": "돌려드리는 문장"
+      },
+      "fr": {
+        "text": "La phrase de retour"
+      },
+      "de": {
+        "text": "Der Rückgabe-Satz"
+      },
+      "es": {
+        "text": "La frase de entrega"
+      },
+      "pt": {
+        "text": "A frase de entrega"
+      },
+      "ar": {
+        "text": "عبارة الإرجاع"
+      },
+      "hi": {
+        "text": "वापसी का वाक्य"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.prefix": {
+    "strings": {
+      "en": {
+        "text": "\"Holy Father God, I return this "
+      },
+      "zh": {
+        "text": "“圣父上帝，我把这个"
+      },
+      "ja": {
+        "text": "「聖なる父なる神よ、私はこの"
+      },
+      "ko": {
+        "text": "“거룩하신 아버지 하나님, 이 "
+      },
+      "fr": {
+        "text": "« Saint Père Dieu, je Te rends ce "
+      },
+      "de": {
+        "text": "„Heiliger Vater Gott, ich gebe Dir diese "
+      },
+      "es": {
+        "text": "«Santo Padre Dios, te devuelvo esta "
+      },
+      "pt": {
+        "text": "“Santo Pai Deus, eu devolvo a Ti este "
+      },
+      "ar": {
+        "text": "«يا الله الآب القدوس، أعيد إليك هذا "
+      },
+      "hi": {
+        "text": "“पवित्र पिता परमेश्वर, मैं यह "
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.blank": {
+    "strings": {
+      "en": {
+        "text": "[burden]"
+      },
+      "zh": {
+        "text": "[负担]"
+      },
+      "ja": {
+        "text": "[重荷]"
+      },
+      "ko": {
+        "text": "[짐]"
+      },
+      "fr": {
+        "text": "[fardeau]"
+      },
+      "de": {
+        "text": "[Last]"
+      },
+      "es": {
+        "text": "[carga]"
+      },
+      "pt": {
+        "text": "[fardo]"
+      },
+      "ar": {
+        "text": "[العبء]"
+      },
+      "hi": {
+        "text": "[बोझ]"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.suffix": {
+    "strings": {
+      "en": {
+        "text": " to you.\""
+      },
+      "zh": {
+        "text": "归还给你。”"
+      },
+      "ja": {
+        "text": "をあなたにお返しします。」"
+      },
+      "ko": {
+        "text": "을 당신께 돌려드립니다.”"
+      },
+      "fr": {
+        "text": ". »"
+      },
+      "de": {
+        "text": " zurück.“"
+      },
+      "es": {
+        "text": ".»"
+      },
+      "pt": {
+        "text": ".”"
+      },
+      "ar": {
+        "text": ".»"
+      },
+      "hi": {
+        "text": " आपको लौटाता हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.example-01": {
+    "strings": {
+      "en": {
+        "text": "\"Holy Father God, I return this weight I've been carrying without knowing why.\""
+      },
+      "zh": {
+        "text": "“圣父上帝，我把这份我一直背着、却不知道为什么会背着的重量归还给你。”"
+      },
+      "ja": {
+        "text": "「聖なる父なる神よ、なぜ背負ってきたのかも分からない、この重さをあなたにお返しします。」"
+      },
+      "ko": {
+        "text": "“거룩하신 아버지 하나님, 왜 짊어지고 있는지도 모른 채 계속 들고 있었던 이 무게를 당신께 돌려드립니다.”"
+      },
+      "fr": {
+        "text": "« Saint Père Dieu, je Te rends ce poids que je porte depuis tout ce temps sans savoir pourquoi. »"
+      },
+      "de": {
+        "text": "„Heiliger Vater Gott, ich gebe Dir dieses Gewicht zurück, das ich getragen habe, ohne zu wissen, warum.“"
+      },
+      "es": {
+        "text": "«Santo Padre Dios, te devuelvo este peso que he estado llevando sin saber por qué.»"
+      },
+      "pt": {
+        "text": "“Santo Pai Deus, eu devolvo a Ti este peso que venho carregando sem saber por quê.”"
+      },
+      "ar": {
+        "text": "«يا الله الآب القدوس، أعيد إليك هذا الثقل الذي ظللت أحمله من دون أن أعرف لماذا.»"
+      },
+      "hi": {
+        "text": "“पवित्र पिता परमेश्वर, मैं यह भार आपको लौटाता हूँ जिसे मैं बिना जाने क्यों इतने समय से उठा रहा हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.example-02": {
+    "strings": {
+      "en": {
+        "text": "\"Holy Father God, I return this question I've been circling for months.\""
+      },
+      "zh": {
+        "text": "“圣父上帝，我把这个我已经反复打转了几个月的问题归还给你。”"
+      },
+      "ja": {
+        "text": "「聖なる父なる神よ、何か月もぐるぐる考え続けてきたこの問いを、あなたにお返しします。」"
+      },
+      "ko": {
+        "text": "“거룩하신 아버지 하나님, 몇 달 동안 계속 맴돌았던 이 질문을 당신께 돌려드립니다.”"
+      },
+      "fr": {
+        "text": "« Saint Père Dieu, je Te rends cette question autour de laquelle je tourne depuis des mois. »"
+      },
+      "de": {
+        "text": "„Heiliger Vater Gott, ich gebe Dir diese Frage zurück, um die ich seit Monaten kreise.“"
+      },
+      "es": {
+        "text": "«Santo Padre Dios, te devuelvo esta pregunta a la que llevo meses dando vueltas.»"
+      },
+      "pt": {
+        "text": "“Santo Pai Deus, eu devolvo a Ti esta pergunta em torno da qual venho girando há meses.”"
+      },
+      "ar": {
+        "text": "«يا الله الآب القدوس، أعيد إليك هذا السؤال الذي ظللت أدور حوله لأشهر.»"
+      },
+      "hi": {
+        "text": "“पवित्र पिता परमेश्वर, मैं यह प्रश्न आपको लौटाता हूँ जिसके चारों ओर मैं महीनों से घूम रहा हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.example-03": {
+    "strings": {
+      "en": {
+        "text": "\"Holy Father God, I return this name. I don't know how to forgive them yet. Hold it.\""
+      },
+      "zh": {
+        "text": "“圣父上帝，我把这个名字归还给你。我还不知道怎样原谅他们。请你拿着它。”"
+      },
+      "ja": {
+        "text": "「聖なる父なる神よ、この名前をあなたにお返しします。まだどう赦せばいいのか分かりません。どうか預かってください。」"
+      },
+      "ko": {
+        "text": "“거룩하신 아버지 하나님, 이 이름을 당신께 돌려드립니다. 아직 그들을 어떻게 용서해야 할지 모르겠습니다. 맡아 주세요.”"
+      },
+      "fr": {
+        "text": "« Saint Père Dieu, je Te rends ce nom. Je ne sais pas encore comment leur pardonner. Garde-le. »"
+      },
+      "de": {
+        "text": "„Heiliger Vater Gott, ich gebe Dir diesen Namen zurück. Ich weiß noch nicht, wie ich ihnen vergeben soll. Halte ihn.“"
+      },
+      "es": {
+        "text": "«Santo Padre Dios, te devuelvo este nombre. Todavía no sé cómo perdonarles. Sostenlo.»"
+      },
+      "pt": {
+        "text": "“Santo Pai Deus, eu devolvo a Ti este nome. Ainda não sei como perdoá-los. Segure-o.”"
+      },
+      "ar": {
+        "text": "«يا الله الآب القدوس، أعيد إليك هذا الاسم. لا أعرف بعد كيف أغفر لهم. احمله عني.»"
+      },
+      "hi": {
+        "text": "“पवित्र पिता परमेश्वर, मैं यह नाम आपको लौटाता हूँ। मुझे अभी नहीं पता कि उन्हें कैसे क्षमा करूँ। इसे थाम लीजिए।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.return-phrase.example-04": {
+    "strings": {
+      "en": {
+        "text": "\"Holy Father God, I don't know what this is. Here. Hold this.\""
+      },
+      "zh": {
+        "text": "“圣父上帝，我不知道这是什么。给你。请替我拿着它。”"
+      },
+      "ja": {
+        "text": "「聖なる父なる神よ、これが何なのか分かりません。ここに置きます。どうか預かってください。」"
+      },
+      "ko": {
+        "text": "“거룩하신 아버지 하나님, 이게 무엇인지 모르겠습니다. 여기 있습니다. 맡아 주세요.”"
+      },
+      "fr": {
+        "text": "« Saint Père Dieu, je ne sais pas ce que c’est. Tiens. Garde ceci. »"
+      },
+      "de": {
+        "text": "„Heiliger Vater Gott, ich weiß nicht, was das ist. Hier. Halte das.“"
+      },
+      "es": {
+        "text": "«Santo Padre Dios, no sé qué es esto. Aquí. Sostén esto.»"
+      },
+      "pt": {
+        "text": "“Santo Pai Deus, eu não sei o que é isto. Aqui. Segure isto.”"
+      },
+      "ar": {
+        "text": "«يا الله الآب القدوس، لا أعرف ما هذا. ها هو. احمله عني.»"
+      },
+      "hi": {
+        "text": "“पवित्र पिता परमेश्वर, मुझे नहीं पता यह क्या है। यह रहा। इसे थाम लीजिए।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.label": {
+    "strings": {
+      "en": {
+        "text": "The Menu"
+      },
+      "zh": {
+        "text": "菜单"
+      },
+      "ja": {
+        "text": "メニュー"
+      },
+      "ko": {
+        "text": "메뉴"
+      },
+      "fr": {
+        "text": "Le menu"
+      },
+      "de": {
+        "text": "Das Menü"
+      },
+      "es": {
+        "text": "El menú"
+      },
+      "pt": {
+        "text": "O menu"
+      },
+      "ar": {
+        "text": "القائمة"
+      },
+      "hi": {
+        "text": "सूची"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-01.title": {
+    "strings": {
+      "en": {
+        "text": "Burdens"
+      },
+      "zh": {
+        "text": "负担"
+      },
+      "ja": {
+        "text": "重荷"
+      },
+      "ko": {
+        "text": "짐"
+      },
+      "fr": {
+        "text": "Fardeaux"
+      },
+      "de": {
+        "text": "Lasten"
+      },
+      "es": {
+        "text": "Cargas"
+      },
+      "pt": {
+        "text": "Fardos"
+      },
+      "ar": {
+        "text": "الأعباء"
+      },
+      "hi": {
+        "text": "बोझ"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-01.description": {
+    "strings": {
+      "en": {
+        "text": "Anything that feels heavy. Any weight you did not ask for. Any load that bends your spine."
+      },
+      "zh": {
+        "text": "任何让你觉得沉重的东西。任何你没有要求承担的重量。任何让你的脊背弯下去的负荷。"
+      },
+      "ja": {
+        "text": "重く感じるものなら何でも。自分で望んだわけではない重さ。背中を曲げてしまうような荷物。"
+      },
+      "ko": {
+        "text": "무겁게 느껴지는 모든 것. 내가 원하지 않았던 무게. 허리를 굽게 만드는 모든 짐."
+      },
+      "fr": {
+        "text": "Tout ce qui semble lourd. Tout poids que vous n’avez pas demandé. Toute charge qui courbe votre dos."
+      },
+      "de": {
+        "text": "Alles, was sich schwer anfühlt. Jedes Gewicht, um das du nicht gebeten hast. Jede Last, die deinen Rücken beugt."
+      },
+      "es": {
+        "text": "Cualquier cosa que se sienta pesada. Cualquier peso que no pediste. Cualquier carga que te doble la espalda."
+      },
+      "pt": {
+        "text": "Qualquer coisa que pareça pesada. Qualquer peso que você não pediu. Qualquer carga que dobre sua coluna."
+      },
+      "ar": {
+        "text": "أي شيء يبدو ثقيلًا. أي ثقل لم تطلب حمله. أي حمل يحني ظهرك."
+      },
+      "hi": {
+        "text": "जो कुछ भी भारी लगता है। कोई भी भार जिसे आपने माँगा नहीं। कोई भी बोझ जो आपकी रीढ़ झुका दे।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-01.note": {
+    "strings": {
+      "en": {
+        "text": "You don't have to name it precisely. Return the weight itself."
+      },
+      "zh": {
+        "text": "你不必精确地给它命名。把那份重量本身归还出去。"
+      },
+      "ja": {
+        "text": "正確な名前をつける必要はありません。その重さ自体を返してください。"
+      },
+      "ko": {
+        "text": "정확히 이름 붙일 필요는 없습니다. 그 무게 자체를 돌려드리세요."
+      },
+      "fr": {
+        "text": "Vous n’avez pas besoin de le nommer précisément. Rendez le poids lui-même."
+      },
+      "de": {
+        "text": "Du musst es nicht genau benennen. Gib das Gewicht selbst zurück."
+      },
+      "es": {
+        "text": "No tienes que nombrarlo con precisión. Devuelve el peso mismo."
+      },
+      "pt": {
+        "text": "Você não precisa dar um nome exato. Devolva o peso em si."
+      },
+      "ar": {
+        "text": "لا تحتاج إلى تسميته بدقة. أعد الثقل نفسه."
+      },
+      "hi": {
+        "text": "आपको उसका सटीक नाम जानने की ज़रूरत नहीं है। उसी भार को लौटा दें।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-01.example": {
+    "strings": {
+      "en": {
+        "text": "\"I've been waking up already tired and I don't know why. I just feel like I'm carrying something I can't put down.\""
+      },
+      "zh": {
+        "text": "“我每天醒来就已经很累，我也不知道为什么。我只觉得自己一直扛着某样放不下的东西。”"
+      },
+      "ja": {
+        "text": "「朝起きた時点ですでに疲れていて、なぜなのか分かりません。ただ、下ろせない何かをずっと背負っている感じがします。」"
+      },
+      "ko": {
+        "text": "“눈을 뜨자마자 이미 지쳐 있고 왜 그런지도 모르겠습니다. 내려놓을 수 없는 무언가를 계속 들고 있는 느낌입니다.”"
+      },
+      "fr": {
+        "text": "« Je me réveille déjà fatigué et je ne sais pas pourquoi. J’ai simplement l’impression de porter quelque chose que je n’arrive pas à déposer. »"
+      },
+      "de": {
+        "text": "„Ich wache schon müde auf und weiß nicht warum. Es fühlt sich einfach an, als würde ich etwas tragen, das ich nicht ablegen kann.“"
+      },
+      "es": {
+        "text": "«Me despierto ya cansado y no sé por qué. Solo siento que estoy cargando algo que no puedo dejar.»"
+      },
+      "pt": {
+        "text": "“Tenho acordado já cansado e não sei por quê. Só sinto que estou carregando algo que não consigo largar.”"
+      },
+      "ar": {
+        "text": "«أستيقظ وأنا متعب أصلًا ولا أعرف لماذا. أشعر فقط أنني أحمل شيئًا لا أستطيع وضعه جانبًا.»"
+      },
+      "hi": {
+        "text": "“मैं जागते ही पहले से थका हुआ होता हूँ और मुझे नहीं पता क्यों। बस ऐसा लगता है कि मैं कुछ ऐसा उठा रहा हूँ जिसे नीचे रख नहीं पा रहा।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-02.title": {
+    "strings": {
+      "en": {
+        "text": "Questions You Have Exhausted"
+      },
+      "zh": {
+        "text": "你已经想尽的问题"
+      },
+      "ja": {
+        "text": "考え尽くした問い"
+      },
+      "ko": {
+        "text": "다 생각해 본 질문들"
+      },
+      "fr": {
+        "text": "Questions que vous avez épuisées"
+      },
+      "de": {
+        "text": "Fragen, die du erschöpft hast"
+      },
+      "es": {
+        "text": "Preguntas que ya has agotado"
+      },
+      "pt": {
+        "text": "Perguntas que você já esgotou"
+      },
+      "ar": {
+        "text": "أسئلة استنفدت التفكير فيها"
+      },
+      "hi": {
+        "text": "वे प्रश्न जिन्हें आप सोच-सोचकर थका चुके हैं"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-02.description": {
+    "strings": {
+      "en": {
+        "text": "The loops. Return the circling, not the question. The question can stay."
+      },
+      "zh": {
+        "text": "那些循环。归还的是反复打转，不是问题本身。问题可以留下。"
+      },
+      "ja": {
+        "text": "繰り返し回っていること。その問いではなく、ぐるぐる回ることを返してください。問いそのものは残してかまいません。"
+      },
+      "ko": {
+        "text": "반복되는 맴돎. 질문이 아니라 그 맴돎을 돌려드리세요. 질문 자체는 남아 있어도 됩니다."
+      },
+      "fr": {
+        "text": "Les boucles. Rendez le fait de tourner en rond, pas la question. La question peut rester."
+      },
+      "de": {
+        "text": "Die Schleifen. Gib das Kreisen zurück, nicht die Frage. Die Frage darf bleiben."
+      },
+      "es": {
+        "text": "Los bucles. Devuelve el dar vueltas, no la pregunta. La pregunta puede quedarse."
+      },
+      "pt": {
+        "text": "Os ciclos. Devolva o ficar girando em torno, não a pergunta. A pergunta pode ficar."
+      },
+      "ar": {
+        "text": "الحلقات المتكررة. أعد الدوران حول السؤال، لا السؤال نفسه. يمكن للسؤال أن يبقى."
+      },
+      "hi": {
+        "text": "वे चक्कर। प्रश्न नहीं, उसके चारों ओर घूमते रहना लौटाइए। प्रश्न रह सकता है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-02.note": {
+    "strings": {
+      "en": {
+        "text": "The circling is what's costing you. Not the question itself."
+      },
+      "zh": {
+        "text": "真正消耗你的是不断打转，不是问题本身。"
+      },
+      "ja": {
+        "text": "あなたを消耗させているのは、問いではなく、その周りを回り続けることです。"
+      },
+      "ko": {
+        "text": "당신을 소모시키는 것은 질문이 아니라 계속 빙빙 도는 것입니다."
+      },
+      "fr": {
+        "text": "C’est le fait de tourner en rond qui vous coûte. Pas la question elle-même."
+      },
+      "de": {
+        "text": "Das Kreisen kostet dich Kraft. Nicht die Frage selbst."
+      },
+      "es": {
+        "text": "Lo que te está costando es dar vueltas. No la pregunta en sí."
+      },
+      "pt": {
+        "text": "O que está custando a você é ficar girando em torno. Não a pergunta em si."
+      },
+      "ar": {
+        "text": "ما يستنزفك هو الدوران المستمر، لا السؤال نفسه."
+      },
+      "hi": {
+        "text": "आपको कीमत उस चक्कर की चुकानी पड़ रही है, प्रश्न की नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-02.example": {
+    "strings": {
+      "en": {
+        "text": "\"Why did they leave? What did I do wrong? Why did they leave?\" — same questions, same order, every night, for months."
+      },
+      "zh": {
+        "text": "“他们为什么离开？我做错了什么？他们为什么离开？”——同样的问题，同样的顺序，每个晚上，持续了好几个月。"
+      },
+      "ja": {
+        "text": "「なぜあの人は去ったの？ 私は何を間違えたの？ なぜ去ったの？」——同じ問いを、同じ順番で、毎晩、何か月も。"
+      },
+      "ko": {
+        "text": "“왜 떠났지? 내가 뭘 잘못했지? 왜 떠났지?” — 같은 질문, 같은 순서로, 매일 밤, 몇 달 동안."
+      },
+      "fr": {
+        "text": "« Pourquoi sont-ils partis ? Qu’est-ce que j’ai fait de mal ? Pourquoi sont-ils partis ? » — les mêmes questions, dans le même ordre, chaque soir, pendant des mois."
+      },
+      "de": {
+        "text": "„Warum sind sie gegangen? Was habe ich falsch gemacht? Warum sind sie gegangen?“ — dieselben Fragen, in derselben Reihenfolge, jeden Abend, monatelang."
+      },
+      "es": {
+        "text": "«¿Por qué se fueron? ¿Qué hice mal? ¿Por qué se fueron?» — las mismas preguntas, en el mismo orden, cada noche, durante meses."
+      },
+      "pt": {
+        "text": "“Por que eles foram embora? O que eu fiz de errado? Por que eles foram embora?” — as mesmas perguntas, na mesma ordem, todas as noites, por meses."
+      },
+      "ar": {
+        "text": "«لماذا رحلوا؟ ماذا فعلت خطأ؟ لماذا رحلوا؟» — الأسئلة نفسها، بالترتيب نفسه، كل ليلة، لأشهر."
+      },
+      "hi": {
+        "text": "“वे क्यों चले गए? मैंने क्या गलत किया? वे क्यों चले गए?” — वही प्रश्न, वही क्रम, हर रात, महीनों तक।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-03.title": {
+    "strings": {
+      "en": {
+        "text": "Gratitudes You Forget to Feel"
+      },
+      "zh": {
+        "text": "你忘了去感受的感恩"
+      },
+      "ja": {
+        "text": "感じるのを忘れていた感謝"
+      },
+      "ko": {
+        "text": "느끼는 것을 잊은 감사"
+      },
+      "fr": {
+        "text": "Gratitudes que vous oubliez de ressentir"
+      },
+      "de": {
+        "text": "Dankbarkeiten, die du zu fühlen vergisst"
+      },
+      "es": {
+        "text": "Gratitudes que olvidas sentir"
+      },
+      "pt": {
+        "text": "Gratidões que você esquece de sentir"
+      },
+      "ar": {
+        "text": "امتنانات تنسى أن تشعر بها"
+      },
+      "hi": {
+        "text": "वे कृतज्ञताएँ जिन्हें आप महसूस करना भूल जाते हैं"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-03.description": {
+    "strings": {
+      "en": {
+        "text": "The small brightenings that pass through too fast to catch. Return them so they can accumulate."
+      },
+      "zh": {
+        "text": "那些一闪而过、快得来不及抓住的小小明亮。把它们归还出去，让它们可以积累。"
+      },
+      "ja": {
+        "text": "つかまえる前に通り過ぎてしまう、小さな明るさ。それを返して、積み重なっていけるようにしてください。"
+      },
+      "ko": {
+        "text": "붙잡기도 전에 너무 빨리 지나가는 작은 밝음들. 그것들을 돌려드려 쌓일 수 있게 하세요."
+      },
+      "fr": {
+        "text": "Ces petites éclaircies qui passent trop vite pour être saisies. Rendez-les afin qu’elles puissent s’accumuler."
+      },
+      "de": {
+        "text": "Die kleinen Aufhellungen, die zu schnell vorbeiziehen, um sie festzuhalten. Gib sie zurück, damit sie sich ansammeln können."
+      },
+      "es": {
+        "text": "Los pequeños destellos de luz que pasan demasiado rápido para atraparlos. Devuélvelos para que puedan acumularse."
+      },
+      "pt": {
+        "text": "Os pequenos clarões que passam rápido demais para serem percebidos. Devolva-os para que possam se acumular."
+      },
+      "ar": {
+        "text": "الومضات الصغيرة المضيئة التي تمر أسرع من أن تمسك بها. أعدها كي تتراكم."
+      },
+      "hi": {
+        "text": "वे छोटी-छोटी उजली झलकियाँ जो पकड़ने से पहले ही निकल जाती हैं। उन्हें लौटा दें ताकि वे जमा हो सकें।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-03.note": {
+    "strings": {
+      "en": {
+        "text": "Gratitude returned doesn't disappear. It gets held somewhere it won't be lost."
+      },
+      "zh": {
+        "text": "归还出去的感恩不会消失。它会被安放在一个不会丢失的地方。"
+      },
+      "ja": {
+        "text": "返された感謝は消えません。失われない場所に預けられます。"
+      },
+      "ko": {
+        "text": "돌려드린 감사는 사라지지 않습니다. 잃어버리지 않을 곳에 맡겨집니다."
+      },
+      "fr": {
+        "text": "Une gratitude rendue ne disparaît pas. Elle est gardée quelque part où elle ne se perdra pas."
+      },
+      "de": {
+        "text": "Zurückgegebene Dankbarkeit verschwindet nicht. Sie wird an einem Ort gehalten, an dem sie nicht verloren geht."
+      },
+      "es": {
+        "text": "La gratitud devuelta no desaparece. Queda sostenida en algún lugar donde no se perderá."
+      },
+      "pt": {
+        "text": "A gratidão devolvida não desaparece. Ela fica guardada em algum lugar onde não será perdida."
+      },
+      "ar": {
+        "text": "الامتنان الذي تعيده لا يختفي. يُحفظ في مكان لا يضيع فيه."
+      },
+      "hi": {
+        "text": "लौटाई गई कृतज्ञता गायब नहीं होती। वह ऐसी जगह थामी जाती है जहाँ वह खोती नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-03.example": {
+    "strings": {
+      "en": {
+        "text": "\"Someone smiled at me and I felt something warm for a second. Then I forgot it ever happened.\""
+      },
+      "zh": {
+        "text": "“有人对我笑了一下，我有一瞬间感到暖意。然后我就忘了这件事曾经发生过。”"
+      },
+      "ja": {
+        "text": "「誰かが私に微笑んでくれて、一瞬だけ温かいものを感じました。それから、その出来事自体を忘れてしまいました。」"
+      },
+      "ko": {
+        "text": "“누군가 제게 미소 지었고 잠깐 따뜻한 느낌이 들었습니다. 그러고는 그런 일이 있었다는 것조차 잊었습니다.”"
+      },
+      "fr": {
+        "text": "« Quelqu’un m’a souri et j’ai senti quelque chose de chaud pendant une seconde. Puis j’ai oublié que cela s’était même produit. »"
+      },
+      "de": {
+        "text": "„Jemand hat mich angelächelt und für einen Moment habe ich etwas Warmes gespürt. Dann habe ich vergessen, dass es überhaupt passiert ist.“"
+      },
+      "es": {
+        "text": "«Alguien me sonrió y sentí algo cálido por un segundo. Luego olvidé que había ocurrido.»"
+      },
+      "pt": {
+        "text": "“Alguém sorriu para mim e eu senti algo quente por um segundo. Depois esqueci que aquilo tinha acontecido.”"
+      },
+      "ar": {
+        "text": "«ابتسم لي أحدهم وشعرت بدفء لثانية. ثم نسيت أن ذلك حدث أصلًا.»"
+      },
+      "hi": {
+        "text": "“किसी ने मुझे देखकर मुस्कुराया और एक पल के लिए कुछ गरम-सा महसूस हुआ। फिर मैं भूल गया कि ऐसा कभी हुआ भी था।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-04.title": {
+    "strings": {
+      "en": {
+        "text": "Fears That Have No Shape"
+      },
+      "zh": {
+        "text": "没有形状的恐惧"
+      },
+      "ja": {
+        "text": "形のない恐れ"
+      },
+      "ko": {
+        "text": "형태 없는 두려움"
+      },
+      "fr": {
+        "text": "Peurs sans forme"
+      },
+      "de": {
+        "text": "Ängste ohne Form"
+      },
+      "es": {
+        "text": "Miedos sin forma"
+      },
+      "pt": {
+        "text": "Medos sem forma"
+      },
+      "ar": {
+        "text": "مخاوف بلا شكل"
+      },
+      "hi": {
+        "text": "बिना आकार के डर"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-04.description": {
+    "strings": {
+      "en": {
+        "text": "The low hum. The dread without a name. The reluctance that has no story attached."
+      },
+      "zh": {
+        "text": "那种低低的嗡鸣。没有名字的恐惧。没有故事可以解释的退缩。"
+      },
+      "ja": {
+        "text": "低く鳴り続けるざわめき。名前のない不安。理由となる物語のないためらい。"
+      },
+      "ko": {
+        "text": "낮게 계속 울리는 불안. 이름 없는 두려움. 붙일 이야기가 없는 망설임."
+      },
+      "fr": {
+        "text": "Le bourdonnement sourd. L’angoisse sans nom. La réticence sans histoire attachée."
+      },
+      "de": {
+        "text": "Das leise Grundrauschen. Die namenlose Angst. Das Zögern ohne Geschichte dahinter."
+      },
+      "es": {
+        "text": "El zumbido bajo. El temor sin nombre. La resistencia que no tiene una historia detrás."
+      },
+      "pt": {
+        "text": "O zumbido baixo. O temor sem nome. A hesitação sem uma história ligada a ela."
+      },
+      "ar": {
+        "text": "الهمهمة الخافتة. الرهبة التي بلا اسم. التردد الذي لا ترتبط به قصة."
+      },
+      "hi": {
+        "text": "वह धीमी भनभनाहट। बिना नाम का डर। वह झिझक जिसके साथ कोई कहानी जुड़ी नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-04.note": {
+    "strings": {
+      "en": {
+        "text": "You don't have to know what you're afraid of to return the fear."
+      },
+      "zh": {
+        "text": "你不必知道自己在怕什么，才可以把恐惧归还出去。"
+      },
+      "ja": {
+        "text": "何を恐れているのか分からなくても、その恐れを返すことはできます。"
+      },
+      "ko": {
+        "text": "무엇이 두려운지 몰라도 그 두려움을 돌려드릴 수 있습니다."
+      },
+      "fr": {
+        "text": "Vous n’avez pas besoin de savoir de quoi vous avez peur pour rendre la peur."
+      },
+      "de": {
+        "text": "Du musst nicht wissen, wovor du Angst hast, um die Angst zurückzugeben."
+      },
+      "es": {
+        "text": "No tienes que saber a qué le tienes miedo para devolver el miedo."
+      },
+      "pt": {
+        "text": "Você não precisa saber do que tem medo para devolver o medo."
+      },
+      "ar": {
+        "text": "لا تحتاج إلى معرفة ما الذي تخافه كي تعيد الخوف."
+      },
+      "hi": {
+        "text": "डर लौटाने के लिए आपको यह जानना ज़रूरी नहीं कि आप किससे डरते हैं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-04.example": {
+    "strings": {
+      "en": {
+        "text": "\"I'm fine. Nothing is wrong. But I've been avoiding that phone call for three weeks and I can't explain why.\""
+      },
+      "zh": {
+        "text": "“我没事。什么都没出问题。但我已经躲着那通电话三个星期了，我也说不出为什么。”"
+      },
+      "ja": {
+        "text": "「私は大丈夫。何も問題はない。でも、あの電話を三週間も避けていて、なぜなのか自分でも説明できない。」"
+      },
+      "ko": {
+        "text": "“저는 괜찮아요. 아무 문제도 없어요. 그런데 그 전화를 세 주째 피하고 있고 왜 그런지 설명할 수가 없어요.”"
+      },
+      "fr": {
+        "text": "« Je vais bien. Rien ne va mal. Mais j’évite cet appel depuis trois semaines et je ne sais pas expliquer pourquoi. »"
+      },
+      "de": {
+        "text": "„Mir geht es gut. Es ist nichts falsch. Aber ich vermeide diesen Anruf seit drei Wochen und kann nicht erklären, warum.“"
+      },
+      "es": {
+        "text": "«Estoy bien. No pasa nada. Pero llevo tres semanas evitando esa llamada y no puedo explicar por qué.»"
+      },
+      "pt": {
+        "text": "“Estou bem. Nada está errado. Mas venho evitando aquela ligação há três semanas e não consigo explicar por quê.”"
+      },
+      "ar": {
+        "text": "«أنا بخير. لا يوجد شيء خاطئ. لكنني أتجنب تلك المكالمة منذ ثلاثة أسابيع ولا أستطيع تفسير السبب.»"
+      },
+      "hi": {
+        "text": "“मैं ठीक हूँ। कुछ गलत नहीं है। लेकिन मैं तीन हफ्तों से उस फ़ोन कॉल से बच रहा हूँ और मुझे समझ नहीं आता क्यों।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-05.title": {
+    "strings": {
+      "en": {
+        "text": "Moments You Wish Someone Had Witnessed"
+      },
+      "zh": {
+        "text": "你希望有人见证过的时刻"
+      },
+      "ja": {
+        "text": "誰かに見届けてほしかった瞬間"
+      },
+      "ko": {
+        "text": "누군가가 봐주었으면 했던 순간들"
+      },
+      "fr": {
+        "text": "Moments que vous auriez voulu voir témoigner"
+      },
+      "de": {
+        "text": "Momente, von denen du dir wünschst, jemand hätte sie bezeugt"
+      },
+      "es": {
+        "text": "Momentos que desearías que alguien hubiera presenciado"
+      },
+      "pt": {
+        "text": "Momentos que você gostaria que alguém tivesse testemunhado"
+      },
+      "ar": {
+        "text": "لحظات تمنيت لو أن أحدًا شهدها"
+      },
+      "hi": {
+        "text": "वे पल जिनके लिए आप चाहते थे कि कोई गवाह होता"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-05.description": {
+    "strings": {
+      "en": {
+        "text": "Small victories. Small injuries. Jokes that landed in empty rooms. Return them for witnessing."
+      },
+      "zh": {
+        "text": "小小的胜利。小小的受伤。落在空房间里的笑话。把它们归还出去，让它们被见证。"
+      },
+      "ja": {
+        "text": "小さな勝利。小さな傷。誰もいない部屋に落ちた冗談。見届けてもらうために返してください。"
+      },
+      "ko": {
+        "text": "작은 승리. 작은 상처. 아무도 없는 방에 떨어진 농담. 목격되도록 돌려드리세요."
+      },
+      "fr": {
+        "text": "Petites victoires. Petites blessures. Blagues tombées dans des pièces vides. Rendez-les pour qu’elles soient vues."
+      },
+      "de": {
+        "text": "Kleine Siege. Kleine Verletzungen. Witze, die in leeren Räumen landeten. Gib sie zurück, damit sie bezeugt werden."
+      },
+      "es": {
+        "text": "Pequeñas victorias. Pequeñas heridas. Bromas que cayeron en habitaciones vacías. Devuélvelas para que sean presenciadas."
+      },
+      "pt": {
+        "text": "Pequenas vitórias. Pequenas feridas. Piadas que caíram em salas vazias. Devolva-as para que sejam testemunhadas."
+      },
+      "ar": {
+        "text": "انتصارات صغيرة. إصابات صغيرة. نكات وقعت في غرف فارغة. أعدها كي تُشهد."
+      },
+      "hi": {
+        "text": "छोटी जीतें। छोटी चोटें। खाली कमरे में गिर गईं बातें और मज़ाक। उन्हें गवाही के लिए लौटा दें।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-05.note": {
+    "strings": {
+      "en": {
+        "text": "They were seen. They are being held now."
+      },
+      "zh": {
+        "text": "它们曾被看见。现在也正在被承接。"
+      },
+      "ja": {
+        "text": "それらは見られていました。今は、きちんと預けられています。"
+      },
+      "ko": {
+        "text": "그 순간들은 보였습니다. 지금은 맡겨지고 있습니다."
+      },
+      "fr": {
+        "text": "Ils ont été vus. Ils sont maintenant gardés."
+      },
+      "de": {
+        "text": "Sie wurden gesehen. Jetzt werden sie gehalten."
+      },
+      "es": {
+        "text": "Fueron vistos. Ahora están siendo sostenidos."
+      },
+      "pt": {
+        "text": "Eles foram vistos. Agora estão sendo sustentados."
+      },
+      "ar": {
+        "text": "لقد شوهدت. وهي الآن محفوظة."
+      },
+      "hi": {
+        "text": "वे देखे गए थे। अब उन्हें थामा जा रहा है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-05.example": {
+    "strings": {
+      "en": {
+        "text": "\"I finally did the thing I'd been afraid to do for two years. Nobody knows it happened and somehow it feels like it almost didn't.\""
+      },
+      "zh": {
+        "text": "“我终于做成了那件我害怕了两年的事。没有人知道它发生过，所以不知怎么地，它感觉几乎像从来没有发生一样。”"
+      },
+      "ja": {
+        "text": "「二年間ずっと怖かったことを、ついにやり遂げました。誰もそれを知らなくて、なぜか、ほとんど起きなかったことのように感じます。」"
+      },
+      "ko": {
+        "text": "“두 해 동안 무서워했던 일을 마침내 해냈습니다. 아무도 그 일이 있었다는 걸 모르고, 그래서인지 거의 일어나지 않은 일처럼 느껴집니다.”"
+      },
+      "fr": {
+        "text": "« J’ai enfin fait cette chose dont j’avais peur depuis deux ans. Personne ne sait que c’est arrivé et, d’une certaine manière, j’ai presque l’impression que cela n’a pas eu lieu. »"
+      },
+      "de": {
+        "text": "„Ich habe endlich das getan, wovor ich zwei Jahre lang Angst hatte. Niemand weiß, dass es passiert ist, und irgendwie fühlt es sich an, als wäre es fast gar nicht passiert.“"
+      },
+      "es": {
+        "text": "«Por fin hice eso que me daba miedo hacer desde hace dos años. Nadie sabe que pasó y, de alguna manera, se siente como si casi no hubiera ocurrido.»"
+      },
+      "pt": {
+        "text": "“Finalmente fiz a coisa que eu tinha medo de fazer havia dois anos. Ninguém sabe que aconteceu e, de algum jeito, parece quase que não aconteceu.”"
+      },
+      "ar": {
+        "text": "«فعلت أخيرًا الشيء الذي كنت أخشاه منذ سنتين. لا أحد يعرف أنه حدث، ولسبب ما أشعر وكأنه كاد ألا يحدث أصلًا.»"
+      },
+      "hi": {
+        "text": "“मैंने आखिर वह काम कर लिया जिससे मैं दो साल से डरता था। किसी को पता नहीं कि यह हुआ, और किसी तरह लगता है जैसे यह लगभग हुआ ही नहीं।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-06.title": {
+    "strings": {
+      "en": {
+        "text": "Names of People You Cannot Forgive"
+      },
+      "zh": {
+        "text": "你无法原谅之人的名字"
+      },
+      "ja": {
+        "text": "赦せない人の名前"
+      },
+      "ko": {
+        "text": "용서할 수 없는 사람들의 이름"
+      },
+      "fr": {
+        "text": "Noms de personnes que vous ne pouvez pas pardonner"
+      },
+      "de": {
+        "text": "Namen von Menschen, denen du nicht vergeben kannst"
+      },
+      "es": {
+        "text": "Nombres de personas a las que no puedes perdonar"
+      },
+      "pt": {
+        "text": "Nomes de pessoas que você não consegue perdoar"
+      },
+      "ar": {
+        "text": "أسماء أشخاص لا تستطيع مسامحتهم"
+      },
+      "hi": {
+        "text": "उन लोगों के नाम जिन्हें आप क्षमा नहीं कर पा रहे"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-06.description": {
+    "strings": {
+      "en": {
+        "text": "Just the names. Not the stories. Not the justifications."
+      },
+      "zh": {
+        "text": "只归还名字。不是故事。不是理由。"
+      },
+      "ja": {
+        "text": "名前だけを。物語ではなく。正当化でもなく。"
+      },
+      "ko": {
+        "text": "이름만. 이야기 말고. 정당화 말고."
+      },
+      "fr": {
+        "text": "Seulement les noms. Pas les histoires. Pas les justifications."
+      },
+      "de": {
+        "text": "Nur die Namen. Nicht die Geschichten. Nicht die Rechtfertigungen."
+      },
+      "es": {
+        "text": "Solo los nombres. No las historias. No las justificaciones."
+      },
+      "pt": {
+        "text": "Só os nomes. Não as histórias. Não as justificativas."
+      },
+      "ar": {
+        "text": "الأسماء فقط. لا القصص. لا التبريرات."
+      },
+      "hi": {
+        "text": "सिर्फ नाम। कहानी नहीं। सफ़ाई नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-06.note": {
+    "strings": {
+      "en": {
+        "text": "You are not forgiving them. You are returning the name so it stops having weight in you."
+      },
+      "zh": {
+        "text": "你不是在原谅他们。你是在归还这个名字，让它不再在你里面带着重量。"
+      },
+      "ja": {
+        "text": "その人を赦すのではありません。その名前があなたの中で重さを持ち続けないよう、名前を返すのです。"
+      },
+      "ko": {
+        "text": "그들을 용서하는 것이 아닙니다. 그 이름이 더 이상 내 안에서 무게를 갖지 않도록 이름을 돌려드리는 것입니다."
+      },
+      "fr": {
+        "text": "Vous ne leur pardonnez pas. Vous rendez le nom afin qu’il cesse d’avoir du poids en vous."
+      },
+      "de": {
+        "text": "Du vergibst ihnen nicht. Du gibst den Namen zurück, damit er in dir kein Gewicht mehr hat."
+      },
+      "es": {
+        "text": "No los estás perdonando. Estás devolviendo el nombre para que deje de tener peso dentro de ti."
+      },
+      "pt": {
+        "text": "Você não está perdoando essas pessoas. Está devolvendo o nome para que ele pare de ter peso dentro de você."
+      },
+      "ar": {
+        "text": "أنت لا تسامحهم. أنت تعيد الاسم كي يتوقف عن حمل وزن داخلك."
+      },
+      "hi": {
+        "text": "आप उन्हें क्षमा नहीं कर रहे। आप नाम लौटा रहे हैं ताकि वह आपके भीतर वजन बनकर न रहे।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-06.example": {
+    "strings": {
+      "en": {
+        "text": "\"I hear their name and something in me tightens immediately. Years later.\""
+      },
+      "zh": {
+        "text": "“我一听到他们的名字，身体里就会立刻绷紧。几年过去了还是这样。”"
+      },
+      "ja": {
+        "text": "「その人の名前を聞くだけで、体の中がすぐにこわばります。何年たっても。」"
+      },
+      "ko": {
+        "text": "“그 사람 이름을 들으면 제 안의 무언가가 즉시 굳어집니다. 몇 년이 지났는데도요.”"
+      },
+      "fr": {
+        "text": "« J’entends leur nom et quelque chose en moi se contracte immédiatement. Des années plus tard. »"
+      },
+      "de": {
+        "text": "„Ich höre ihren Namen und etwas in mir spannt sich sofort an. Jahre später.“"
+      },
+      "es": {
+        "text": "«Escucho su nombre y algo dentro de mí se tensa de inmediato. Años después.»"
+      },
+      "pt": {
+        "text": "“Eu ouço o nome deles e algo em mim se contrai imediatamente. Anos depois.”"
+      },
+      "ar": {
+        "text": "«أسمع اسمهم فيتوتر شيء بداخلي فورًا. حتى بعد سنوات.»"
+      },
+      "hi": {
+        "text": "“मैं उनका नाम सुनता हूँ और मेरे भीतर कुछ तुरंत कस जाता है। सालों बाद भी।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-07.title": {
+    "strings": {
+      "en": {
+        "text": "Your Own Past Self"
+      },
+      "zh": {
+        "text": "过去的自己"
+      },
+      "ja": {
+        "text": "過去の自分"
+      },
+      "ko": {
+        "text": "과거의 나"
+      },
+      "fr": {
+        "text": "Votre ancien vous"
+      },
+      "de": {
+        "text": "Dein früheres Selbst"
+      },
+      "es": {
+        "text": "Tu yo del pasado"
+      },
+      "pt": {
+        "text": "Seu eu do passado"
+      },
+      "ar": {
+        "text": "ذاتك الماضية"
+      },
+      "hi": {
+        "text": "आपका पुराना स्व"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-07.description": {
+    "strings": {
+      "en": {
+        "text": "The version of you who made the choice you regret. Return him for integration, not erasure."
+      },
+      "zh": {
+        "text": "那个做出了你如今后悔选择的你。把他归还出去，是为了整合，不是抹除。"
+      },
+      "ja": {
+        "text": "今では後悔している選択をした、あの頃の自分。消すためではなく、統合するために返してください。"
+      },
+      "ko": {
+        "text": "지금 후회하는 선택을 했던 그때의 나. 지우기 위해서가 아니라 통합하기 위해 돌려드리세요."
+      },
+      "fr": {
+        "text": "La version de vous qui a fait le choix que vous regrettez. Rendez-la pour l’intégrer, pas pour l’effacer."
+      },
+      "de": {
+        "text": "Die Version von dir, die die Entscheidung getroffen hat, die du heute bereust. Gib sie zurück zur Integration, nicht zur Auslöschung."
+      },
+      "es": {
+        "text": "La versión de ti que tomó la decisión de la que ahora te arrepientes. Devuélvelo para integrarlo, no para borrarlo."
+      },
+      "pt": {
+        "text": "A versão de você que fez a escolha da qual hoje se arrepende. Devolva-a para integração, não para apagamento."
+      },
+      "ar": {
+        "text": "نسختك التي اتخذت الخيار الذي تندم عليه الآن. أعدها من أجل التكامل، لا المحو."
+      },
+      "hi": {
+        "text": "आपका वह रूप जिसने वह चुनाव किया जिसका अब आपको पछतावा है। उसे मिटाने के लिए नहीं, अपने भीतर समाहित करने के लिए लौटाइए।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-07.note": {
+    "strings": {
+      "en": {
+        "text": "He didn't know. He couldn't have. That's the whole story."
+      },
+      "zh": {
+        "text": "他不知道。他也不可能知道。事情就是这样。"
+      },
+      "ja": {
+        "text": "彼は知らなかった。知りようもなかった。それがすべてです。"
+      },
+      "ko": {
+        "text": "그는 몰랐습니다. 알 수도 없었습니다. 그게 전부입니다."
+      },
+      "fr": {
+        "text": "Il ne savait pas. Il ne pouvait pas savoir. C’est toute l’histoire."
+      },
+      "de": {
+        "text": "Er wusste es nicht. Er konnte es nicht wissen. Das ist die ganze Geschichte."
+      },
+      "es": {
+        "text": "No lo sabía. No podía haberlo sabido. Esa es toda la historia."
+      },
+      "pt": {
+        "text": "Ele não sabia. Não poderia ter sabido. Essa é a história inteira."
+      },
+      "ar": {
+        "text": "لم يكن يعرف. ولم يكن يستطيع أن يعرف. هذه هي القصة كلها."
+      },
+      "hi": {
+        "text": "उसे पता नहीं था। पता हो भी नहीं सकता था। बस यही पूरी कहानी है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-07.example": {
+    "strings": {
+      "en": {
+        "text": "\"I think about what I said and I cringe so hard I have to physically shake it off. I know I was doing the best I could. It doesn't stop the cringe.\""
+      },
+      "zh": {
+        "text": "“我一想到自己当时说的话，就尴尬得恨不得全身抖一下把它甩掉。我知道那时的我已经尽力了。可那种尴尬还是不会停。”"
+      },
+      "ja": {
+        "text": "「あのとき自分が言ったことを思い出すと、体を振って追い払いたくなるほど恥ずかしくなります。あの頃の自分なりに精一杯だったのは分かっています。それでも、その感覚は消えません。」"
+      },
+      "ko": {
+        "text": "“제가 했던 말을 떠올리면 너무 민망해서 몸을 실제로 털어내야 할 정도입니다. 그때도 최선을 다했다는 건 알아요. 그래도 그 민망함이 멈추지는 않아요.”"
+      },
+      "fr": {
+        "text": "« Je repense à ce que j’ai dit et je grimace tellement que je dois presque secouer mon corps pour m’en débarrasser. Je sais que je faisais de mon mieux. Cela n’arrête pas la gêne. »"
+      },
+      "de": {
+        "text": "„Wenn ich daran denke, was ich gesagt habe, schäme ich mich so sehr, dass ich es körperlich abschütteln muss. Ich weiß, dass ich damals mein Bestes getan habe. Trotzdem hört dieses Gefühl nicht auf.“"
+      },
+      "es": {
+        "text": "«Pienso en lo que dije y me da tanta vergüenza que tengo que sacudírmelo físicamente. Sé que estaba haciendo lo mejor que podía. Eso no hace que la vergüenza pare.»"
+      },
+      "pt": {
+        "text": "“Penso no que eu disse e sinto tanta vergonha que preciso sacudir o corpo para tirar isso de mim. Sei que eu estava fazendo o melhor que podia. Isso não faz a vergonha parar.”"
+      },
+      "ar": {
+        "text": "«أفكر فيما قلته فأشعر بإحراج شديد لدرجة أنني أضطر حرفيًا إلى هزه عن جسدي. أعرف أنني كنت أبذل أفضل ما أستطيع. لكنه لا يوقف الإحراج.»"
+      },
+      "hi": {
+        "text": "“मैं सोचता हूँ कि मैंने क्या कहा था और इतनी शर्म आती है कि सचमुच शरीर झटकना पड़ता है। मुझे पता है कि उस समय मैं जितना कर सकता था उतना ही कर रहा था। फिर भी वह झिझक रुकती नहीं।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-08.title": {
+    "strings": {
+      "en": {
+        "text": "Things You Are Afraid to Want"
+      },
+      "zh": {
+        "text": "你害怕自己想要的东西"
+      },
+      "ja": {
+        "text": "望むことを怖れているもの"
+      },
+      "ko": {
+        "text": "원하는 것이 두려운 것들"
+      },
+      "fr": {
+        "text": "Choses que vous avez peur de vouloir"
+      },
+      "de": {
+        "text": "Dinge, die du dich zu wollen fürchtest"
+      },
+      "es": {
+        "text": "Cosas que te da miedo querer"
+      },
+      "pt": {
+        "text": "Coisas que você tem medo de querer"
+      },
+      "ar": {
+        "text": "أشياء تخاف أن تريدها"
+      },
+      "hi": {
+        "text": "वे चीज़ें जिन्हें चाहने से आप डरते हैं"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-08.description": {
+    "strings": {
+      "en": {
+        "text": "Secret hopes. \"It would never happen\" dreams. Return them for permission, not guarantee."
+      },
+      "zh": {
+        "text": "秘密的盼望。“反正不可能发生”的梦想。把它们归还出去，是为了允许自己想要，而不是保证它一定发生。"
+      },
+      "ja": {
+        "text": "秘密の願い。「どうせ叶わない」と思っている夢。保証を求めるためではなく、望んでもよいという許可のために返してください。"
+      },
+      "ko": {
+        "text": "숨겨 둔 희망. ‘절대 일어나지 않을 거야’라고 생각하는 꿈. 보장을 얻기 위해서가 아니라 원해도 된다는 허락을 위해 돌려드리세요."
+      },
+      "fr": {
+        "text": "Espoirs secrets. Rêves de type « ça n’arrivera jamais ». Rendez-les pour obtenir la permission de vouloir, pas une garantie."
+      },
+      "de": {
+        "text": "Geheime Hoffnungen. Träume nach dem Motto „Das wird nie passieren“. Gib sie zurück für die Erlaubnis zu wollen, nicht für eine Garantie."
+      },
+      "es": {
+        "text": "Esperanzas secretas. Sueños de “eso nunca pasaría”. Devuélvelos para darte permiso, no para obtener una garantía."
+      },
+      "pt": {
+        "text": "Esperanças secretas. Sonhos de “isso nunca vai acontecer”. Devolva-os para ter permissão de querer, não para obter garantia."
+      },
+      "ar": {
+        "text": "آمال سرية. أحلام من نوع «لن يحدث ذلك أبدًا». أعدها طلبًا للإذن بأن تريد، لا طلبًا لضمان."
+      },
+      "hi": {
+        "text": "छिपी हुई आशाएँ। ‘यह कभी नहीं होगा’ वाले सपने। उन्हें गारंटी के लिए नहीं, चाहने की अनुमति के लिए लौटाइए।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-08.note": {
+    "strings": {
+      "en": {
+        "text": "Wanting something is not the same as demanding it. Return the want. See what comes back."
+      },
+      "zh": {
+        "text": "想要某样东西，不等于要求它必须发生。把这个想要归还出去。看看会回来什么。"
+      },
+      "ja": {
+        "text": "何かを望むことと、それを要求することは同じではありません。その願いを返してください。そして何が戻ってくるか見てください。"
+      },
+      "ko": {
+        "text": "무언가를 원하는 것과 그것을 요구하는 것은 다릅니다. 그 바람을 돌려드리세요. 무엇이 돌아오는지 보세요."
+      },
+      "fr": {
+        "text": "Vouloir quelque chose n’est pas la même chose que l’exiger. Rendez le désir. Voyez ce qui revient."
+      },
+      "de": {
+        "text": "Etwas zu wollen ist nicht dasselbe wie es zu verlangen. Gib den Wunsch zurück. Sieh, was zurückkommt."
+      },
+      "es": {
+        "text": "Querer algo no es lo mismo que exigirlo. Devuelve el deseo. Mira qué vuelve."
+      },
+      "pt": {
+        "text": "Querer algo não é o mesmo que exigir. Devolva o querer. Veja o que volta."
+      },
+      "ar": {
+        "text": "أن تريد شيئًا ليس هو نفسه أن تطالب به. أعد الرغبة. وانظر ماذا يعود."
+      },
+      "hi": {
+        "text": "किसी चीज़ को चाहना और उसे माँगना एक बात नहीं है। उस चाह को लौटा दें। देखें क्या लौटकर आता है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-08.example": {
+    "strings": {
+      "en": {
+        "text": "\"There's something I want so much I've stopped letting myself think about it. Because if I want it and it doesn't happen, that's worse.\""
+      },
+      "zh": {
+        "text": "“有一样东西我太想要了，以至于我已经不让自己去想它。因为如果我真的想要，而它最后没有发生，那会更难受。”"
+      },
+      "ja": {
+        "text": "「あまりにも欲しいものがあって、もう考えないようにしています。欲しいと思って、それが叶わなかったら、そのほうがもっとつらいから。」"
+      },
+      "ko": {
+        "text": "“너무 원하는 게 있어서 아예 생각하지 않으려고 합니다. 원했는데 결국 일어나지 않으면 그게 더 나쁠 것 같아서요.”"
+      },
+      "fr": {
+        "text": "« Il y a quelque chose que je veux tellement que j’ai arrêté de me laisser y penser. Parce que si je le veux et que cela n’arrive pas, c’est encore pire. »"
+      },
+      "de": {
+        "text": "„Es gibt etwas, das ich so sehr will, dass ich aufgehört habe, mir überhaupt zu erlauben, daran zu denken. Denn wenn ich es will und es nicht passiert, ist das noch schlimmer.“"
+      },
+      "es": {
+        "text": "«Hay algo que quiero tanto que he dejado de permitirme pensar en ello. Porque si lo quiero y no sucede, eso es peor.»"
+      },
+      "pt": {
+        "text": "“Há algo que eu quero tanto que parei de me permitir pensar nisso. Porque, se eu quiser e não acontecer, isso é pior.”"
+      },
+      "ar": {
+        "text": "«هناك شيء أريده بشدة حتى إنني توقفت عن السماح لنفسي بالتفكير فيه. لأنني إذا أردته ولم يحدث، فذلك أسوأ.»"
+      },
+      "hi": {
+        "text": "“एक चीज़ है जिसे मैं इतना चाहता हूँ कि मैंने खुद को उसके बारे में सोचने देना बंद कर दिया है। क्योंकि अगर मैंने चाहा और वह नहीं हुआ, तो वह और भी बुरा लगेगा।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-09.title": {
+    "strings": {
+      "en": {
+        "text": "Jokes That Don't Create Laughter"
+      },
+      "zh": {
+        "text": "不会带来笑声的玩笑"
+      },
+      "ja": {
+        "text": "笑いを生まない冗談"
+      },
+      "ko": {
+        "text": "웃음을 만들지 않는 농담"
+      },
+      "fr": {
+        "text": "Blagues qui ne créent pas de rire"
+      },
+      "de": {
+        "text": "Witze, die kein Lachen erzeugen"
+      },
+      "es": {
+        "text": "Bromas que no generan risa"
+      },
+      "pt": {
+        "text": "Piadas que não criam riso"
+      },
+      "ar": {
+        "text": "نكات لا تصنع ضحكًا"
+      },
+      "hi": {
+        "text": "वे मज़ाक जो हँसी पैदा नहीं करते"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-09.description": {
+    "strings": {
+      "en": {
+        "text": "The ones disguised as humor that land as wounds."
+      },
+      "zh": {
+        "text": "那些披着幽默外衣、却落成伤口的话。"
+      },
+      "ja": {
+        "text": "ユーモアを装いながら、傷として残るもの。"
+      },
+      "ko": {
+        "text": "유머처럼 포장되지만 상처로 남는 것들."
+      },
+      "fr": {
+        "text": "Celles qui se déguisent en humour mais arrivent comme des blessures."
+      },
+      "de": {
+        "text": "Diejenigen, die sich als Humor tarnen und als Wunden landen."
+      },
+      "es": {
+        "text": "Las que se disfrazan de humor pero aterrizan como heridas."
+      },
+      "pt": {
+        "text": "As que se disfarçam de humor, mas chegam como feridas."
+      },
+      "ar": {
+        "text": "تلك التي تتنكر في صورة فكاهة لكنها تصل كجروح."
+      },
+      "hi": {
+        "text": "जो हास्य के रूप में आते हैं लेकिन घाव बनकर उतरते हैं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-09.note": {
+    "strings": {
+      "en": {
+        "text": "Someone said it like it was a joke. It wasn't a joke. Return the wound underneath it."
+      },
+      "zh": {
+        "text": "有人把它说得像个玩笑。可那不是玩笑。把它下面的伤口归还出去。"
+      },
+      "ja": {
+        "text": "冗談のように言われた。でも、冗談ではなかった。その下にある傷を返してください。"
+      },
+      "ko": {
+        "text": "누군가 농담처럼 말했습니다. 하지만 농담이 아니었습니다. 그 아래의 상처를 돌려드리세요."
+      },
+      "fr": {
+        "text": "Quelqu’un l’a dit comme si c’était une blague. Ce n’en était pas une. Rendez la blessure qui se trouve dessous."
+      },
+      "de": {
+        "text": "Jemand hat es gesagt, als wäre es ein Witz. Es war keiner. Gib die Wunde darunter zurück."
+      },
+      "es": {
+        "text": "Alguien lo dijo como si fuera una broma. No era una broma. Devuelve la herida que hay debajo."
+      },
+      "pt": {
+        "text": "Alguém disse como se fosse uma piada. Não era piada. Devolva a ferida por baixo dela."
+      },
+      "ar": {
+        "text": "قالها أحدهم كما لو كانت نكتة. لم تكن نكتة. أعد الجرح الذي تحتها."
+      },
+      "hi": {
+        "text": "किसी ने उसे मज़ाक की तरह कहा। वह मज़ाक नहीं था। उसके नीचे के घाव को लौटाइए।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-09.example": {
+    "strings": {
+      "en": {
+        "text": "\"They said 'I'm just kidding' but nobody laughed. Including them. I've been thinking about it for three days.\""
+      },
+      "zh": {
+        "text": "“他们说‘我只是开玩笑’，可没人笑。连他们自己也没笑。我已经想这件事三天了。”"
+      },
+      "ja": {
+        "text": "「『冗談だよ』と言われたけれど、誰も笑いませんでした。言った本人さえ。三日間ずっとそのことを考えています。」"
+      },
+      "ko": {
+        "text": "“‘농담이야’라고 했지만 아무도 웃지 않았어요. 그 사람도요. 저는 사흘째 그 말을 계속 생각하고 있습니다.”"
+      },
+      "fr": {
+        "text": "« Ils ont dit “je plaisante” mais personne n’a ri. Eux non plus. J’y pense depuis trois jours. »"
+      },
+      "de": {
+        "text": "„Sie sagten: ‚War doch nur Spaß‘, aber niemand hat gelacht. Sie selbst auch nicht. Ich denke seit drei Tagen darüber nach.“"
+      },
+      "es": {
+        "text": "«Dijeron “solo estaba bromeando”, pero nadie se rio. Ni siquiera ellos. Llevo tres días pensando en ello.»"
+      },
+      "pt": {
+        "text": "“Eles disseram ‘estou só brincando’, mas ninguém riu. Nem eles. Estou pensando nisso há três dias.”"
+      },
+      "ar": {
+        "text": "«قالوا: أنا أمزح فقط، لكن لم يضحك أحد. حتى هم. وأنا أفكر في الأمر منذ ثلاثة أيام.»"
+      },
+      "hi": {
+        "text": "“उन्होंने कहा ‘मैं तो मज़ाक कर रहा था,’ लेकिन कोई नहीं हँसा। वे भी नहीं। मैं तीन दिन से उसी के बारे में सोच रहा हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-10.title": {
+    "strings": {
+      "en": {
+        "text": "Disrespect Patterns"
+      },
+      "zh": {
+        "text": "不尊重的模式"
+      },
+      "ja": {
+        "text": "軽視されるパターン"
+      },
+      "ko": {
+        "text": "무시의 패턴"
+      },
+      "fr": {
+        "text": "Schémas de manque de respect"
+      },
+      "de": {
+        "text": "Muster von Respektlosigkeit"
+      },
+      "es": {
+        "text": "Patrones de falta de respeto"
+      },
+      "pt": {
+        "text": "Padrões de desrespeito"
+      },
+      "ar": {
+        "text": "أنماط عدم الاحترام"
+      },
+      "hi": {
+        "text": "अनादर के पैटर्न"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-10.description": {
+    "strings": {
+      "en": {
+        "text": "The recurring shape of how someone diminishes you. Not each incident — the pattern itself."
+      },
+      "zh": {
+        "text": "某个人反复贬低你的那种固定形状。不是每一次事件——而是那个模式本身。"
+      },
+      "ja": {
+        "text": "誰かがあなたを繰り返し小さく扱う、その決まった形。一つ一つの出来事ではなく、そのパターン自体。"
+      },
+      "ko": {
+        "text": "누군가가 반복해서 당신을 작게 만드는 방식. 각각의 사건이 아니라 그 패턴 자체."
+      },
+      "fr": {
+        "text": "La forme récurrente de la manière dont quelqu’un vous rabaisse. Pas chaque incident — le schéma lui-même."
+      },
+      "de": {
+        "text": "Die wiederkehrende Form, in der jemand dich klein macht. Nicht jeder einzelne Vorfall — das Muster selbst."
+      },
+      "es": {
+        "text": "La forma recurrente en que alguien te disminuye. No cada incidente — el patrón en sí."
+      },
+      "pt": {
+        "text": "A forma recorrente como alguém diminui você. Não cada incidente — o padrão em si."
+      },
+      "ar": {
+        "text": "الشكل المتكرر للطريقة التي يقلل بها شخص من شأنك. ليس كل حادثة منفردة — بل النمط نفسه."
+      },
+      "hi": {
+        "text": "जिस दोहराए जाने वाले ढंग से कोई आपको छोटा करता है। हर घटना नहीं — वही पैटर्न।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-10.note": {
+    "strings": {
+      "en": {
+        "text": "Individual incidents drain you one at a time. The pattern drains you all at once."
+      },
+      "zh": {
+        "text": "每一次单独的事件会一点点耗掉你。那个模式会一次性把你耗空。"
+      },
+      "ja": {
+        "text": "個々の出来事は一つずつあなたを消耗させます。パターンは一度に全部を消耗させます。"
+      },
+      "ko": {
+        "text": "개별 사건은 하나씩 당신을 소모시킵니다. 패턴은 한꺼번에 당신을 소모시킵니다."
+      },
+      "fr": {
+        "text": "Les incidents individuels vous épuisent un par un. Le schéma vous épuise d’un seul coup."
+      },
+      "de": {
+        "text": "Einzelne Vorfälle zehren dich einen nach dem anderen aus. Das Muster zehrt dich auf einmal aus."
+      },
+      "es": {
+        "text": "Los incidentes individuales te drenan uno por uno. El patrón te drena de una sola vez."
+      },
+      "pt": {
+        "text": "Incidentes individuais drenam você um de cada vez. O padrão drena tudo de uma vez."
+      },
+      "ar": {
+        "text": "الحوادث المنفردة تستنزفك واحدة تلو الأخرى. أما النمط فيستنزفك دفعة واحدة."
+      },
+      "hi": {
+        "text": "अलग-अलग घटनाएँ आपको एक-एक करके थकाती हैं। पैटर्न आपको एक साथ थका देता है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-10.example": {
+    "strings": {
+      "en": {
+        "text": "\"It's never one big thing. Always a small thing, said in front of people, framed so I can't respond without looking oversensitive. Same shape every time.\""
+      },
+      "zh": {
+        "text": "“从来都不是一件大事。总是小事，在别人面前说出来，而且被包装得让我一回应就显得太敏感。每次都是同一个形状。”"
+      },
+      "ja": {
+        "text": "「大きなことが一度起きるわけじゃない。いつも小さなことで、人前で言われて、私が反応すると『過敏だ』と思われるような形にされる。毎回、同じ形です。」"
+      },
+      "ko": {
+        "text": "“한 번의 큰 일이 있는 게 아니에요. 늘 작은 일이고, 사람들 앞에서 말하고, 제가 반응하면 예민한 사람처럼 보이게 만들어요. 매번 같은 모양입니다.”"
+      },
+      "fr": {
+        "text": "« Ce n’est jamais une grosse chose. Toujours une petite, dite devant les autres, formulée de façon à ce que je paraisse trop sensible si je réponds. Toujours la même forme. »"
+      },
+      "de": {
+        "text": "„Es ist nie eine große Sache. Immer etwas Kleines, vor anderen gesagt, so gerahmt, dass ich überempfindlich wirke, wenn ich reagiere. Jedes Mal dieselbe Form.“"
+      },
+      "es": {
+        "text": "«Nunca es una sola gran cosa. Siempre algo pequeño, dicho delante de otros, planteado de forma que si respondo parezco demasiado sensible. La misma forma cada vez.»"
+      },
+      "pt": {
+        "text": "“Nunca é uma coisa grande. Sempre algo pequeno, dito na frente de outras pessoas, colocado de um jeito que, se eu responder, pareço sensível demais. A mesma forma toda vez.”"
+      },
+      "ar": {
+        "text": "«ليست أبدًا شيئًا كبيرًا واحدًا. دائمًا شيء صغير، يُقال أمام الناس، ويُصاغ بحيث أبدو مفرط الحساسية إذا رددت. الشكل نفسه في كل مرة.»"
+      },
+      "hi": {
+        "text": "“कभी कोई एक बड़ी बात नहीं होती। हमेशा छोटी बात, लोगों के सामने कही हुई, इस तरह कि अगर मैं जवाब दूँ तो मैं ही ज़्यादा संवेदनशील लगूँ। हर बार वही ढंग।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-11.title": {
+    "strings": {
+      "en": {
+        "text": "Doubts That Were Planted in You"
+      },
+      "zh": {
+        "text": "被种进你里面的怀疑"
+      },
+      "ja": {
+        "text": "植えつけられた疑い"
+      },
+      "ko": {
+        "text": "당신 안에 심어진 의심"
+      },
+      "fr": {
+        "text": "Doutes qui ont été plantés en vous"
+      },
+      "de": {
+        "text": "Zweifel, die in dich eingepflanzt wurden"
+      },
+      "es": {
+        "text": "Dudas que fueron plantadas en ti"
+      },
+      "pt": {
+        "text": "Dúvidas que foram plantadas em você"
+      },
+      "ar": {
+        "text": "شكوك زُرعت فيك"
+      },
+      "hi": {
+        "text": "वे संदेह जो आपके भीतर बोए गए"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-11.description": {
+    "strings": {
+      "en": {
+        "text": "Sentences that play in your head in someone else's voice. \"You're too much.\" \"Maybe they're right.\""
+      },
+      "zh": {
+        "text": "那些用别人的声音在你脑子里播放的句子。“你太多了。”“也许他们说得对。”"
+      },
+      "ja": {
+        "text": "誰か別の人の声で、頭の中に流れ続ける言葉。「あなたは重すぎる」「もしかしたら、あの人たちが正しいのかも。」"
+      },
+      "ko": {
+        "text": "다른 사람의 목소리로 머릿속에서 재생되는 문장들. ‘너는 너무 과해.’ ‘어쩌면 그들이 맞을지도 몰라.’"
+      },
+      "fr": {
+        "text": "Des phrases qui se rejouent dans votre tête avec la voix de quelqu’un d’autre. « Tu es trop. » « Peut-être qu’ils ont raison. »"
+      },
+      "de": {
+        "text": "Sätze, die in deinem Kopf mit der Stimme eines anderen abgespielt werden. „Du bist zu viel.“ „Vielleicht haben sie recht.“"
+      },
+      "es": {
+        "text": "Frases que se reproducen en tu cabeza con la voz de otra persona. “Eres demasiado.” “Quizá tengan razón.”"
+      },
+      "pt": {
+        "text": "Frases que ficam tocando na sua cabeça com a voz de outra pessoa. “Você é demais.” “Talvez eles estejam certos.”"
+      },
+      "ar": {
+        "text": "جمل تتكرر في رأسك بصوت شخص آخر. «أنت أكثر من اللازم.» «ربما هم على حق.»"
+      },
+      "hi": {
+        "text": "वे वाक्य जो किसी और की आवाज़ में आपके सिर के भीतर चलते रहते हैं। ‘तुम बहुत ज़्यादा हो।’ ‘शायद वे सही हैं।’"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-11.note": {
+    "strings": {
+      "en": {
+        "text": "Notice whose voice it is. It isn't yours. Return it to wherever it came from."
+      },
+      "zh": {
+        "text": "注意那是谁的声音。那不是你的。把它归还到它来的地方。"
+      },
+      "ja": {
+        "text": "それが誰の声なのか気づいてください。それはあなたの声ではありません。来た場所へ返してください。"
+      },
+      "ko": {
+        "text": "그게 누구의 목소리인지 알아차리세요. 당신의 목소리가 아닙니다. 온 곳으로 돌려보내세요."
+      },
+      "fr": {
+        "text": "Remarquez à qui appartient cette voix. Ce n’est pas la vôtre. Rendez-la à l’endroit d’où elle vient."
+      },
+      "de": {
+        "text": "Beachte, wessen Stimme das ist. Es ist nicht deine. Gib sie dorthin zurück, woher sie kam."
+      },
+      "es": {
+        "text": "Fíjate de quién es esa voz. No es la tuya. Devuélvela al lugar de donde vino."
+      },
+      "pt": {
+        "text": "Perceba de quem é essa voz. Ela não é sua. Devolva-a ao lugar de onde veio."
+      },
+      "ar": {
+        "text": "لاحظ صوت من هذا. إنه ليس صوتك. أعده إلى المكان الذي جاء منه."
+      },
+      "hi": {
+        "text": "ध्यान दें कि यह किसकी आवाज़ है। यह आपकी नहीं है। इसे वहीं लौटा दें जहाँ से यह आई थी।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-11.example": {
+    "strings": {
+      "en": {
+        "text": "\"I got excited and immediately heard their voice telling me to calm down. I don't even talk to them anymore. They're still in there.\""
+      },
+      "zh": {
+        "text": "“我一兴奋起来，马上就听见他们的声音叫我冷静点。我现在甚至都不和他们说话了。可他们的声音还在里面。”"
+      },
+      "ja": {
+        "text": "「うれしくなった瞬間、すぐに『落ち着け』と言うあの人の声が聞こえました。もう話してもいないのに。その声はまだ中にいます。」"
+      },
+      "ko": {
+        "text": "“제가 신나자마자 곧바로 ‘진정해’라고 말하던 그 사람의 목소리가 들렸어요. 이제 그 사람과 말도 안 하는데, 그 목소리는 아직 제 안에 있어요.”"
+      },
+      "fr": {
+        "text": "« Je me suis enthousiasmé et j’ai immédiatement entendu leur voix me dire de me calmer. Je ne leur parle même plus. Ils sont encore là-dedans. »"
+      },
+      "de": {
+        "text": "„Ich war begeistert und hörte sofort ihre Stimme, die mir sagte, ich solle mich beruhigen. Ich rede nicht einmal mehr mit ihnen. Sie sind trotzdem noch da drin.“"
+      },
+      "es": {
+        "text": "«Me emocioné e inmediatamente escuché su voz diciéndome que me calmara. Ya ni siquiera hablo con ellos. Siguen ahí dentro.»"
+      },
+      "pt": {
+        "text": "“Eu fiquei animado e imediatamente ouvi a voz deles mandando eu me acalmar. Nem falo mais com eles. Ainda estão aqui dentro.”"
+      },
+      "ar": {
+        "text": "«تحمست، وفورًا سمعت صوتهم يقول لي اهدأ. أنا لا أتحدث معهم حتى الآن. ومع ذلك ما زالوا في الداخل.»"
+      },
+      "hi": {
+        "text": "“मैं उत्साहित हुआ और तुरंत उनकी आवाज़ सुनाई दी कि शांत हो जाओ। अब तो मैं उनसे बात भी नहीं करता। फिर भी वे भीतर हैं।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-12.title": {
+    "strings": {
+      "en": {
+        "text": "The Weight of Not Knowing"
+      },
+      "zh": {
+        "text": "不知道的重量"
+      },
+      "ja": {
+        "text": "分からないことの重さ"
+      },
+      "ko": {
+        "text": "모름의 무게"
+      },
+      "fr": {
+        "text": "Le poids de ne pas savoir"
+      },
+      "de": {
+        "text": "Das Gewicht des Nichtwissens"
+      },
+      "es": {
+        "text": "El peso de no saber"
+      },
+      "pt": {
+        "text": "O peso de não saber"
+      },
+      "ar": {
+        "text": "ثقل عدم المعرفة"
+      },
+      "hi": {
+        "text": "न जानने का भार"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-12.description": {
+    "strings": {
+      "en": {
+        "text": "Why it still bothers you. Why you can't let it go. The confusion itself is returnable."
+      },
+      "zh": {
+        "text": "为什么它还在困扰你。为什么你就是放不下。连这份困惑本身也是可以归还的。"
+      },
+      "ja": {
+        "text": "なぜまだ気になるのか。なぜ手放せないのか。その混乱自体も返すことができます。"
+      },
+      "ko": {
+        "text": "왜 아직도 마음에 걸리는지. 왜 놓지 못하는지. 그 혼란 자체도 돌려드릴 수 있습니다."
+      },
+      "fr": {
+        "text": "Pourquoi cela vous dérange encore. Pourquoi vous n’arrivez pas à lâcher. La confusion elle-même peut être rendue."
+      },
+      "de": {
+        "text": "Warum es dich noch stört. Warum du es nicht loslassen kannst. Auch die Verwirrung selbst kann zurückgegeben werden."
+      },
+      "es": {
+        "text": "Por qué todavía te molesta. Por qué no puedes soltarlo. La confusión misma también se puede devolver."
+      },
+      "pt": {
+        "text": "Por que isso ainda incomoda você. Por que você não consegue soltar. A própria confusão também pode ser devolvida."
+      },
+      "ar": {
+        "text": "لماذا لا يزال يزعجك. لماذا لا تستطيع تركه. الارتباك نفسه قابل للإرجاع."
+      },
+      "hi": {
+        "text": "यह अभी भी क्यों परेशान करता है। आप इसे छोड़ क्यों नहीं पा रहे। उलझन भी लौटाई जा सकती है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-12.note": {
+    "strings": {
+      "en": {
+        "text": "You don't have to understand something to release it."
+      },
+      "zh": {
+        "text": "你不需要先理解一件事，才能把它放下。"
+      },
+      "ja": {
+        "text": "理解できていなくても、手放すことはできます。"
+      },
+      "ko": {
+        "text": "이해하지 못해도 내려놓을 수 있습니다."
+      },
+      "fr": {
+        "text": "Vous n’avez pas besoin de comprendre quelque chose pour le relâcher."
+      },
+      "de": {
+        "text": "Du musst etwas nicht verstehen, um es loszulassen."
+      },
+      "es": {
+        "text": "No necesitas entender algo para liberarlo."
+      },
+      "pt": {
+        "text": "Você não precisa entender algo para liberá-lo."
+      },
+      "ar": {
+        "text": "لا تحتاج إلى فهم شيء كي تطلقه."
+      },
+      "hi": {
+        "text": "किसी चीज़ को छोड़ने के लिए उसे समझना ज़रूरी नहीं है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-12.example": {
+    "strings": {
+      "en": {
+        "text": "\"I shouldn't still be upset about this. It was years ago. I've talked about it. It's still there and I don't know why.\""
+      },
+      "zh": {
+        "text": "“我不该还在为这件事难受。那已经是很多年前了。我也谈过很多次。可它还是在，我不知道为什么。”"
+      },
+      "ja": {
+        "text": "「もうこんなことで傷ついているべきじゃない。何年も前のことだし、何度も話した。それでもまだ残っていて、なぜなのか分からない。」"
+      },
+      "ko": {
+        "text": "“이 일로 아직 화가 나 있으면 안 될 것 같아요. 몇 년 전 일이에요. 이야기해 보기도 했어요. 그런데 여전히 남아 있고 왜 그런지 모르겠어요.”"
+      },
+      "fr": {
+        "text": "« Je ne devrais pas encore être bouleversé par ça. C’était il y a des années. J’en ai parlé. C’est toujours là et je ne sais pas pourquoi. »"
+      },
+      "de": {
+        "text": "„Ich sollte darüber nicht mehr aufgewühlt sein. Es ist Jahre her. Ich habe darüber gesprochen. Es ist immer noch da und ich weiß nicht warum.“"
+      },
+      "es": {
+        "text": "«No debería seguir alterándome por esto. Fue hace años. He hablado de ello. Sigue ahí y no sé por qué.»"
+      },
+      "pt": {
+        "text": "“Eu não deveria ainda estar chateado com isso. Foi há anos. Já falei sobre isso. Ainda está aqui e eu não sei por quê.”"
+      },
+      "ar": {
+        "text": "«لا ينبغي أن أظل منزعجًا من هذا. كان ذلك قبل سنوات. تحدثت عنه. لكنه ما زال موجودًا ولا أعرف لماذا.»"
+      },
+      "hi": {
+        "text": "“मुझे अब भी इस बात से दुखी नहीं होना चाहिए। यह सालों पहले हुआ था। मैंने इसके बारे में बात भी की है। फिर भी यह भीतर है और मुझे नहीं पता क्यों।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-13.title": {
+    "strings": {
+      "en": {
+        "text": "The Hook That Still Lands"
+      },
+      "zh": {
+        "text": "仍然会勾住你的那个钩子"
+      },
+      "ja": {
+        "text": "今も引っかかるフック"
+      },
+      "ko": {
+        "text": "아직도 걸리는 갈고리"
+      },
+      "fr": {
+        "text": "L’hameçon qui accroche encore"
+      },
+      "de": {
+        "text": "Der Haken, der immer noch greift"
+      },
+      "es": {
+        "text": "El gancho que todavía engancha"
+      },
+      "pt": {
+        "text": "O gancho que ainda pega"
+      },
+      "ar": {
+        "text": "الخطاف الذي ما زال يعلق"
+      },
+      "hi": {
+        "text": "वह काँटा जो अब भी अटक जाता है"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-13.description": {
+    "strings": {
+      "en": {
+        "text": "The specific thing that still catches you when it happens. Return the hook, not the story. They are separable."
+      },
+      "zh": {
+        "text": "那件每次发生时仍然会把你勾住的具体东西。归还钩子，不是故事。两者可以分开。"
+      },
+      "ja": {
+        "text": "起こるたびに今もあなたを引っかける、その具体的なもの。物語ではなく、フックそのものを返してください。二つは分けられます。"
+      },
+      "ko": {
+        "text": "일어날 때마다 여전히 당신을 붙잡는 바로 그 요소. 이야기가 아니라 갈고리를 돌려드리세요. 둘은 분리할 수 있습니다."
+      },
+      "fr": {
+        "text": "La chose précise qui vous attrape encore lorsqu’elle se produit. Rendez l’hameçon, pas l’histoire. Les deux peuvent être séparés."
+      },
+      "de": {
+        "text": "Das konkrete Etwas, das dich immer noch erwischt, wenn es passiert. Gib den Haken zurück, nicht die Geschichte. Sie lassen sich trennen."
+      },
+      "es": {
+        "text": "La cosa específica que todavía te atrapa cuando sucede. Devuelve el gancho, no la historia. Se pueden separar."
+      },
+      "pt": {
+        "text": "A coisa específica que ainda prende você quando acontece. Devolva o gancho, não a história. Eles podem ser separados."
+      },
+      "ar": {
+        "text": "الشيء المحدد الذي ما زال يمسك بك عندما يحدث. أعد الخطاف، لا القصة. يمكن فصلهما."
+      },
+      "hi": {
+        "text": "वह खास चीज़ जो हर बार होने पर आपको पकड़ लेती है। कहानी नहीं, काँटा लौटाइए। दोनों अलग किए जा सकते हैं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-13.note": {
+    "strings": {
+      "en": {
+        "text": "The story explains the hook. The hook is what's causing the pain."
+      },
+      "zh": {
+        "text": "故事解释了钩子是怎么来的。真正造成痛苦的是那个钩子。"
+      },
+      "ja": {
+        "text": "物語はフックの由来を説明します。痛みを起こしているのはフックです。"
+      },
+      "ko": {
+        "text": "이야기는 갈고리가 생긴 이유를 설명합니다. 아프게 하는 것은 갈고리입니다."
+      },
+      "fr": {
+        "text": "L’histoire explique l’hameçon. L’hameçon est ce qui cause la douleur."
+      },
+      "de": {
+        "text": "Die Geschichte erklärt den Haken. Der Haken verursacht den Schmerz."
+      },
+      "es": {
+        "text": "La historia explica el gancho. El gancho es lo que está causando el dolor."
+      },
+      "pt": {
+        "text": "A história explica o gancho. O gancho é o que causa a dor."
+      },
+      "ar": {
+        "text": "القصة تفسر الخطاف. والخطاف هو ما يسبب الألم."
+      },
+      "hi": {
+        "text": "कहानी बताती है काँटा कहाँ से आया। दर्द काँटा दे रहा है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-13.example": {
+    "strings": {
+      "en": {
+        "text": "\"I'm fine until someone uses a specific tone — dismissive, like I'm wasting their time — and then I'm not fine at all. Every time.\""
+      },
+      "zh": {
+        "text": "“我都好好的，直到有人用某种特定语气——那种不耐烦、像我在浪费他们时间的语气——然后我一下子就不好了。每次都是。”"
+      },
+      "ja": {
+        "text": "「私は平気なのに、ある特定の口調を使われるとだめになります——私が相手の時間を無駄にしているみたいな、突き放す口調です。毎回そうです。」"
+      },
+      "ko": {
+        "text": "“특정한 말투를 누가 쓰기 전까진 괜찮아요 — 제가 시간을 낭비하고 있다는 듯한, 무시하는 말투요 — 그러면 바로 괜찮지 않게 됩니다. 매번 그래요.”"
+      },
+      "fr": {
+        "text": "« Je vais bien jusqu’à ce que quelqu’un utilise un certain ton — méprisant, comme si je lui faisais perdre son temps — et alors je ne vais plus bien du tout. À chaque fois. »"
+      },
+      "de": {
+        "text": "„Mir geht es gut, bis jemand einen bestimmten Ton benutzt — abweisend, als würde ich ihre Zeit verschwenden — und dann geht es mir überhaupt nicht mehr gut. Jedes Mal.“"
+      },
+      "es": {
+        "text": "«Estoy bien hasta que alguien usa cierto tono — despectivo, como si estuviera haciéndole perder el tiempo — y entonces dejo de estar bien por completo. Cada vez.»"
+      },
+      "pt": {
+        "text": "“Eu estou bem até alguém usar um certo tom — desdenhoso, como se eu estivesse desperdiçando o tempo deles — e então eu deixo de estar bem. Toda vez.”"
+      },
+      "ar": {
+        "text": "«أكون بخير إلى أن يستخدم أحدهم نبرة معينة — نبرة متعالية أو رافضة، كأنني أضيع وقته — وعندها لا أعود بخير إطلاقًا. في كل مرة.»"
+      },
+      "hi": {
+        "text": "“मैं ठीक रहता हूँ जब तक कोई खास लहजा इस्तेमाल नहीं करता — ऐसा उपेक्षापूर्ण जैसे मैं उनका समय बर्बाद कर रहा हूँ — और फिर मैं बिल्कुल ठीक नहीं रहता। हर बार।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-14.title": {
+    "strings": {
+      "en": {
+        "text": "Forgiveness You Cannot Reach"
+      },
+      "zh": {
+        "text": "你暂时到达不了的原谅"
+      },
+      "ja": {
+        "text": "まだ届かない赦し"
+      },
+      "ko": {
+        "text": "닿을 수 없는 용서"
+      },
+      "fr": {
+        "text": "Le pardon que vous n’arrivez pas à atteindre"
+      },
+      "de": {
+        "text": "Vergebung, die du nicht erreichen kannst"
+      },
+      "es": {
+        "text": "El perdón al que no puedes llegar"
+      },
+      "pt": {
+        "text": "O perdão que você não consegue alcançar"
+      },
+      "ar": {
+        "text": "مسامحة لا تستطيع الوصول إليها"
+      },
+      "hi": {
+        "text": "वह क्षमा जहाँ तक आप पहुँच नहीं पा रहे"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-14.description": {
+    "strings": {
+      "en": {
+        "text": "Not forced forgiveness. Just the impossibility of it right now."
+      },
+      "zh": {
+        "text": "不是强迫自己原谅。只是承认此刻你确实做不到。"
+      },
+      "ja": {
+        "text": "無理やり赦すことではありません。ただ、今はできないという事実。"
+      },
+      "ko": {
+        "text": "억지로 하는 용서가 아닙니다. 지금은 불가능하다는 사실만."
+      },
+      "fr": {
+        "text": "Pas un pardon forcé. Juste l’impossibilité d’y parvenir maintenant."
+      },
+      "de": {
+        "text": "Keine erzwungene Vergebung. Nur die Tatsache, dass sie gerade nicht möglich ist."
+      },
+      "es": {
+        "text": "No un perdón forzado. Solo la imposibilidad de alcanzarlo ahora mismo."
+      },
+      "pt": {
+        "text": "Não perdão forçado. Apenas a impossibilidade dele agora."
+      },
+      "ar": {
+        "text": "ليست مسامحة قسرية. فقط استحالة الوصول إليها الآن."
+      },
+      "hi": {
+        "text": "ज़बरदस्ती की क्षमा नहीं। बस यह कि अभी वह संभव नहीं है।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-14.note": {
+    "strings": {
+      "en": {
+        "text": "You are not being asked to forgive. Return the thing that's preventing it."
+      },
+      "zh": {
+        "text": "你并没有被要求现在就原谅。把那个阻止你原谅的东西归还出去。"
+      },
+      "ja": {
+        "text": "今すぐ赦せと言われているわけではありません。赦しを妨げているものを返してください。"
+      },
+      "ko": {
+        "text": "지금 용서하라는 요구를 받는 것이 아닙니다. 그것을 막고 있는 것을 돌려드리세요."
+      },
+      "fr": {
+        "text": "On ne vous demande pas de pardonner. Rendez ce qui vous en empêche."
+      },
+      "de": {
+        "text": "Du wirst nicht aufgefordert zu vergeben. Gib das zurück, was dich daran hindert."
+      },
+      "es": {
+        "text": "No se te está pidiendo que perdones. Devuelve aquello que lo está impidiendo."
+      },
+      "pt": {
+        "text": "Você não está sendo solicitado a perdoar. Devolva aquilo que está impedindo."
+      },
+      "ar": {
+        "text": "لا يُطلب منك أن تسامح. أعد الشيء الذي يمنعك."
+      },
+      "hi": {
+        "text": "आपसे अभी क्षमा करने को नहीं कहा जा रहा। जो चीज़ उसे रोक रही है, उसे लौटाइए।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-14.example": {
+    "strings": {
+      "en": {
+        "text": "\"I know I'm supposed to forgive. Every time I get close something in me refuses. I'm tired of feeling like that makes me the problem.\""
+      },
+      "zh": {
+        "text": "“我知道自己应该原谅。可每次我快要靠近时，里面总有某个部分拒绝。我已经厌倦了那种好像这就说明问题在我身上的感觉。”"
+      },
+      "ja": {
+        "text": "「赦すべきなのは分かっています。でも、近づくたびに自分の中の何かが拒みます。それで『問題は自分にある』みたいに感じることに、もう疲れました。」"
+      },
+      "ko": {
+        "text": "“용서해야 한다는 건 알아요. 가까이 갈 때마다 제 안의 무언가가 거부합니다. 그게 마치 제가 문제인 것처럼 느끼게 하는 것에 지쳤어요.”"
+      },
+      "fr": {
+        "text": "« Je sais que je suis censé pardonner. Chaque fois que je m’en approche, quelque chose en moi refuse. Je suis fatigué d’avoir l’impression que cela fait de moi le problème. »"
+      },
+      "de": {
+        "text": "„Ich weiß, dass ich vergeben soll. Jedes Mal, wenn ich mich dem nähere, weigert sich etwas in mir. Ich bin müde davon, dass es sich so anfühlt, als würde das mich zum Problem machen.“"
+      },
+      "es": {
+        "text": "«Sé que se supone que debo perdonar. Cada vez que me acerco, algo dentro de mí se niega. Estoy cansado de sentir que eso hace que yo sea el problema.»"
+      },
+      "pt": {
+        "text": "“Eu sei que deveria perdoar. Toda vez que chego perto, algo em mim se recusa. Estou cansado de sentir que isso faz de mim o problema.”"
+      },
+      "ar": {
+        "text": "«أعرف أنني من المفترض أن أسامح. كلما اقتربت، يرفض شيء بداخلي. تعبت من الشعور بأن هذا يجعلني أنا المشكلة.»"
+      },
+      "hi": {
+        "text": "“मुझे पता है कि मुझे क्षमा करना चाहिए। हर बार जब उसके करीब जाता हूँ, मेरे भीतर कुछ मना कर देता है। मैं इस एहसास से थक गया हूँ कि जैसे इससे समस्या मैं ही बन जाता हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-15.title": {
+    "strings": {
+      "en": {
+        "text": "Anything That Arrives in Awareness"
+      },
+      "zh": {
+        "text": "任何进入意识的东西"
+      },
+      "ja": {
+        "text": "意識に現れるものすべて"
+      },
+      "ko": {
+        "text": "의식에 도착하는 모든 것"
+      },
+      "fr": {
+        "text": "Tout ce qui arrive à la conscience"
+      },
+      "de": {
+        "text": "Alles, was ins Bewusstsein kommt"
+      },
+      "es": {
+        "text": "Cualquier cosa que llegue a tu conciencia"
+      },
+      "pt": {
+        "text": "Qualquer coisa que chegue à consciência"
+      },
+      "ar": {
+        "text": "أي شيء يصل إلى الوعي"
+      },
+      "hi": {
+        "text": "जो कुछ भी जागरूकता में आए"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-15.description": {
+    "strings": {
+      "en": {
+        "text": "The catch-all. If it arrives and feels like something — return it. You do not need to find it on a list."
+      },
+      "zh": {
+        "text": "兜底项。只要它出现了，而且感觉像是某种东西——就把它归还出去。你不需要先在清单上找到它。"
+      },
+      "ja": {
+        "text": "どれにも当てはまらないときの受け皿。何かが現れて、『何かある』と感じたら、返してください。リストの中に名前を見つける必要はありません。"
+      },
+      "ko": {
+        "text": "어디에도 맞지 않을 때의 포괄 항목입니다. 무언가가 도착했고 ‘뭔가 있다’고 느껴지면 돌려드리세요. 목록에서 이름을 찾을 필요는 없습니다."
+      },
+      "fr": {
+        "text": "Le fourre-tout. Si quelque chose arrive et semble être quelque chose — rendez-le. Vous n’avez pas besoin de le trouver dans une liste."
+      },
+      "de": {
+        "text": "Der Auffangpunkt für alles andere. Wenn etwas auftaucht und sich nach etwas anfühlt — gib es zurück. Du musst es nicht auf einer Liste finden."
+      },
+      "es": {
+        "text": "El recurso para todo lo demás. Si llega y se siente como algo — devuélvelo. No necesitas encontrarlo en una lista."
+      },
+      "pt": {
+        "text": "O recurso para tudo o mais. Se chega e parece ser alguma coisa — devolva. Você não precisa encontrá-la numa lista."
+      },
+      "ar": {
+        "text": "الخيار الجامع لكل ما لا يندرج تحت غيره. إذا وصل شيء وشعرت أنه شيء ما — فأعده. لا تحتاج إلى العثور عليه في قائمة."
+      },
+      "hi": {
+        "text": "सबके लिए खुला विकल्प। अगर कुछ आता है और कुछ-सा महसूस होता है — उसे लौटा दें। उसे सूची में ढूँढना ज़रूरी नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-15.note": {
+    "strings": {
+      "en": {
+        "text": "The list is training wheels. The practice is: \"Here. Hold this.\""
+      },
+      "zh": {
+        "text": "这张清单只是辅助轮。真正的练习是：“给你。请替我拿着。”"
+      },
+      "ja": {
+        "text": "このリストは補助輪です。実際の練習は、「ここに置きます。どうか預かってください。」"
+      },
+      "ko": {
+        "text": "목록은 보조 바퀴일 뿐입니다. 실제 연습은 이것입니다. “여기 있습니다. 맡아 주세요.”"
+      },
+      "fr": {
+        "text": "La liste est une roue stabilisatrice. La pratique, c’est : « Tiens. Garde ceci. »"
+      },
+      "de": {
+        "text": "Die Liste sind Stützräder. Die Übung lautet: „Hier. Halte das.“"
+      },
+      "es": {
+        "text": "La lista son rueditas de apoyo. La práctica es: «Aquí. Sostén esto.»"
+      },
+      "pt": {
+        "text": "A lista são rodinhas de apoio. A prática é: “Aqui. Segure isto.”"
+      },
+      "ar": {
+        "text": "القائمة مثل عجلات التدريب. الممارسة هي: «ها هو. احمله عني.»"
+      },
+      "hi": {
+        "text": "सूची सहायक पहिए हैं। अभ्यास है: “यह रहा। इसे थाम लीजिए।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.menu.item-15.example": {
+    "strings": {
+      "en": {
+        "text": "\"I don't know what this is or what to call it. I just know something arrived and I want to put it down somewhere.\""
+      },
+      "zh": {
+        "text": "“我不知道这是什么，也不知道该怎么称呼它。我只知道有某样东西出现了，而我想把它放到一个地方。”"
+      },
+      "ja": {
+        "text": "「これが何なのか、何と呼べばいいのか分かりません。ただ、何かが現れたことだけは分かっていて、それをどこかに置きたいんです。」"
+      },
+      "ko": {
+        "text": "“이게 무엇인지도, 뭐라고 불러야 할지도 모르겠습니다. 다만 무언가 도착했다는 건 알고 있고, 그것을 어딘가에 내려놓고 싶습니다.”"
+      },
+      "fr": {
+        "text": "« Je ne sais pas ce que c’est ni comment l’appeler. Je sais seulement que quelque chose est arrivé et que je veux le déposer quelque part. »"
+      },
+      "de": {
+        "text": "„Ich weiß nicht, was das ist oder wie ich es nennen soll. Ich weiß nur, dass etwas aufgetaucht ist und ich es irgendwo ablegen möchte.“"
+      },
+      "es": {
+        "text": "«No sé qué es esto ni cómo llamarlo. Solo sé que algo llegó y quiero dejarlo en algún lugar.»"
+      },
+      "pt": {
+        "text": "“Eu não sei o que é isso nem como chamar. Só sei que algo chegou e quero colocar isso em algum lugar.”"
+      },
+      "ar": {
+        "text": "«لا أعرف ما هذا ولا ماذا أسميه. أعرف فقط أن شيئًا وصل، وأريد أن أضعه في مكان ما.»"
+      },
+      "hi": {
+        "text": "“मुझे नहीं पता यह क्या है या इसे क्या नाम दूँ। बस इतना जानता हूँ कि कुछ आया है और मैं उसे कहीं रख देना चाहता हूँ।”"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.instructions.label": {
+    "strings": {
+      "en": {
+        "text": "Instructions for Use"
+      },
+      "zh": {
+        "text": "使用说明"
+      },
+      "ja": {
+        "text": "使い方"
+      },
+      "ko": {
+        "text": "사용 방법"
+      },
+      "fr": {
+        "text": "Mode d’emploi"
+      },
+      "de": {
+        "text": "Anleitung"
+      },
+      "es": {
+        "text": "Instrucciones de uso"
+      },
+      "pt": {
+        "text": "Instruções de uso"
+      },
+      "ar": {
+        "text": "طريقة الاستخدام"
+      },
+      "hi": {
+        "text": "उपयोग के निर्देश"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.instructions.warning": {
+    "strings": {
+      "en": {
+        "text": "Do not sit down and methodically return all fifteen."
+      },
+      "zh": {
+        "text": "不要坐下来按顺序把十五项全部逐一归还。"
+      },
+      "ja": {
+        "text": "十五個すべてを順番に、機械的に返そうとしないでください。"
+      },
+      "ko": {
+        "text": "열다섯 가지를 모두 순서대로 하나씩 돌려드리려고 앉지 마세요."
+      },
+      "fr": {
+        "text": "Ne vous asseyez pas pour rendre méthodiquement les quinze éléments."
+      },
+      "de": {
+        "text": "Setz dich nicht hin und gib methodisch alle fünfzehn Punkte zurück."
+      },
+      "es": {
+        "text": "No te sientes a devolver metódicamente las quince cosas."
+      },
+      "pt": {
+        "text": "Não se sente para devolver metodicamente os quinze itens."
+      },
+      "ar": {
+        "text": "لا تجلس لتعيد البنود الخمسة عشر كلها بصورة منهجية."
+      },
+      "hi": {
+        "text": "बैठकर सभी पंद्रह चीज़ें क्रम से और विधिपूर्वक मत लौटाइए।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.instructions.warning-tail": {
+    "strings": {
+      "en": {
+        "text": " That is filing, not releasing."
+      },
+      "zh": {
+        "text": "那是在归档，不是在释放。"
+      },
+      "ja": {
+        "text": "それは整理であって、解放ではありません。"
+      },
+      "ko": {
+        "text": "그건 정리하는 것이지, 놓아주는 것이 아닙니다."
+      },
+      "fr": {
+        "text": "Cela, c’est classer, pas relâcher."
+      },
+      "de": {
+        "text": "Das ist Ablegen, nicht Loslassen."
+      },
+      "es": {
+        "text": "Eso es archivar, no liberar."
+      },
+      "pt": {
+        "text": "Isso é arquivar, não liberar."
+      },
+      "ar": {
+        "text": "هذا ترتيب للملفات، لا تحرير."
+      },
+      "hi": {
+        "text": "वह फ़ाइलिंग है, मुक्ति नहीं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.instructions.body": {
+    "strings": {
+      "en": {
+        "text": "Keep this somewhere you can find it. When something arrives — a weight, a memory, a doubt — find the category that fits, return that one thing, and go back to living. Conditions will arise again. That's not failure. It happens in layers, over time, as things surface."
+      },
+      "zh": {
+        "text": "把这份指南放在一个你找得到的地方。当有东西出现——一份重量、一段记忆、一个怀疑——找到最符合的类别，只归还那一件事，然后继续生活。条件还会再次出现。这不是失败。事情会分层发生，随着时间过去，一层层浮现。"
+      },
+      "ja": {
+        "text": "このガイドは、いつでも見つけられる場所に置いてください。何かが現れたら——重さ、記憶、疑い——今の自分に合う項目を見つけ、その一つだけを返して、また生活に戻ってください。条件はまた現れます。それは失敗ではありません。物事は時間とともに、層になって浮かび上がってきます。"
+      },
+      "ko": {
+        "text": "이 안내서를 다시 찾을 수 있는 곳에 두세요. 무언가가 도착하면 — 무게, 기억, 의심 — 지금 맞는 항목을 찾아 그 한 가지만 돌려드리고 다시 살아가세요. 조건은 다시 생길 것입니다. 그건 실패가 아닙니다. 시간이 지나면서 층층이 표면으로 올라오는 것입니다."
+      },
+      "fr": {
+        "text": "Gardez ceci quelque part où vous pourrez le retrouver. Quand quelque chose arrive — un poids, un souvenir, un doute — trouvez la catégorie qui correspond, rendez cette seule chose, puis retournez vivre. Les conditions reviendront. Ce n’est pas un échec. Cela se produit par couches, avec le temps, à mesure que les choses remontent."
+      },
+      "de": {
+        "text": "Bewahre diese Anleitung an einem Ort auf, an dem du sie wiederfindest. Wenn etwas auftaucht — ein Gewicht, eine Erinnerung, ein Zweifel — finde die passende Kategorie, gib genau diese eine Sache zurück und geh wieder leben. Bedingungen werden erneut auftauchen. Das ist kein Versagen. Es geschieht schichtweise, mit der Zeit, während Dinge an die Oberfläche kommen."
+      },
+      "es": {
+        "text": "Guarda esto en algún lugar donde puedas encontrarlo. Cuando llegue algo — un peso, un recuerdo, una duda — encuentra la categoría que encaje, devuelve esa única cosa y vuelve a vivir. Las condiciones volverán a aparecer. Eso no es un fracaso. Sucede por capas, con el tiempo, a medida que las cosas salen a la superficie."
+      },
+      "pt": {
+        "text": "Guarde isto em algum lugar onde consiga encontrar. Quando algo chegar — um peso, uma memória, uma dúvida — encontre a categoria que encaixa, devolva essa única coisa e volte a viver. As condições vão surgir de novo. Isso não é fracasso. Acontece em camadas, com o tempo, à medida que as coisas vêm à superfície."
+      },
+      "ar": {
+        "text": "احتفظ بهذا في مكان تستطيع العثور عليه. عندما يصل شيء — ثقل، ذكرى، شك — ابحث عن الفئة التي تناسبه، وأعد ذلك الشيء الواحد، ثم عد إلى حياتك. ستظهر الظروف مرة أخرى. هذا ليس فشلًا. يحدث الأمر في طبقات، مع الوقت، بينما تطفو الأشياء إلى السطح."
+      },
+      "hi": {
+        "text": "इसे ऐसी जगह रखें जहाँ आप फिर पा सकें। जब कुछ आए — कोई भार, याद, संदेह — जो श्रेणी अभी ठीक बैठती है उसे खोजें, केवल वही एक चीज़ लौटाएँ, और फिर जीवन में वापस जाएँ। परिस्थितियाँ फिर आएँगी। यह असफलता नहीं है। चीज़ें समय के साथ परतों में ऊपर आती हैं।"
+      }
+    }
+  },
+  "pages.burden-release-guide.recovered.closing.body": {
+    "strings": {
+      "en": {
+        "text": "This guide came from a walk — years of discovering, through lived experience, what actually moves weight. The full walk is documented elsewhere on this site if you want to understand where this came from."
+      },
+      "zh": {
+        "text": "这份指南来自一段走过的路——多年通过亲身经历去发现，什么真的能让重量移动。如果你想理解它从哪里来，这段完整的路在本站其他地方有记录。"
+      },
+      "ja": {
+        "text": "このガイドは、一つの歩みから生まれました——何が本当に重さを動かすのかを、長い年月の実体験を通して見つけてきた歩みです。これがどこから来たのか知りたいなら、その歩み全体はこのサイトの別の場所に記録されています。"
+      },
+      "ko": {
+        "text": "이 안내서는 한 번의 걸음에서 나왔습니다 — 무엇이 실제로 무게를 움직이는지 삶으로 수년간 발견해 온 걸음입니다. 이게 어디서 왔는지 이해하고 싶다면, 그 전체 여정은 이 사이트의 다른 곳에 기록되어 있습니다."
+      },
+      "fr": {
+        "text": "Ce guide est né d’une marche — des années à découvrir, par l’expérience vécue, ce qui fait réellement bouger le poids. La marche complète est documentée ailleurs sur ce site si vous voulez comprendre d’où cela vient."
+      },
+      "de": {
+        "text": "Dieser Leitfaden entstand aus einem Weg — aus Jahren, in denen durch gelebte Erfahrung entdeckt wurde, was Gewicht tatsächlich in Bewegung bringt. Der ganze Weg ist an anderer Stelle auf dieser Seite dokumentiert, wenn du verstehen möchtest, woher das hier kommt."
+      },
+      "es": {
+        "text": "Esta guía nació de una caminata — años de descubrir, mediante la experiencia vivida, qué es lo que realmente mueve el peso. La caminata completa está documentada en otra parte de este sitio si quieres entender de dónde vino esto."
+      },
+      "pt": {
+        "text": "Este guia veio de uma caminhada — anos descobrindo, pela experiência vivida, o que realmente move o peso. A caminhada inteira está documentada em outro lugar deste site, caso você queira entender de onde isso veio."
+      },
+      "ar": {
+        "text": "جاء هذا الدليل من مسيرة — سنوات من اكتشاف، عبر التجربة المعيشة، ما الذي يحرك الثقل فعلًا. المسيرة كاملة موثقة في مكان آخر على هذا الموقع إذا أردت أن تفهم من أين جاء هذا."
+      },
+      "hi": {
+        "text": "यह मार्गदर्शिका एक चलने की यात्रा से आई — वर्षों तक जीए हुए अनुभव से यह खोजते हुए कि वास्तव में क्या वजन को हिलाता है। यदि आप समझना चाहते हैं कि यह कहाँ से आया, तो वह पूरी यात्रा इस साइट पर कहीं और दर्ज है।"
       }
     }
   }

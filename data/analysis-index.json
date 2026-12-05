@@ -59775,9 +59775,7 @@
     },
     "pages.burden-release-guide.body.div006.p001.text001": {
       "key": "pages.burden-release-guide.body.div006.p001.text001",
-      "usedIn": [
-        "pages/burden-release-guide.html"
-      ],
+      "usedIn": [],
       "inManifest": true,
       "langs": [
         "ar",
@@ -59795,9 +59793,7 @@
     },
     "pages.burden-release-guide.body.div006.p002.text001": {
       "key": "pages.burden-release-guide.body.div006.p002.text001",
-      "usedIn": [
-        "pages/burden-release-guide.html"
-      ],
+      "usedIn": [],
       "inManifest": true,
       "langs": [
         "ar",
@@ -59815,9 +59811,7 @@
     },
     "pages.burden-release-guide.body.div006.p003.text001": {
       "key": "pages.burden-release-guide.body.div006.p003.text001",
-      "usedIn": [
-        "pages/burden-release-guide.html"
-      ],
+      "usedIn": [],
       "inManifest": true,
       "langs": [
         "ar",
@@ -59835,9 +59829,7 @@
     },
     "pages.burden-release-guide.body.div006.div002.a001.text001": {
       "key": "pages.burden-release-guide.body.div006.div002.a001.text001",
-      "usedIn": [
-        "pages/burden-release-guide.html"
-      ],
+      "usedIn": [],
       "inManifest": true,
       "langs": [
         "ar",
@@ -59855,9 +59847,7 @@
     },
     "pages.burden-release-guide.body.div006.div002.a002.text001": {
       "key": "pages.burden-release-guide.body.div006.div002.a002.text001",
-      "usedIn": [
-        "pages/burden-release-guide.html"
-      ],
+      "usedIn": [],
       "inManifest": true,
       "langs": [
         "ar",
@@ -59875,6 +59865,42 @@
     },
     "pages.burden-release-guide.body.div006.div002.a003.text001": {
       "key": "pages.burden-release-guide.body.div006.div002.a003.text001",
+      "usedIn": [],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.body.div006.p004.text001": {
+      "key": "pages.burden-release-guide.body.div006.p004.text001",
+      "usedIn": [],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.label": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.label",
       "usedIn": [
         "pages/burden-release-guide.html"
       ],
@@ -59893,8 +59919,1448 @@
       ],
       "missingLangs": []
     },
-    "pages.burden-release-guide.body.div006.p004.text001": {
-      "key": "pages.burden-release-guide.body.div006.p004.text001",
+    "pages.burden-release-guide.recovered.return-phrase.prefix": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.prefix",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.blank": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.blank",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.suffix": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.suffix",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.example-01": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.example-01",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.example-02": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.example-02",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.example-03": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.example-03",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.return-phrase.example-04": {
+      "key": "pages.burden-release-guide.recovered.return-phrase.example-04",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.label": {
+      "key": "pages.burden-release-guide.recovered.menu.label",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-01.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-01.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-01.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-01.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-01.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-01.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-01.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-01.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-02.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-02.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-02.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-02.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-02.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-02.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-02.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-02.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-03.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-03.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-03.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-03.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-03.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-03.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-03.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-03.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-04.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-04.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-04.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-04.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-04.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-04.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-04.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-04.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-05.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-05.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-05.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-05.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-05.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-05.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-05.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-05.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-06.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-06.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-06.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-06.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-06.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-06.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-06.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-06.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-07.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-07.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-07.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-07.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-07.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-07.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-07.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-07.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-08.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-08.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-08.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-08.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-08.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-08.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-08.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-08.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-09.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-09.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-09.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-09.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-09.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-09.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-09.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-09.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-10.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-10.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-10.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-10.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-10.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-10.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-10.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-10.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-11.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-11.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-11.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-11.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-11.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-11.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-11.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-11.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-12.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-12.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-12.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-12.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-12.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-12.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-12.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-12.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-13.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-13.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-13.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-13.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-13.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-13.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-13.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-13.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-14.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-14.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-14.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-14.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-14.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-14.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-14.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-14.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-15.title": {
+      "key": "pages.burden-release-guide.recovered.menu.item-15.title",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-15.description": {
+      "key": "pages.burden-release-guide.recovered.menu.item-15.description",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-15.note": {
+      "key": "pages.burden-release-guide.recovered.menu.item-15.note",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.menu.item-15.example": {
+      "key": "pages.burden-release-guide.recovered.menu.item-15.example",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.instructions.label": {
+      "key": "pages.burden-release-guide.recovered.instructions.label",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.instructions.warning": {
+      "key": "pages.burden-release-guide.recovered.instructions.warning",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.instructions.warning-tail": {
+      "key": "pages.burden-release-guide.recovered.instructions.warning-tail",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.instructions.body": {
+      "key": "pages.burden-release-guide.recovered.instructions.body",
+      "usedIn": [
+        "pages/burden-release-guide.html"
+      ],
+      "inManifest": true,
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ja",
+        "ko",
+        "pt",
+        "zh"
+      ],
+      "missingLangs": []
+    },
+    "pages.burden-release-guide.recovered.closing.body": {
+      "key": "pages.burden-release-guide.recovered.closing.body",
       "usedIn": [
         "pages/burden-release-guide.html"
       ],
@@ -694933,20 +696399,87 @@
         "pages.burden-release-guide.body.div004.p001.text001",
         "pages.burden-release-guide.body.div005.p001.strong001.text001",
         "pages.burden-release-guide.body.div005.p001.text001",
-        "pages.burden-release-guide.body.div006.div002.a001.text001",
-        "pages.burden-release-guide.body.div006.div002.a002.text001",
-        "pages.burden-release-guide.body.div006.div002.a003.text001",
-        "pages.burden-release-guide.body.div006.p001.text001",
-        "pages.burden-release-guide.body.div006.p002.text001",
-        "pages.burden-release-guide.body.div006.p003.text001",
-        "pages.burden-release-guide.body.div006.p004.text001",
         "pages.burden-release-guide.body.h1001.text001",
         "pages.burden-release-guide.body.p001.strong001.text001",
         "pages.burden-release-guide.body.p001.text001",
         "pages.burden-release-guide.body.p001.text002",
         "pages.burden-release-guide.body.p002.strong001.text001",
         "pages.burden-release-guide.body.p002.text001",
-        "pages.burden-release-guide.document-title"
+        "pages.burden-release-guide.document-title",
+        "pages.burden-release-guide.recovered.closing.body",
+        "pages.burden-release-guide.recovered.instructions.body",
+        "pages.burden-release-guide.recovered.instructions.label",
+        "pages.burden-release-guide.recovered.instructions.warning",
+        "pages.burden-release-guide.recovered.instructions.warning-tail",
+        "pages.burden-release-guide.recovered.menu.item-01.description",
+        "pages.burden-release-guide.recovered.menu.item-01.example",
+        "pages.burden-release-guide.recovered.menu.item-01.note",
+        "pages.burden-release-guide.recovered.menu.item-01.title",
+        "pages.burden-release-guide.recovered.menu.item-02.description",
+        "pages.burden-release-guide.recovered.menu.item-02.example",
+        "pages.burden-release-guide.recovered.menu.item-02.note",
+        "pages.burden-release-guide.recovered.menu.item-02.title",
+        "pages.burden-release-guide.recovered.menu.item-03.description",
+        "pages.burden-release-guide.recovered.menu.item-03.example",
+        "pages.burden-release-guide.recovered.menu.item-03.note",
+        "pages.burden-release-guide.recovered.menu.item-03.title",
+        "pages.burden-release-guide.recovered.menu.item-04.description",
+        "pages.burden-release-guide.recovered.menu.item-04.example",
+        "pages.burden-release-guide.recovered.menu.item-04.note",
+        "pages.burden-release-guide.recovered.menu.item-04.title",
+        "pages.burden-release-guide.recovered.menu.item-05.description",
+        "pages.burden-release-guide.recovered.menu.item-05.example",
+        "pages.burden-release-guide.recovered.menu.item-05.note",
+        "pages.burden-release-guide.recovered.menu.item-05.title",
+        "pages.burden-release-guide.recovered.menu.item-06.description",
+        "pages.burden-release-guide.recovered.menu.item-06.example",
+        "pages.burden-release-guide.recovered.menu.item-06.note",
+        "pages.burden-release-guide.recovered.menu.item-06.title",
+        "pages.burden-release-guide.recovered.menu.item-07.description",
+        "pages.burden-release-guide.recovered.menu.item-07.example",
+        "pages.burden-release-guide.recovered.menu.item-07.note",
+        "pages.burden-release-guide.recovered.menu.item-07.title",
+        "pages.burden-release-guide.recovered.menu.item-08.description",
+        "pages.burden-release-guide.recovered.menu.item-08.example",
+        "pages.burden-release-guide.recovered.menu.item-08.note",
+        "pages.burden-release-guide.recovered.menu.item-08.title",
+        "pages.burden-release-guide.recovered.menu.item-09.description",
+        "pages.burden-release-guide.recovered.menu.item-09.example",
+        "pages.burden-release-guide.recovered.menu.item-09.note",
+        "pages.burden-release-guide.recovered.menu.item-09.title",
+        "pages.burden-release-guide.recovered.menu.item-10.description",
+        "pages.burden-release-guide.recovered.menu.item-10.example",
+        "pages.burden-release-guide.recovered.menu.item-10.note",
+        "pages.burden-release-guide.recovered.menu.item-10.title",
+        "pages.burden-release-guide.recovered.menu.item-11.description",
+        "pages.burden-release-guide.recovered.menu.item-11.example",
+        "pages.burden-release-guide.recovered.menu.item-11.note",
+        "pages.burden-release-guide.recovered.menu.item-11.title",
+        "pages.burden-release-guide.recovered.menu.item-12.description",
+        "pages.burden-release-guide.recovered.menu.item-12.example",
+        "pages.burden-release-guide.recovered.menu.item-12.note",
+        "pages.burden-release-guide.recovered.menu.item-12.title",
+        "pages.burden-release-guide.recovered.menu.item-13.description",
+        "pages.burden-release-guide.recovered.menu.item-13.example",
+        "pages.burden-release-guide.recovered.menu.item-13.note",
+        "pages.burden-release-guide.recovered.menu.item-13.title",
+        "pages.burden-release-guide.recovered.menu.item-14.description",
+        "pages.burden-release-guide.recovered.menu.item-14.example",
+        "pages.burden-release-guide.recovered.menu.item-14.note",
+        "pages.burden-release-guide.recovered.menu.item-14.title",
+        "pages.burden-release-guide.recovered.menu.item-15.description",
+        "pages.burden-release-guide.recovered.menu.item-15.example",
+        "pages.burden-release-guide.recovered.menu.item-15.note",
+        "pages.burden-release-guide.recovered.menu.item-15.title",
+        "pages.burden-release-guide.recovered.menu.label",
+        "pages.burden-release-guide.recovered.return-phrase.blank",
+        "pages.burden-release-guide.recovered.return-phrase.example-01",
+        "pages.burden-release-guide.recovered.return-phrase.example-02",
+        "pages.burden-release-guide.recovered.return-phrase.example-03",
+        "pages.burden-release-guide.recovered.return-phrase.example-04",
+        "pages.burden-release-guide.recovered.return-phrase.label",
+        "pages.burden-release-guide.recovered.return-phrase.prefix",
+        "pages.burden-release-guide.recovered.return-phrase.suffix"
       ],
       "orphanKeys": [],
       "screenshots": {}
@@ -740105,8 +741638,8 @@
     }
   },
   "summary": {
-    "totalKeysInManifest": 45207,
-    "totalKeysUsed": 45044,
+    "totalKeysInManifest": 45281,
+    "totalKeysUsed": 45111,
     "orphanUsages": [],
     "unusedKeys": [
       "ai-orientation.heading.title",
@@ -740252,6 +741785,13 @@
       "liberation.heading.title",
       "living-blueprint.heading.title",
       "march-23-2026.heading.title",
+      "pages.burden-release-guide.body.div006.div002.a001.text001",
+      "pages.burden-release-guide.body.div006.div002.a002.text001",
+      "pages.burden-release-guide.body.div006.div002.a003.text001",
+      "pages.burden-release-guide.body.div006.p001.text001",
+      "pages.burden-release-guide.body.div006.p002.text001",
+      "pages.burden-release-guide.body.div006.p003.text001",
+      "pages.burden-release-guide.body.div006.p004.text001",
       "pages.recognizing-life-receiving-abundance.reader.arc-navigation",
       "pages.recognizing-life-receiving-abundance.reader.track-label",
       "pages.returning-scorpions-to-god.reader.arc-navigation",
