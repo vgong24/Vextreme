@@ -99,9 +99,9 @@ function mount(config){
       turns.push(cur);cur=null;
     }
     lines.forEach(function(line){
-      var speaker=line.match(/^\*\*(Victor|Vex|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?:\*\*\s*$/);
-      var headingSpeaker=line.match(/^#{2,4}\s+(Victor|Vex|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?\s*$/);
-      var boundarySpeaker=line.match(/^#{2,4}\s+(Archive boundary|Follow-up clarification)\s+[—–-]\s+(Victor|Vex|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?\s*$/);
+      var speaker=line.match(/^\*\*(Victor|Vex|Claude|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?:\*\*\s*$/);
+      var headingSpeaker=line.match(/^#{2,4}\s+(Victor|Vex|Claude|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?\s*$/);
+      var boundarySpeaker=line.match(/^#{2,4}\s+(Archive boundary|Follow-up clarification)\s+[—–-]\s+(Victor|Vex|Claude|User|Assistant)(?:\s+\(([^)]+)\)|\s+·\s+(.+?))?\s*$/);
       if(boundarySpeaker){pushTurn();cur={speaker:boundarySpeaker[2],role:boundarySpeaker[3]||boundarySpeaker[4]||null,lines:['### '+boundarySpeaker[1]]};}
       else if(speaker||headingSpeaker){
         pushTurn();
@@ -115,7 +115,7 @@ function mount(config){
     var out=[];
     if(pre.some(function(x){return x.trim();}))out.push(renderBlocks(pre));
     turns.forEach(function(turn){
-      var canonicalSpeaker=turn.speaker==='User'?'Victor':(turn.speaker==='Assistant'?'Vex':turn.speaker);
+      var canonicalSpeaker=turn.speaker==='User'?'Victor':((turn.speaker==='Assistant'||turn.speaker==='Claude')?'Vex':turn.speaker);
       var speakerClass=canonicalSpeaker.toLowerCase(),raw=turn.lines.join('\n').trim(),content;
       if(canonicalSpeaker==='Vex'&&/^\[EMPTY VISIBLE ASSISTANT RESPONSE/.test(raw)){
         content='<div class="'+cls('silence')+'" data-reader-component="intentional-silence"><div class="'+cls('silence-space')+'" aria-hidden="true"></div><div class="'+cls('archive-note')+'">'+esc(raw)+'</div></div>';
@@ -135,7 +135,7 @@ function mount(config){
       if(!m)continue;
       var body=m[3].replace(/\n---\s*$/,'').trim();
       var heading=(m[2]||'').trim();
-      if(/^(?:User|Assistant|Victor|Vex)(?:\s+\([^)]+\))?$/.test(heading) && !/^#{2,4}\s+(?:User|Assistant|Victor|Vex)(?:\s+\([^)]+\))?\s*$/m.test(body)){
+      if(/^(?:User|Assistant|Claude|Victor|Vex)(?:\s+\([^)]+\))?$/.test(heading) && !/^#{2,4}\s+(?:User|Assistant|Claude|Victor|Vex)(?:\s+\([^)]+\))?\s*$/m.test(body)){
         body='### '+heading+'\n\n'+body;
       }
       list.push({n:parseInt(m[1],10),body:body});
