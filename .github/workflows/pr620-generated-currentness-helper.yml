@@ -1,0 +1,112 @@
+name: PR 620 Generated Currentness Helper
+
+on:
+  push:
+    branches:
+      - VXG-120726-chatgpt-archive-kingdoms-fatherhood-pride-return
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pr620-generated-currentness
+  cancel-in-progress: false
+
+jobs:
+  generate-and-prove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact branch head
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Run canonical generation sequence
+        run: |
+          node lib/strings-compile.js
+          node lib/build-string-identity-index.js
+          node lib/build-arc-bundles.js
+          node lib/build-index.js
+          node lib/bump-fab-version.js
+          node lib/build-shared-cache-generation.js
+          node lib/build-vextreme.js
+          node lib/build-sw.js
+          node lib/build-analysis-index.js
+          node lib/build-page-health.js
+          node lib/build-archives.js
+          node lib/build-demo.js
+          node lib/build-specimens.js
+          node lib/build-sitemap.js
+          node lib/build-index-page.js
+          node lib/build-lessons.js
+          node lib/build-status.js
+          node lib/build-roles.js
+          node lib/build-ecosystem-hub.js
+          node lib/build-roles-page.js
+          node lib/build-terrain-map.js
+
+      - name: Prove focused reader contract
+        run: node --test --test-concurrency=1 tests/156-kingdoms-fatherhood-pride-return-reader.test.js
+
+      - name: Stage only repository-owned generated outputs
+        run: |
+          git add data/strings/compiled data/strings/reports data/index.json data/analysis-index.json data/lessons.json data/roles.json data/status.json data/page-health.json data/terrain-map.json dist sw.js pages/build-health.html pages/archives.html pages/vextreme-demo.html pages/specimens.html pages/specimen-*.html pages/ecosystem-hub.html pages/roles-index.html sitemap.xml index.html widgets/fab-lang.js lib/shell.js lib/vextreme.js pages/terrain-map.html pages/about-vextreme.html pages/vex-support.html
+          echo "GENERATED_PATH_COUNT=$(git diff --cached --name-only | wc -l | tr -d ' ')" >> "$GITHUB_ENV"
+          git diff --cached --stat
+
+      - name: Require exact generated membrane
+        run: |
+          test "$GENERATED_PATH_COUNT" = "197"
+          test "$(git diff --cached --name-only | grep -c '^data/analysis-index.json$')" = "1"
+          test "$(git diff --cached --name-only | grep -c '^data/index.json$')" = "1"
+          test "$(git diff --cached --name-only | grep -c '^data/terrain-map.json$')" = "1"
+          test "$(git diff --cached --name-only | grep -c '^dist/vextreme-from-kingdoms-to-fatherhood-returning-pride-to-god.js$')" = "1"
+
+      - name: Commit exact generated currentness
+        if: env.GENERATED_PATH_COUNT == '197'
+        run: |
+          git config user.name "VexGPT"
+          git config user.email "victor.gong@vextreme24.com"
+          git commit -m "Currentize kingdoms-to-fatherhood generated projections [VXG RealForever]"
+
+      - name: Prove convergence after commit
+        run: |
+          node lib/strings-compile.js
+          node lib/build-string-identity-index.js
+          node lib/build-arc-bundles.js
+          node lib/build-index.js
+          node lib/bump-fab-version.js
+          node lib/build-shared-cache-generation.js
+          node lib/build-vextreme.js
+          node lib/build-sw.js
+          node lib/build-analysis-index.js
+          node lib/build-page-health.js
+          node lib/build-archives.js
+          node lib/build-demo.js
+          node lib/build-specimens.js
+          node lib/build-sitemap.js
+          node lib/build-index-page.js
+          node lib/build-lessons.js
+          node lib/build-status.js
+          node lib/build-roles.js
+          node lib/build-ecosystem-hub.js
+          node lib/build-roles-page.js
+          node lib/build-terrain-map.js
+          git diff --exit-code
+          git status --porcelain | grep -v '^?? node_modules/' | grep -q . && {
+            echo "Unexpected post-generation working-tree residue"
+            git status --short
+            exit 1
+          } || true
+
+      - name: Push generated commit to PR branch
+        run: git push origin HEAD:${{ github.ref_name }}
