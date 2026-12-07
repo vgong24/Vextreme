@@ -92,7 +92,7 @@
   // this constant had never been bumped since introduction, which is most
   // of why a real fix here silently didn't reach CDN-script-tag pages —
   // see docs/lattice-map.json's context note on this file for the story.
-  var VERSION    = '5.3.0';
+  var VERSION    = '5.4.0';
   // shell.js/vextreme.js already preserve the exact source base for same-origin
   // previews and forks. Consume that owner here so candidate HTML never mixes
   // with @main translation bundles; standalone/God-Script usage keeps @main.

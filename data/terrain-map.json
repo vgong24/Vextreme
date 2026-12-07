@@ -5128,12 +5128,12 @@
         "hi": "Victor का अभिलेख"
       },
       "sub": "priority 1",
-      "count": 12,
+      "count": 13,
       "rect": {
         "x": 4770,
         "y": 40,
         "width": 300,
-        "height": 810
+        "height": 870
       },
       "parent": {
         "title": "Victor's Record",
@@ -5177,7 +5177,8 @@
             "the-witness-outlives-the-window",
             "discovery-does-not-always-begin-with-danger",
             "life-comes-toward-you",
-            "recognition-circuit"
+            "recognition-circuit",
+            "from-kingdoms-to-fatherhood-returning-pride-to-god"
           ]
         }
       ],
@@ -5213,7 +5214,8 @@
         "the-witness-outlives-the-window",
         "discovery-does-not-always-begin-with-danger",
         "life-comes-toward-you",
-        "recognition-circuit"
+        "recognition-circuit",
+        "from-kingdoms-to-fatherhood-returning-pride-to-god"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -5225,7 +5227,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 32,
+          "memberCount": 33,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -6304,7 +6306,8 @@
             "restoration-must-reach-the-consequences",
             "discovery-does-not-always-begin-with-danger",
             "life-comes-toward-you",
-            "vexarchitecture-experience-graph-standard"
+            "vexarchitecture-experience-graph-standard",
+            "from-kingdoms-to-fatherhood-returning-pride-to-god"
           ]
         }
       ],
@@ -6458,7 +6461,8 @@
         "restoration-must-reach-the-consequences",
         "discovery-does-not-always-begin-with-danger",
         "life-comes-toward-you",
-        "vexarchitecture-experience-graph-standard"
+        "vexarchitecture-experience-graph-standard",
+        "from-kingdoms-to-fatherhood-returning-pride-to-god"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -6470,7 +6474,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 150,
+          "memberCount": 151,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -15226,6 +15230,50 @@
       },
       "curated": true,
       "date": "December 3, 2026"
+    },
+    {
+      "id": "from-kingdoms-to-fatherhood-returning-pride-to-god",
+      "slug": "from-kingdoms-to-fatherhood-returning-pride-to-god",
+      "title": "From Kingdoms to Fatherhood — Returning Pride to God",
+      "arcKeys": [
+        "victors_record",
+        "full_timeline"
+      ],
+      "titleKey": "pages.from-kingdoms-to-fatherhood-returning-pride-to-god.document-title",
+      "titleByLang": {
+        "en": "From Kingdoms to Fatherhood — Returning Pride to God — Vextreme"
+      },
+      "arc": "victors_record",
+      "arcName": "Victor's Record",
+      "x": 4820,
+      "y": 810,
+      "live": true,
+      "liveUrl": "https://vgong24.github.io/Vextreme/pages/from-kingdoms-to-fatherhood-returning-pride-to-god.html",
+      "screenshots": {},
+      "hasScreenshot": false,
+      "status": "warning",
+      "capability": {
+        "health": {
+          "state": "attention",
+          "gaps": [
+            "screenshot"
+          ],
+          "blockers": []
+        },
+        "placement": "sorted",
+        "fab": "god-script",
+        "theme": {
+          "control": "none",
+          "visibleStyles": false
+        },
+        "identityKeys": 42,
+        "analysisIndexed": true,
+        "analysisControl": true,
+        "evidenceLanguages": [],
+        "metaDescription": "A preserved Victor and Claude conversation about daughters, fatherhood, founding versus foundation, pride as a ruling filter, self-audit, and returning pride to God across scales."
+      },
+      "curated": true,
+      "date": "December 7, 2026"
     },
     {
       "id": "about-me",
