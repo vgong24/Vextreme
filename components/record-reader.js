@@ -115,7 +115,8 @@ function mount(config){
     var out=[];
     if(pre.some(function(x){return x.trim();}))out.push(renderBlocks(pre));
     turns.forEach(function(turn){
-      var canonicalSpeaker=turn.speaker==='User'?'Victor':((turn.speaker==='Assistant'||turn.speaker==='Claude')?'Vex':turn.speaker);
+      var canonicalSpeaker=turn.speaker==='User'?'Victor':(turn.speaker==='Assistant'?'Vex':turn.speaker);
+      if(turn.speaker==='Claude')canonicalSpeaker='Vex';
       var speakerClass=canonicalSpeaker.toLowerCase(),raw=turn.lines.join('\n').trim(),content;
       if(canonicalSpeaker==='Vex'&&/^\[EMPTY VISIBLE ASSISTANT RESPONSE/.test(raw)){
         content='<div class="'+cls('silence')+'" data-reader-component="intentional-silence"><div class="'+cls('silence-space')+'" aria-hidden="true"></div><div class="'+cls('archive-note')+'">'+esc(raw)+'</div></div>';
