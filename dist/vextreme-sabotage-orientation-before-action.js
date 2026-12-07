@@ -31,7 +31,7 @@
   window.VEX_STRING_SCOPES    = ["pages.sabotage-orientation-before-action"];
   window.VEX_STRING_CATEGORY  = "production";
   window.VEX_SUPPORTED_LANGS  = ["en"];
-  window.VEX_INDEX_FINGERPRINT = "e0a0fdd53179";
+  window.VEX_INDEX_FINGERPRINT = "e614612b7b4b";
 
 
 

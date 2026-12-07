@@ -1,7 +1,7 @@
 {
-  "contentFingerprint": "e0a0fdd53179",
-  "nodeCount": 214,
-  "curatedNodeCount": 180,
+  "contentFingerprint": "e614612b7b4b",
+  "nodeCount": 215,
+  "curatedNodeCount": 181,
   "autoDiscoveredCount": 34,
   "arcCount": 29,
   "supportedLangs": [
@@ -2575,6 +2575,14 @@
       ]
     },
     "vexarchitecture-experience-graph-standard": {
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ]
+    },
+    "from-kingdoms-to-fatherhood-returning-pride-to-god": {
       "availableLangs": [
         "en"
       ],
@@ -7933,6 +7941,35 @@
         ]
       }
     },
+    "from-kingdoms-to-fatherhood-returning-pride-to-god": {
+      "id": 132,
+      "slug": "from-kingdoms-to-fatherhood-returning-pride-to-god",
+      "title": "From Kingdoms to Fatherhood — Returning Pride to God",
+      "date": "December 7, 2026",
+      "arcKeys": [
+        "victors_record",
+        "full_timeline"
+      ],
+      "department": "media",
+      "workType": "record-transcripts",
+      "vexData": {},
+      "dateISO": "2026-12-07",
+      "viewmodel": {
+        "category": "production",
+        "template": "page",
+        "scopes": [
+          "pages.from-kingdoms-to-fatherhood-returning-pride-to-god"
+        ],
+        "features": [
+          "lang",
+          "spiral-fab",
+          "theme",
+          "map",
+          "analysis",
+          "arc-nav"
+        ]
+      }
+    },
     "about-me": {
       "id": null,
       "slug": "about-me",
@@ -9058,7 +9095,8 @@
           "the-witness-outlives-the-window",
           "discovery-does-not-always-begin-with-danger",
           "life-comes-toward-you",
-          "recognition-circuit"
+          "recognition-circuit",
+          "from-kingdoms-to-fatherhood-returning-pride-to-god"
         ]
       }
     ],
@@ -9472,7 +9510,8 @@
           "restoration-must-reach-the-consequences",
           "discovery-does-not-always-begin-with-danger",
           "life-comes-toward-you",
-          "vexarchitecture-experience-graph-standard"
+          "vexarchitecture-experience-graph-standard",
+          "from-kingdoms-to-fatherhood-returning-pride-to-god"
         ]
       }
     ],
@@ -10707,6 +10746,11 @@
         {
           "slug": "recognition-circuit",
           "title": "The Recognition Circuit",
+          "ported": true
+        },
+        {
+          "slug": "from-kingdoms-to-fatherhood-returning-pride-to-god",
+          "title": "From Kingdoms to Fatherhood — Returning Pride to God",
           "ported": true
         }
       ]
