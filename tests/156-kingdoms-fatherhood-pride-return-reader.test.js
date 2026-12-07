@@ -45,7 +45,7 @@ test('FATHERHOOD-RECORD: six transcript exchanges remain six source-backed movem
 
 test('FATHERHOOD-RECORD: shared reader preserves Claude label while using assistant-side turn semantics',()=>{
   const reader=read('components/record-reader.js');
-  assert.match(reader,/Victor\|Vex\|Claude\|User\|Assistant/);
+  assert.match(reader,/Victor\|Vex\|User\|Assistant\|Claude/);
   assert.match(reader,/turn\.speaker==='Claude'/);
   assert.match(reader,/speakerLabel=turn\.speaker/);
 });
