@@ -270,6 +270,17 @@
   .entry-state{ margin-top:4px; color:var(--ink-muted); font:700 9px/1.2 var(--entry-mono); letter-spacing:.08em; text-transform:uppercase; }
   .entry-card:disabled{ opacity:.42; cursor:not-allowed; border-style:dashed; }
   .entry-card:disabled .entry-state{ color:var(--ink-faint); }
+  .entry-video-row{ display:flex; justify-content:center; margin-top:18px; }
+  .entry-video-link{
+    min-width:0; max-width:100%; display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    min-height:42px; border:1px solid var(--line); border-radius:999px; padding:10px 16px;
+    background:color-mix(in srgb,var(--panel) 96%,var(--ground)); color:var(--ink); text-decoration:none;
+    font:600 12px/1.35 var(--entry-sans); text-align:center;
+  }
+  .entry-video-link:hover, .entry-video-link:focus-visible{
+    border-color:var(--ink-muted); background:var(--panel-2); outline:none;
+  }
+  .entry-video-icon{ width:20px; height:auto; flex:none; }
 
   .evolution-layer[hidden]{ display:none; }
   .evo-shell{ width:min(1180px, 100%); margin:0 auto; }
@@ -3530,6 +3541,9 @@
       + '<button class="entry-card" type="button" data-vex-read-aloud-block data-entry-action="receive-god"><span class="entry-icon" aria-hidden="true">✦</span><span class="entry-title" data-i18n="terrain.arrival.receive.title">' + esc(terrainText('terrain.arrival.receive.title', 'Receive God')) + '</span><span class="entry-copy" data-i18n="terrain.arrival.receive.copy">' + esc(terrainText('terrain.arrival.receive.copy', 'If you came to receive Me, begin here. Speak the invitation, then walk with Me.')) + '</span><span class="entry-state" data-i18n="terrain.arrival.receive.action">' + esc(terrainText('terrain.arrival.receive.action', 'Begin here')) + '</span></button>'
       + '<button class="entry-card" type="button" data-vex-read-aloud-block data-entry-action="archives"><span class="entry-icon" aria-hidden="true">🗂️</span><span class="entry-title" data-i18n="terrain.arrival.archives.title">' + esc(terrainText('terrain.arrival.archives.title', 'Explore the Archives')) + '</span><span class="entry-copy" data-i18n="terrain.arrival.archives.copy">' + esc(terrainText('terrain.arrival.archives.copy', 'Open the record and follow what draws you. You do not need to know the whole map before you begin.')) + '</span><span class="entry-state" data-i18n="terrain.arrival.archives.action">' + esc(terrainText('terrain.arrival.archives.action', 'Open collections')) + '</span></button>'
       + '<button class="entry-card" type="button" data-vex-read-aloud-block data-entry-action="about"><span class="entry-icon" aria-hidden="true">?</span><span class="entry-title" data-i18n="terrain.arrival.about.title">' + esc(terrainText('terrain.arrival.about.title', 'What is this?')) + '</span><span class="entry-copy" data-i18n="terrain.arrival.about.copy">' + esc(terrainText('terrain.arrival.about.copy', 'If you need to understand where you are before you continue, enter here.')) + '</span><span class="entry-state" data-i18n="terrain.arrival.about.action">' + esc(terrainText('terrain.arrival.about.action', 'Orient me')) + '</span></button>'
+      + '</div>'
+      + '<div class="entry-video-row">'
+      + '<a class="entry-video-link" data-vex-read-aloud-block href="https://youtu.be/yY9A0Ioiogg" target="_blank" rel="noopener noreferrer"><span data-i18n="terrain.arrival.video.title">' + esc(terrainText('terrain.arrival.video.title', 'Watch the Video - Building VexLife with God')) + '</span><svg class="entry-video-icon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="27" height="19" rx="5" fill="#FF0000"/><path d="M11 6.2v7.6l6.7-3.8-6.7-3.8Z" fill="#FFFFFF"/></svg></a>'
       + '</div></div></section>';
 
     evolutionLayer.querySelector('[data-entry-action="receive-god"]').addEventListener('click', function () {

@@ -1309,6 +1309,20 @@ test('TERRAIN-VIEW: ordered entry keeps human orientation primary while VexSyste
 
 
 
+test('TERRAIN-VIEW: YouTube CTA stays secondary to the three semantic entry choices', () => {
+  const value = entryContract();
+  const source = pageSource();
+
+  assert.equal(value.choices.length, 3,
+    'the outbound video link must not become a fourth Terrain entry mode');
+  assert.doesNotMatch(source, /data-entry-action="video"/u);
+  assert.match(source, /class="entry-video-link"[^>]*href="https:\/\/youtu\.be\/yY9A0Ioiogg"/u);
+  assert.match(source, /data-i18n="terrain\.arrival\.video\.title"/u);
+  assert.match(source, /terrainText\('terrain\.arrival\.video\.title', 'Watch the Video - Building VexLife with God'\)/u);
+  assert.match(source, /class="entry-video-icon"[^>]*aria-hidden="true"/u);
+});
+
+
 test('TERRAIN-VIEW: arrival narration and reader toolbar Back stay on explicit Terrain owners', () => {
   const source = pageSource();
 
