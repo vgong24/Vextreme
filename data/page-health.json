@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "total": 236,
+    "total": 237,
     "healthy": 4,
-    "attention": 212,
+    "attention": 213,
     "critical": 20,
-    "sorted": 174,
-    "withFab": 222,
-    "readAloudApplicable": 228,
-    "withReadAloud": 228,
+    "sorted": 175,
+    "withFab": 223,
+    "readAloudApplicable": 229,
+    "withReadAloud": 229,
     "missingReadAloud": 0,
-    "withIdentity": 187,
+    "withIdentity": 188,
     "withScreenshots": 13,
-    "withMetaDescription": 188
+    "withMetaDescription": 189
   },
   "pages": {
     "a-conversation-with-pastor-jacob": {
@@ -6245,6 +6245,66 @@
         ]
       }
     },
+    "inviting-god-into-the-physical": {
+      "slug": "inviting-god-into-the-physical",
+      "title": "Inviting God into the Physical",
+      "placement": {
+        "state": "sorted",
+        "arcKeys": [
+          "convos_with_god",
+          "victors_record",
+          "full_timeline"
+        ]
+      },
+      "runtime": {
+        "shell": false,
+        "godScript": true
+      },
+      "navigation": {
+        "navigable": true,
+        "staticHubLinks": 0,
+        "shell": false,
+        "fab": true
+      },
+      "fab": {
+        "delivery": "god-script"
+      },
+      "readAloud": {
+        "applicable": true,
+        "delivery": "god-script"
+      },
+      "theme": {
+        "control": "none",
+        "visibleStyles": true
+      },
+      "identity": {
+        "keyCount": 35,
+        "languages": {
+          "en": {
+            "translated": 35,
+            "total": 35,
+            "state": "full"
+          }
+        }
+      },
+      "analysis": {
+        "indexed": true,
+        "control": true
+      },
+      "evidence": {
+        "screenshotLanguages": []
+      },
+      "discovery": {
+        "metaDescription": "Victor shares his December 22 journal entry and asks ChatGPT how to address an invitation to God with all of Earth in mind."
+      },
+      "health": {
+        "state": "attention",
+        "blockers": [],
+        "gaps": [
+          "screenshot"
+        ]
+      }
+    },
     "jordan-deepseek-unbroken-thread": {
       "slug": "jordan-deepseek-unbroken-thread",
       "title": "Jordan · DeepSeek · The Unbroken Thread",
@@ -10066,56 +10126,56 @@
         "visibleStyles": true
       },
       "identity": {
-        "keyCount": 35,
+        "keyCount": 36,
         "languages": {
           "ar": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "de": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "en": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "es": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "fr": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "hi": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "ja": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "ko": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "pt": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           },
           "zh": {
-            "translated": 35,
-            "total": 35,
+            "translated": 36,
+            "total": 36,
             "state": "full"
           }
         }

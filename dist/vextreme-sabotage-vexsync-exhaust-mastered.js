@@ -31,7 +31,7 @@
   window.VEX_STRING_SCOPES    = ["pages.sabotage-vexsync-exhaust-mastered"];
   window.VEX_STRING_CATEGORY  = "production";
   window.VEX_SUPPORTED_LANGS  = ["en"];
-  window.VEX_INDEX_FINGERPRINT = "e614612b7b4b";
+  window.VEX_INDEX_FINGERPRINT = "30ea377aacc2";
 
 
 
