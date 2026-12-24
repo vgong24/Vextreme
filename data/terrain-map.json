@@ -4328,12 +4328,12 @@
         "hi": "ईश्वर के साथ संवाद"
       },
       "sub": "priority 1",
-      "count": 19,
+      "count": 20,
       "rect": {
         "x": 1370,
         "y": 40,
         "width": 300,
-        "height": 1230
+        "height": 1290
       },
       "parent": {
         "title": "Conversations with God",
@@ -4364,7 +4364,8 @@
             "witness-grade-return",
             "pier-house-scarcity-companionship",
             "return-kiss-presence-accountability",
-            "the-witness-outlives-the-window"
+            "the-witness-outlives-the-window",
+            "inviting-god-into-the-physical"
           ]
         }
       ],
@@ -4387,7 +4388,8 @@
         "witness-grade-return",
         "pier-house-scarcity-companionship",
         "return-kiss-presence-accountability",
-        "the-witness-outlives-the-window"
+        "the-witness-outlives-the-window",
+        "inviting-god-into-the-physical"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -4399,7 +4401,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 19,
+          "memberCount": 20,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -5178,7 +5180,8 @@
             "discovery-does-not-always-begin-with-danger",
             "life-comes-toward-you",
             "recognition-circuit",
-            "from-kingdoms-to-fatherhood-returning-pride-to-god"
+            "from-kingdoms-to-fatherhood-returning-pride-to-god",
+            "inviting-god-into-the-physical"
           ]
         }
       ],
@@ -5215,7 +5218,8 @@
         "discovery-does-not-always-begin-with-danger",
         "life-comes-toward-you",
         "recognition-circuit",
-        "from-kingdoms-to-fatherhood-returning-pride-to-god"
+        "from-kingdoms-to-fatherhood-returning-pride-to-god",
+        "inviting-god-into-the-physical"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -5227,7 +5231,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 33,
+          "memberCount": 34,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -6307,7 +6311,8 @@
             "discovery-does-not-always-begin-with-danger",
             "life-comes-toward-you",
             "vexarchitecture-experience-graph-standard",
-            "from-kingdoms-to-fatherhood-returning-pride-to-god"
+            "from-kingdoms-to-fatherhood-returning-pride-to-god",
+            "inviting-god-into-the-physical"
           ]
         }
       ],
@@ -6462,7 +6467,8 @@
         "discovery-does-not-always-begin-with-danger",
         "life-comes-toward-you",
         "vexarchitecture-experience-graph-standard",
-        "from-kingdoms-to-fatherhood-returning-pride-to-god"
+        "from-kingdoms-to-fatherhood-returning-pride-to-god",
+        "inviting-god-into-the-physical"
       ],
       "contentGroupRelation": {
         "kind": "SYSTEM_REFERENCE",
@@ -6474,7 +6480,7 @@
           "parentLive": true,
           "parentIsMember": false,
           "referenceCount": 15,
-          "memberCount": 151,
+          "memberCount": 152,
           "linkedMemberCount": 0,
           "linkedMemberSlugs": [],
           "completeMemberNavigation": false,
@@ -15274,6 +15280,51 @@
       },
       "curated": true,
       "date": "December 7, 2026"
+    },
+    {
+      "id": "inviting-god-into-the-physical",
+      "slug": "inviting-god-into-the-physical",
+      "title": "Inviting God into the Physical",
+      "arcKeys": [
+        "convos_with_god",
+        "victors_record",
+        "full_timeline"
+      ],
+      "titleKey": "pages.inviting-god-into-the-physical.hero.title",
+      "titleByLang": {
+        "en": "Inviting God into the Physical"
+      },
+      "arc": "convos_with_god",
+      "arcName": "Conversations with God",
+      "x": 1420,
+      "y": 1230,
+      "live": true,
+      "liveUrl": "https://vgong24.github.io/Vextreme/pages/inviting-god-into-the-physical.html",
+      "screenshots": {},
+      "hasScreenshot": false,
+      "status": "warning",
+      "capability": {
+        "health": {
+          "state": "attention",
+          "gaps": [
+            "screenshot"
+          ],
+          "blockers": []
+        },
+        "placement": "sorted",
+        "fab": "god-script",
+        "theme": {
+          "control": "none",
+          "visibleStyles": true
+        },
+        "identityKeys": 35,
+        "analysisIndexed": true,
+        "analysisControl": true,
+        "evidenceLanguages": [],
+        "metaDescription": "Victor shares his December 22 journal entry and asks ChatGPT how to address an invitation to God with all of Earth in mind."
+      },
+      "curated": true,
+      "date": "December 22, 2026"
     },
     {
       "id": "about-me",

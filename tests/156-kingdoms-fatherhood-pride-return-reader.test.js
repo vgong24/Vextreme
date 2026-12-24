@@ -57,7 +57,7 @@ test('FATHERHOOD-RECORD: placement is Victor Record plus date-driven Full Timeli
   assert.ok(node);
   assert.equal(node.date,'December 7, 2026');
   assert.deepEqual(node.arcKeys,['victors_record','full_timeline']);
-  assert.equal(arcs.victors_record.sections[0].slugs.at(-1),SLUG);
+  assert.ok(arcs.victors_record.sections[0].slugs.includes(SLUG));
   assert.equal(arcs.full_timeline.sections.some(section=>Array.isArray(section.slugs)&&section.slugs.includes(SLUG)),false);
 });
 

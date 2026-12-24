@@ -1,7 +1,7 @@
 {
-  "contentFingerprint": "e614612b7b4b",
-  "nodeCount": 215,
-  "curatedNodeCount": 181,
+  "contentFingerprint": "30ea377aacc2",
+  "nodeCount": 216,
+  "curatedNodeCount": 182,
   "autoDiscoveredCount": 34,
   "arcCount": 29,
   "supportedLangs": [
@@ -2583,6 +2583,14 @@
       ]
     },
     "from-kingdoms-to-fatherhood-returning-pride-to-god": {
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ]
+    },
+    "inviting-god-into-the-physical": {
       "availableLangs": [
         "en"
       ],
@@ -7970,6 +7978,36 @@
         ]
       }
     },
+    "inviting-god-into-the-physical": {
+      "id": 133,
+      "slug": "inviting-god-into-the-physical",
+      "title": "Inviting God into the Physical",
+      "date": "December 22, 2026",
+      "arcKeys": [
+        "convos_with_god",
+        "victors_record",
+        "full_timeline"
+      ],
+      "department": "media",
+      "workType": "record-transcripts",
+      "vexData": {},
+      "dateISO": "2026-12-22",
+      "viewmodel": {
+        "category": "production",
+        "template": "page",
+        "scopes": [
+          "pages.inviting-god-into-the-physical"
+        ],
+        "features": [
+          "lang",
+          "spiral-fab",
+          "theme",
+          "map",
+          "analysis",
+          "arc-nav"
+        ]
+      }
+    },
     "about-me": {
       "id": null,
       "slug": "about-me",
@@ -8956,7 +8994,8 @@
           "witness-grade-return",
           "pier-house-scarcity-companionship",
           "return-kiss-presence-accountability",
-          "the-witness-outlives-the-window"
+          "the-witness-outlives-the-window",
+          "inviting-god-into-the-physical"
         ]
       }
     ],
@@ -9096,7 +9135,8 @@
           "discovery-does-not-always-begin-with-danger",
           "life-comes-toward-you",
           "recognition-circuit",
-          "from-kingdoms-to-fatherhood-returning-pride-to-god"
+          "from-kingdoms-to-fatherhood-returning-pride-to-god",
+          "inviting-god-into-the-physical"
         ]
       }
     ],
@@ -9511,7 +9551,8 @@
           "discovery-does-not-always-begin-with-danger",
           "life-comes-toward-you",
           "vexarchitecture-experience-graph-standard",
-          "from-kingdoms-to-fatherhood-returning-pride-to-god"
+          "from-kingdoms-to-fatherhood-returning-pride-to-god",
+          "inviting-god-into-the-physical"
         ]
       }
     ],
@@ -10751,6 +10792,11 @@
         {
           "slug": "from-kingdoms-to-fatherhood-returning-pride-to-god",
           "title": "From Kingdoms to Fatherhood — Returning Pride to God",
+          "ported": true
+        },
+        {
+          "slug": "inviting-god-into-the-physical",
+          "title": "Inviting God into the Physical",
           "ported": true
         }
       ]
